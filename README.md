@@ -1,21 +1,81 @@
 # AI Partner
 
-Sitio bilingüe (ES/EN) construido con Next.js 15 para presentar AI Partner como software de agentes de IA para pymes, por suscripción mensual, con implementación incluida.
+Marketing site for AI Partner, built with Next.js 15. Spanish is the default language. English is available at `/en/`. The header language menu can also translate the current page into other languages.
 
-## Desarrollo
+## Requirements
+
+- Node.js 20 or newer
+- npm
+
+## Run locally
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the Next.js development server:
+
+```bash
 npm run dev
 ```
 
-## Variables de entorno
+In development, open:
 
-Copia `.env.example` a `.env.local` para desarrollo web y a `.env` si usarás Docker Compose. `NEXT_PUBLIC_BOB_EXCHANGE_RATE` parte de una referencia inicial de 6.96 BOB/USD y debe ajustarse según tu operación.
+- Spanish: http://localhost:3000/es/
+- English: http://localhost:3000/en/
 
-## Verificación
+`http://localhost:3000/` is not the homepage in development. Use `/es/` for Spanish.
+
+## Preview the published site
+
+This project is a static export. To open the same URLs as the published site:
+
+```bash
+npm run build
+npm run preview
+```
+
+Then open:
+
+- Spanish: http://127.0.0.1:3000/
+- English: http://127.0.0.1:3000/en/
+
+Stop the development server first if port 3000 is already in use.
+
+## Tests and checks
+
+Install the Playwright browser once:
+
+```bash
+npx playwright install chromium
+```
+
+Build the site, then run the navigation test. Playwright serves the static preview on port 3000:
+
+```bash
+npm run build
+npm run test:e2e
+```
+
+Open the HTML report:
+
+```bash
+npm run test:e2e:report
+```
+
+Other checks:
 
 ```bash
 npm run lint
 npm run build
+```
+
+## Environment variables
+
+Copy `.env.example` to `.env.local` if you need to override the site URL, booking link, assessment form, or BOB/USD exchange rate. The defaults work for local development.
+
+```bash
+cp .env.example .env.local
 ```
