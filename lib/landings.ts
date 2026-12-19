@@ -330,6 +330,318 @@ export const landingPages: LandingPage[] = [
       },
     ],
   },
+  {
+    slug: 'agente-para-restaurantes',
+    metaTitle: {
+      es: 'Agente para restaurantes y delivery | AI Partner',
+      en: 'Agent for restaurants and delivery | AI Partner',
+    },
+    metaDescription: {
+      es: 'Un agente de IA responde menú, horarios y reservas por WhatsApp. Suscripción mensual para restaurantes y delivery de Santa Cruz, implementación incluida.',
+      en: 'An AI agent answers the menu, hours and reservations on WhatsApp. Monthly subscription for restaurants and delivery in Santa Cruz, implementation included.',
+    },
+    h1: {
+      es: 'Agente para restaurantes y delivery',
+      en: 'Agent for restaurants and delivery',
+    },
+    intro: [
+      {
+        es: 'En un restaurante de Santa Cruz el WhatsApp pregunta lo mismo mientras la cocina está llena: qué hay hoy, a qué hora cierran, si llegan a una zona y si queda mesa. El agente de AI Partner responde con el menú, los precios y los horarios que el local cargó, y ofrece turnos o franjas de retiro que quedaron abiertas.',
+        en: 'In a Santa Cruz restaurant, WhatsApp asks the same things while the kitchen is full: what’s on today, what time you close, whether you deliver to an area and whether a table is left. The AI Partner agent answers with the menu, prices and hours the place loaded, and offers seating or pickup windows that were left open.',
+      },
+      {
+        es: 'No inventa un plato que no está en la carta ni un precio de promoción que no cargaste. Un pedido especial, una queja o un pago que necesita a una persona pasa al equipo. La implementación está incluida en la suscripción mensual.',
+        en: 'It does not invent a dish that is not on the menu or a promo price you did not load. A special order, a complaint or a payment that needs a person goes to the team. Implementation is included in the monthly subscription.',
+      },
+    ],
+    sections: [
+      {
+        heading: {es: 'Qué atiende el agente', en: 'What the agent handles'},
+        paragraphs: [
+          {
+            es: 'Carta del día, precios públicos, horario, dirección, zonas de delivery que marcaste y la política de reserva. Si alguien pide una mesa, propone los bloques que el local dejó libres. Si el dato no está, no lo completa: lo pasa.',
+            en: 'The day’s menu, public prices, hours, address, delivery zones you marked and the reservation policy. If someone wants a table, it offers the blocks the place left open. If the detail is not there, it does not fill it in: it hands it over.',
+          },
+        ],
+      },
+      {
+        heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
+        paragraphs: [
+          {
+            es: 'Un agente de atención, con carta, precios y agenda, es el plan Básico a USD 250 al mes. Cotizaciones para eventos y el seguimiento de quien preguntó y no reservó están en Crecimiento, USD 500. Varios locales, facturación, inventario o la conexión con el sistema que ya usás entran en Pro, USD 900.',
+            en: 'One service agent, with the menu, prices and scheduling, is the Basic plan at USD 250 per month. Quotes for events and follow-up for people who asked and did not book are on Growth, USD 500. Several locations, invoicing, inventory or a connection to the system you already use fit Pro, USD 900.',
+          },
+        ],
+      },
+    ],
+    exampleHeading: {
+      es: 'Ejemplo ilustrativo de un sábado a la noche',
+      en: 'Illustrative example of a Saturday night',
+    },
+    example: [
+      {
+        es: 'Por ejemplo, un restaurante que recibe “¿hay mesa para cuatro?” mientras atiende el salón podría dejar que el agente responda con los bloques libres y el menú del día. Una persona seguiría confirmando un evento o un menú a medida. Es una forma de imaginar el flujo. No es la historia de un cliente ni una cifra de reservas.',
+        en: 'For example, a restaurant that gets “is there a table for four?” while the floor is busy could let the agent answer with the open blocks and the day’s menu. A person would still confirm an event or a custom menu. This is a way to picture the flow. It is not a customer story or a count of reservations.',
+      },
+    ],
+    faqs: [
+      {
+        question: {es: '¿El agente cobra el pedido?', en: 'Does the agent charge the order?'},
+        answer: {
+          es: 'No en el plan Básico. Informa precios y pasa el pago a una persona. Facturación entra en el plan Pro.',
+          en: 'Not on the Basic plan. It shares prices and hands payment to a person. Invoicing is on the Pro plan.',
+        },
+      },
+      {
+        question: {es: '¿Sirve si el menú cambia cada día?', en: 'Does it work if the menu changes every day?'},
+        answer: {
+          es: 'Sí. Cargamos la carta que nos das y la actualizamos cuando nos avisás. Si un plato no está cargado, el agente no lo ofrece.',
+          en: 'Yes. We load the menu you give us and update it when you tell us. If a dish is not loaded, the agent does not offer it.',
+        },
+      },
+      {
+        question: {es: '¿Funciona con el WhatsApp del local?', en: 'Does it work with the restaurant’s WhatsApp?'},
+        answer: {
+          es: 'Sí. Funciona sobre WhatsApp Business, en el número que tus clientes ya tienen guardado.',
+          en: 'Yes. It runs on WhatsApp Business, on the number your customers already have saved.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'agente-para-talleres',
+    metaTitle: {
+      es: 'Agente para talleres mecánicos | AI Partner',
+      en: 'Agent for auto repair shops | AI Partner',
+    },
+    metaDescription: {
+      es: 'Un agente de IA responde horarios, servicios y precios públicos por WhatsApp y agenda el ingreso del vehículo. Suscripción para talleres de Santa Cruz, implementación incluida.',
+      en: 'An AI agent answers hours, services and public prices on WhatsApp and books the vehicle drop-off. Subscription for repair shops in Santa Cruz, implementation included.',
+    },
+    h1: {
+      es: 'Agente para talleres mecánicos',
+      en: 'Agent for auto repair shops',
+    },
+    intro: [
+      {
+        es: 'En un taller el WhatsApp suena mientras hay un auto en el elevador: horario, si hacen cambio de aceite, cuánto sale un servicio publicado y cuándo pueden dejar el vehículo. El agente de AI Partner responde con la lista de servicios y los precios que el taller cargó, y propone turnos de ingreso que quedaron abiertos.',
+        en: 'In a repair shop WhatsApp rings while a car is on the lift: hours, whether you do an oil change, the price of a published service and when they can drop the vehicle off. The AI Partner agent answers with the service list and prices the shop loaded, and offers drop-off times that were left open.',
+      },
+      {
+        es: 'No diagnostica una falla ni promete un repuesto que no está en la lista. Si hace falta ver el auto, lo dice y pasa la conversación a una persona del taller. La implementación está incluida.',
+        en: 'It does not diagnose a fault or promise a part that is not on the list. If the car needs to be seen, it says so and hands the conversation to someone at the shop. Implementation is included.',
+      },
+    ],
+    sections: [
+      {
+        heading: {es: 'Qué responde y qué deriva', en: 'What it answers and what it hands off'},
+        paragraphs: [
+          {
+            es: 'Horario, dirección, servicios con precio público y la política de ingreso. Un presupuesto que depende de desarmar el vehículo, o un repuesto que no está cargado, pasa al equipo. El agente no inventa una causa ni un plazo de entrega.',
+            en: 'Hours, address, services with a public price and the drop-off policy. A quote that depends on opening the vehicle, or a part that is not loaded, goes to the team. The agent does not invent a cause or a delivery date.',
+          },
+        ],
+      },
+      {
+        heading: {es: 'Planes', en: 'Plans'},
+        paragraphs: [
+          {
+            es: 'Un agente de atención, con servicios, precios y agenda, es Básico, USD 250 al mes. Cotizaciones de servicios publicados y el seguimiento de quien preguntó y no trajo el auto están en Crecimiento, USD 500. Facturación, inventario de repuestos o la integración con el sistema del taller están en Pro, USD 900.',
+            en: 'One service agent, with services, prices and scheduling, is Basic, USD 250 per month. Quotes for published services and follow-up for people who asked and did not bring the car are on Growth, USD 500. Invoicing, parts inventory or integration with the shop system are on Pro, USD 900.',
+          },
+        ],
+      },
+    ],
+    exampleHeading: {
+      es: 'Ejemplo ilustrativo de un lunes a primera hora',
+      en: 'Illustrative example of an early Monday',
+    },
+    example: [
+      {
+        es: 'Por ejemplo, un taller que el domingo recibe “¿hacen frenos y a qué hora los dejo?” podría dejar que el agente confirme si ese servicio está en la lista y ofrezca un bloque del lunes. El mecánico seguiría viendo el auto antes de dar un precio que no está publicado. Es un escenario para imaginar el flujo, no el resultado de un taller atendido por AI Partner.',
+        en: 'For example, a shop that on Sunday gets “do you do brakes and what time can I drop it off?” could let the agent confirm whether that service is on the list and offer a Monday window. The mechanic would still look at the car before giving a price that is not published. This is a scenario to picture the flow, not the result of a shop served by AI Partner.',
+      },
+    ],
+    faqs: [
+      {
+        question: {es: '¿El agente dice qué le pasa al auto?', en: 'Does the agent say what is wrong with the car?'},
+        answer: {
+          es: 'No. No diagnostica. Si la consulta necesita ver el vehículo, la pasa a una persona.',
+          en: 'No. It does not diagnose. If the question needs someone to see the vehicle, it hands it to a person.',
+        },
+      },
+      {
+        question: {es: '¿Puede dar el precio de un repuesto?', en: 'Can it give a parts price?'},
+        answer: {
+          es: 'Solo si ese precio está cargado. Si no está, no lo inventa y pasa la pregunta.',
+          en: 'Only if that price is loaded. If it is not, it does not invent it and passes the question on.',
+        },
+      },
+      {
+        question: {es: '¿Cuánto tarda en funcionar?', en: 'How long until it is running?'},
+        answer: {
+          es: 'Un agente de atención por WhatsApp se puede activar en pocos días si la lista de servicios está lista. Las integraciones toman más tiempo.',
+          en: 'A WhatsApp service agent can go live in a few days if the service list is ready. Integrations take longer.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'agente-para-salones',
+    metaTitle: {
+      es: 'Agente para salones y barberías | AI Partner',
+      en: 'Agent for salons and barbershops | AI Partner',
+    },
+    metaDescription: {
+      es: 'Un agente de IA responde servicios, precios y agenda turnos por WhatsApp. Suscripción mensual para salones, barberías y spas, implementación incluida.',
+      en: 'An AI agent answers services, prices and books appointments on WhatsApp. Monthly subscription for salons, barbershops and spas, implementation included.',
+    },
+    h1: {
+      es: 'Agente para salones y barberías',
+      en: 'Agent for salons and barbershops',
+    },
+    intro: [
+      {
+        es: 'En un salón o una barbería de Santa Cruz los mensajes llegan mientras hay alguien en la silla: precio de un corte, si atienden hoy y a qué hora hay lugar. El agente de AI Partner responde con la lista de servicios y los precios que el local cargó, y ofrece turnos que quedaron abiertos.',
+        en: 'In a Santa Cruz salon or barbershop the messages arrive while someone is in the chair: the price of a cut, whether you are open today and what time is free. The AI Partner agent answers with the service list and prices the place loaded, and offers appointments that were left open.',
+      },
+      {
+        es: 'No promete un resultado ni inventa un hueco en la agenda. Un trabajo que no está en la lista, o una queja, pasa a una persona del equipo. La implementación está incluida en la suscripción.',
+        en: 'It does not promise a result or invent a gap in the calendar. Work that is not on the list, or a complaint, goes to someone on the team. Implementation is included in the subscription.',
+      },
+    ],
+    sections: [
+      {
+        heading: {es: 'Turnos y precios', en: 'Appointments and prices'},
+        paragraphs: [
+          {
+            es: 'Horario, dirección, servicios con precio público y la política de cancelación. Si la persona pide un turno, el agente propone franjas que el salón marcó como libres. No confirma un horario que no está cargado.',
+            en: 'Hours, address, services with a public price and the cancellation policy. If the person wants an appointment, the agent offers windows the salon marked as open. It does not confirm a time that is not loaded.',
+          },
+        ],
+      },
+      {
+        heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
+        paragraphs: [
+          {
+            es: 'Un solo agente de atención, con servicios y agenda, es el plan Básico a USD 250 al mes. Si además querés seguimiento de quien preguntó y no reservó, es Crecimiento a USD 500. Varias sedes, facturación o la conexión con el sistema que ya usás entran en Pro, USD 900. Podés subir o bajar de plan cuando quieras.',
+            en: 'One service agent, with services and scheduling, is the Basic plan at USD 250 per month. If you also want follow-up for people who asked and did not book, that is Growth at USD 500. Several sites, invoicing or a connection to the system you already use fit Pro, USD 900. You can move up or down a plan whenever you want.',
+          },
+        ],
+      },
+    ],
+    exampleHeading: {
+      es: 'Ejemplo ilustrativo de una tarde llena',
+      en: 'Illustrative example of a full afternoon',
+    },
+    example: [
+      {
+        es: 'Por ejemplo, una barbería que no alcanza a contestar el sábado podría dejar que el agente responda el precio del corte y ofrezca dos turnos del lunes. Una persona seguiría acomodando un trabajo que no está en la lista. Sirve para imaginarse el orden del trabajo. No es la historia de un cliente.',
+        en: 'For example, a barbershop that cannot keep up with Saturday messages could let the agent answer the price of a cut and offer two Monday appointments. A person would still fit in work that is not on the list. It is a way to picture the work. It is not a customer story.',
+      },
+    ],
+    faqs: [
+      {
+        question: {es: '¿El agente elige al profesional?', en: 'Does the agent pick the stylist?'},
+        answer: {
+          es: 'Solo si el salón cargó esa preferencia y hay un turno abierto con esa persona. Si no está, pregunta y pasa la elección al equipo.',
+          en: 'Only if the salon loaded that preference and there is an open appointment with that person. If it is not there, it asks and hands the choice to the team.',
+        },
+      },
+      {
+        question: {es: '¿Sirve para un spa con varios servicios?', en: 'Does it work for a spa with many services?'},
+        answer: {
+          es: 'Sí. La lista puede incluir cortes, color, manos y otros servicios con el precio que vos aprobaste. Lo que no está en la lista no se ofrece.',
+          en: 'Yes. The list can include cuts, color, nails and other services at the price you approved. What is not on the list is not offered.',
+        },
+      },
+      {
+        question: {es: '¿Puedo cancelar?', en: 'Can I cancel?'},
+        answer: {
+          es: 'Sí. No hay contrato de permanencia. Si cancelás, no se cobra el mes siguiente.',
+          en: 'Yes. There is no lock-in contract. If you cancel, the next month is not charged.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'agente-para-academias',
+    metaTitle: {
+      es: 'Agente para academias y cursos | AI Partner',
+      en: 'Agent for academies and courses | AI Partner',
+    },
+    metaDescription: {
+      es: 'Un agente de IA responde horarios, cupos y precios de cursos por WhatsApp. Suscripción mensual para academias e institutos, implementación incluida.',
+      en: 'An AI agent answers schedules, seats and course prices on WhatsApp. Monthly subscription for academies and institutes, implementation included.',
+    },
+    h1: {
+      es: 'Agente para academias y cursos',
+      en: 'Agent for academies and courses',
+    },
+    intro: [
+      {
+        es: 'Una academia recibe interesados por WhatsApp a la noche: qué cursos hay, cuándo empieza el grupo, cuánto cuesta y si queda lugar. El agente de AI Partner hace esa primera conversación con la ficha que el instituto cargó. No inventa un horario ni un cupo.',
+        en: 'An academy gets inquiries on WhatsApp at night: which courses are open, when the group starts, the price and whether a seat is left. The AI Partner agent handles that first conversation with the card the institute loaded. It does not invent a schedule or a seat.',
+      },
+      {
+        es: 'La inscripción, un descuento que no está publicado y una consulta sobre el contenido del curso pasan a una persona del equipo. Vos ves las conversaciones. La implementación está incluida.',
+        en: 'Enrollment, a discount that is not published and a question about course content go to someone on the team. You see the conversations. Implementation is included.',
+      },
+    ],
+    sections: [
+      {
+        heading: {es: 'Qué informa el agente', en: 'What the agent shares'},
+        paragraphs: [
+          {
+            es: 'Nombre del curso, días, horario, precio público, dirección y los cupos que marcaste como abiertos. Si alguien quiere anotarse, el agente toma los datos mínimos y los deja para el equipo. No confirma una vacante que no está cargada.',
+            en: 'Course name, days, time, public price, address and the seats you marked as open. If someone wants to enroll, the agent collects the minimum details and leaves them for the team. It does not confirm a seat that is not loaded.',
+          },
+        ],
+      },
+      {
+        heading: {es: 'Planes', en: 'Plans'},
+        paragraphs: [
+          {
+            es: 'Una academia chica, con un agente que responde fichas y agenda una visita o una clase de prueba, empieza en Básico, USD 250 al mes. Cotizaciones para grupos y el seguimiento de quien preguntó y no se anotó están en Crecimiento, USD 500. Varias sedes, facturación o la integración con el sistema de alumnos están en Pro, USD 900.',
+            en: 'A small academy, with one agent that answers course cards and books a visit or a trial class, starts on Basic, USD 250 per month. Quotes for groups and follow-up for people who asked and did not enroll are on Growth, USD 500. Several sites, invoicing or integration with the student system are on Pro, USD 900.',
+          },
+        ],
+      },
+    ],
+    exampleHeading: {
+      es: 'Ejemplo ilustrativo de una consulta de noche',
+      en: 'Illustrative example of a nighttime inquiry',
+    },
+    example: [
+      {
+        es: 'Por ejemplo, un instituto que publica un curso el viernes podría dejar que el agente pregunte el nombre y el horario que le sirve, y deje la lista para el lunes. Una persona seguiría confirmando el pago y el cupo. Es un diseño de flujo, no el resultado de un cliente ni una cifra de inscripciones.',
+        en: 'For example, an institute that publishes a course on Friday could let the agent ask for the name and the schedule that works, and leave the list for Monday. A person would still confirm payment and the seat. This is a flow design, not a customer result or a count of enrollments.',
+      },
+    ],
+    faqs: [
+      {
+        question: {es: '¿El agente inscribe y cobra?', en: 'Does the agent enroll and charge?'},
+        answer: {
+          es: 'Toma los datos y pasa la inscripción a una persona. El cobro y la factura, si los querés en el agente, entran en el plan Pro.',
+          en: 'It collects the details and hands enrollment to a person. Charging and the invoice, if you want them in the agent, are on the Pro plan.',
+        },
+      },
+      {
+        question: {es: '¿Sirve si los horarios están en una planilla?', en: 'Does it work if schedules are in a spreadsheet?'},
+        answer: {
+          es: 'Sí. Podemos empezar con esa planilla. En el plan Pro se puede conectar con el sistema que ya usás.',
+          en: 'Yes. We can start with that spreadsheet. On the Pro plan it can connect to the system you already use.',
+        },
+      },
+      {
+        question: {es: '¿Cómo se paga?', en: 'How do I pay?'},
+        answer: {
+          es: 'Con una suscripción mensual. Los precios están en dólares de referencia y se facturan en bolivianos al tipo de cambio del día.',
+          en: 'With a monthly subscription. Prices are in US dollars for reference and are billed in bolivianos at the day’s exchange rate.',
+        },
+      },
+    ],
+  },
 ];
 
 export function getLanding(slug: string) {

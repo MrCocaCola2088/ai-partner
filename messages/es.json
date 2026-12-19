@@ -7,8 +7,15 @@
     "preguntas": "Preguntas frecuentes",
     "contacto": "Contacto",
     "blog": "Blog",
-    "cta": "Quiero mi agente de WhatsApp",
+    "cta": "Hablemos",
+    "capabilities": "Capacidades",
+    "insights": "Perspectivas",
+    "menu": "Navegación principal",
     "toggleMenu": "Abrir o cerrar menú"
+  },
+  "Language": {
+    "label": "Idioma",
+    "other": "Otro"
   },
   "TopBar": {
     "text": "Probá cómo responde un agente de IA en WhatsApp.",
@@ -63,7 +70,7 @@
   "Agents": {
     "eyebrow": "Los agentes",
     "title": "Agentes de IA listos para trabajar en tu negocio.",
-    "audience": "Pensado para: comercios, clínicas y consultorios, ferreterías, distribuidoras e inmobiliarias de 3 a 50 personas.",
+    "audience": "Pensado para pymes de 3 a 50 personas: comercios, clínicas, ferreterías, inmobiliarias, restaurantes, talleres, salones y academias.",
     "items": [
       {"title": "Agente de atención por WhatsApp", "description": "Responde consultas al instante, muestra tu catálogo y precios, y agenda citas o visitas."},
       {"title": "Agente de cotizaciones", "description": "Arma y envía cotizaciones según tus productos y precios, en minutos."},
@@ -148,8 +155,66 @@
     "clinics": "Agente para clínicas y consultorios",
     "realEstate": "Agente para inmobiliarias",
     "hardware": "Agente para ferreterías y distribuidoras",
+    "restaurants": "Agente para restaurantes y delivery",
+    "workshops": "Agente para talleres mecánicos",
+    "salons": "Agente para salones y barberías",
+    "academies": "Agente para academias y cursos",
     "company": "AI Partner es una empresa unipersonal registrada en Santa Cruz, Bolivia. NIT 5861862012.",
-    "copyright": "© 2026 AI Partner. Hecho en Bolivia"
+    "copyright": "© 2026 AI Partner. Hecho en Bolivia",
+    "tagline": "Agentes · Implementación · Sistemas"
+  },
+  "Consulting": {
+    "heroEyebrow": "CONSULTORÍA, AGENTES E IMPLEMENTACIÓN",
+    "heroTitle": "Tu próximo",
+    "heroTitleEm": "movimiento inteligente.",
+    "heroIntro": "Un equipo de agentes para tu empresa, implementación en el negocio y sistemas con código, soporte y uso real.",
+    "heroCta": "Ver capacidades",
+    "insightsLabel": "Perspectivas destacadas",
+    "leadAlt": "Cintas azules luminosas",
+    "leadTag": "EQUIPO DE AGENTES",
+    "leadTitle": "Un equipo de agentes trabajando con tu empresa",
+    "leadText": "Ponemos el equipo a correr con tu negocio durante 30 días. Si no sigue, la garantía de devolución es de 1 año.",
+    "leadLink": "Ver capacidades",
+    "signalsAlt": "Campo de partículas iluminadas",
+    "signalsTag": "IMPLEMENTACIÓN",
+    "signalsTitle": "Apps, sitios, marketing y calidad",
+    "innovationAlt": "Cintas violetas y azules",
+    "innovationTag": "TECNOCENTER",
+    "innovationTitle": "Código, repos y soporte",
+    "servicesEyebrow": "QUÉ HACEMOS",
+    "servicesTitle": "Capacidades para que el negocio siga andando.",
+    "cards": [
+      {"title": "Equipo de agentes", "text": "Consultoría, CRM básico para 5 usuarios y chatbot de IA. El plan de USD 300 abre ese acceso."},
+      {"title": "FDE e implementación", "text": "Trabajo de FDE, optimización y marketing conectado. Apps, sitios y calidad cuando todavía hay algo por explotar."},
+      {"title": "Operación continua", "text": "El plan de USD 1000 junta todo y deja un equipo de agentes propio, con cobertura si hay 30 días de vacaciones o licencia."}
+    ],
+    "plansEyebrow": "PLANES MENSUALES",
+    "plansTitle": "Tres planes. USD 300, 600 y 1000.",
+    "plansLink": "Ver planes",
+    "plans": [
+      {
+        "name": "BÁSICO",
+        "price": "USD 300",
+        "summary": "Consultoría, CRM y chatbot.",
+        "items": ["Acceso a consultoría", "CRM básico para 5 usuarios", "Chatbot de IA"]
+      },
+      {
+        "name": "FDE",
+        "price": "USD 600",
+        "summary": "Implementación y marketing conectado.",
+        "items": ["Trabajo de FDE", "Optimización de soluciones", "Marketing conectado al negocio"]
+      },
+      {
+        "name": "COMPLETO",
+        "price": "USD 1000",
+        "summary": "Todo lo anterior y un equipo propio.",
+        "items": ["Los planes de USD 300 y USD 600", "Equipo de agentes propio", "Cobertura por 30 días de vacaciones o licencia"]
+      }
+    ],
+    "contactEyebrow": "EMPEZAR UNA CONVERSACIÓN",
+    "contactTitle": "¿Cuál es tu próximo movimiento?",
+    "contactText": "Contanos el desafío de tu empresa. Respondemos por WhatsApp o por correo.",
+    "contactCta": "Escribir por WhatsApp"
   },
   "CookieBanner": {
     "description": "Usamos cookies y herramientas de analítica configurables para mejorar la experiencia y medir rendimiento comercial.",

@@ -1,0 +1,76 @@
+:root {
+  color-scheme: dark;
+  --ink: #071c29;
+  --surface: #102c3d;
+  --surface-raised: #19384b;
+  --text: #f5f8fb;
+  --muted: #b8cbd7;
+  --accent: #4874ff;
+  --cyan: #55d9f4;
+  --border: #345263;
+  --measure: 1180px;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: Inter, 'Segoe UI', Arial, sans-serif;
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--ink); color: var(--text); font-family: var(--sans); line-height: 1.55 }
+a { color: inherit; text-decoration: none }
+a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 5px }
+.wrap { width: min(var(--measure), calc(100% - 80px)); margin-inline: auto }
+.site-header { min-height: 82px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); gap: 20px }
+.brand { font: 700 29px/1 var(--serif); letter-spacing: -.055em; white-space: nowrap }
+.mark { color: var(--cyan); font: 32px/1 var(--sans); vertical-align: middle; margin-right: 5px }
+.brand-dot { color: var(--cyan) }
+nav { display: flex; align-items: center; gap: 30px; font-size: 14px }
+nav a:hover, .text-link:hover { color: var(--cyan) }
+.nav-cta { border: 1px solid var(--border); padding: 10px 16px }
+.hero { padding-block: clamp(54px, 8vw, 112px) 52px }
+.eyebrow, .tag, .number { font-size: 11px; font-weight: 700; letter-spacing: .14em }
+.eyebrow { display: flex; align-items: center; gap: 12px; color: var(--cyan) }
+.line { width: 34px; height: 2px; background: currentColor }
+h1,h2,h3,p { margin: 0 }
+h1 { font: 500 clamp(52px, 8vw, 112px)/.99 var(--serif); letter-spacing: -.065em; margin: 24px 0 }
+h1 em { font-weight: 400; color: #a6bcff }
+.intro { max-width: 610px; color: var(--muted); font-size: clamp(17px, 2vw, 23px); line-height: 1.5 }
+.button { display: inline-flex; align-items: center; gap: 24px; background: var(--accent); color: white; padding: 14px 20px; margin-top: 25px; font-weight: 600 }
+.button:hover { background: #305be2 }
+.feature-grid { display: grid; grid-template-columns: 1.55fr 1fr; grid-template-rows: repeat(2, minmax(200px, 1fr)); gap: 14px; padding-bottom: 80px }
+.feature { position: relative; overflow: hidden; background: var(--surface); min-height: 220px; display: flex; align-items: end }
+.feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+.feature::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(3,15,25,.97), rgba(3,15,25,.48) 43%, transparent 75%) }
+.lead { grid-row: span 2; min-height: 460px }
+.overlay { position: relative; z-index: 1; padding: clamp(20px, 3vw, 38px) }
+.tag { color: #b5dfff; display: block; margin-bottom: 9px }
+.lead h2 { font: 500 clamp(30px, 3.7vw, 52px)/1.08 var(--serif); letter-spacing: -.035em; max-width: 540px }
+.overlay p { color: #d2e0eb; margin-top: 12px; max-width: 490px }
+.text-link { display: inline-block; margin-top: 16px; font-weight: 600 }
+h3 { font-size: clamp(20px, 2vw, 27px); line-height: 1.2 }
+.services { background: #f1f4f6; color: #102737; padding-block: 76px 86px; color-scheme: light }
+.services .eyebrow { color: #2853c7 }
+.services h2,.contact h2 { font: 500 clamp(36px, 5vw, 65px)/1.1 var(--serif); letter-spacing: -.045em; margin: 16px 0 30px }
+.cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px }
+.cards article { background: white; border: 1px solid #d6e0e6 }
+.cards img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block }
+.card-body { padding: 22px }
+.number { color: #345bc1 }
+.card-body h3 { margin: 9px 0 }
+.card-body p { color: #425868 }
+.contact { padding-block: 80px }
+.contact h2 { margin-bottom: 12px }
+.contact p, footer, small { color: var(--muted) }
+small { display: block; margin-top: 10px }
+footer { border-top: 1px solid var(--border); padding-block: 28px; display: flex; justify-content: space-between; gap: 16px; align-items: center; font-size: 13px }
+footer .brand { color: var(--text) }
+@media(max-width: 720px) {
+ .wrap { width: calc(100% - 36px) }
+ .site-header { min-height: 66px; flex-wrap: wrap; padding-block: 14px }
+ nav { gap: 12px; font-size: 12px; flex-wrap: wrap }
+ .nav-cta { padding: 6px 9px }
+ .feature-grid { grid-template-columns: 1fr; grid-template-rows: auto; padding-bottom: 42px }
+ .lead { grid-row: auto; min-height: 350px }
+ .cards { grid-template-columns: 1fr }
+ .services,.contact { padding-block: 45px }
+ footer { flex-wrap: wrap }
+}
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
