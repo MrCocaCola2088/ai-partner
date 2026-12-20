@@ -213,8 +213,8 @@
     ],
     "contactEyebrow": "START A CONVERSATION",
     "contactTitle": "What’s your next move?",
-    "contactText": "Tell us the challenge in your company. We reply on WhatsApp or by email.",
-    "contactCta": "Message on WhatsApp"
+    "contactText": "Leave your email, phone number, and topic. The message is optional. We reply by email or WhatsApp.",
+    "contactCta": "Send inquiry"
   },
   "CookieBanner": {
     "description": "We use configurable cookies and analytics to improve the experience and measure commercial performance.",
