@@ -5,6 +5,7 @@ import {countryCodes, defaultCountryCode} from '@/lib/country-codes';
 import {siteConfig, whatsappHref} from '@/lib/site';
 
 const topics = ['strategy', 'product', 'operations', 'plans', 'other'] as const;
+const formSubmitUrl = `https://formsubmit.co/ajax/${siteConfig.email}`;
 
 const copy = {
   es: {
@@ -15,8 +16,10 @@ const copy = {
     message: 'Mensaje',
     optional: 'opcional',
     submit: 'Enviar consulta',
+    sending: 'Enviando…',
     whatsapp: 'Enviar por WhatsApp',
-    success: 'Se abrió tu correo con la consulta. Si no lo ves, escribinos a',
+    success: 'Recibimos tu consulta. Te vamos a responder a este correo.',
+    error: 'No se pudo enviar la consulta. Probá de nuevo o escribinos a',
     topics: {
       strategy: 'Estrategia de IA',
       product: 'Innovación de producto',
@@ -33,8 +36,10 @@ const copy = {
     message: 'Message',
     optional: 'optional',
     submit: 'Send inquiry',
+    sending: 'Sending…',
     whatsapp: 'Send on WhatsApp',
-    success: 'Your email app opened with the inquiry. If you do not see it, write to',
+    success: 'We received your inquiry. We will reply to this email.',
+    error: 'The inquiry could not be sent. Try again or write to',
     topics: {
       strategy: 'AI strategy',
       product: 'Product innovation',
@@ -45,31 +50,35 @@ const copy = {
   },
 } as const;
 
-function buildInquiry(locale: string, data: FormData) {
+function inquiryFields(locale: string, data: FormData) {
   const t = locale === 'en' ? copy.en : copy.es;
   const topicKey = String(data.get('topic') ?? 'other') as (typeof topics)[number];
   const topic = t.topics[topicKey] ?? t.topics.other;
+  const email = String(data.get('email') ?? '').trim();
   const phone = `${String(data.get('countryCode') ?? defaultCountryCode)} ${String(data.get('phone') ?? '').trim()}`;
   const message = String(data.get('message') ?? '').trim();
-  const lines = [
-    locale === 'en' ? 'Hi, I want to talk with AI Partner.' : 'Hola, quiero hablar con AI Partner.',
-    `${t.email}: ${String(data.get('email') ?? '').trim()}`,
-    `${t.phone}: ${phone}`,
-    `${t.topic}: ${topic}`,
-  ];
-  if (message) {
-    lines.push(`${t.message}: ${message}`);
-  }
   return {
+    email,
+    phone,
+    topic,
+    message,
     subject: locale === 'en' ? `AI Partner inquiry: ${topic}` : `Consulta AI Partner: ${topic}`,
-    body: lines.join('\n'),
+    body: [
+      locale === 'en' ? 'Hi, I want to talk with AI Partner.' : 'Hola, quiero hablar con AI Partner.',
+      `${t.email}: ${email}`,
+      `${t.phone}: ${phone}`,
+      `${t.topic}: ${topic}`,
+      message ? `${t.message}: ${message}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n'),
   };
 }
 
 export function ContactForm({locale}: {locale: string}) {
   const t = locale === 'en' ? copy.en : copy.es;
   const lang = locale === 'en' ? 'en' : 'es';
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const countries = useMemo(
     () =>
       countryCodes.map((country) => ({
@@ -79,23 +88,58 @@ export function ContactForm({locale}: {locale: string}) {
     [lang],
   );
 
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const inquiry = buildInquiry(locale, new FormData(event.currentTarget));
-    window.location.href = `mailto:${siteConfig.email}?subject=${encodeURIComponent(inquiry.subject)}&body=${encodeURIComponent(inquiry.body)}`;
-    setSent(true);
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    if (String(data.get('_honey') ?? '').trim()) {
+      setStatus('sent');
+      return;
+    }
+
+    const inquiry = inquiryFields(locale, data);
+    setStatus('sending');
+
+    try {
+      const response = await fetch(formSubmitUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          email: inquiry.email,
+          phone: inquiry.phone,
+          topic: inquiry.topic,
+          message: inquiry.message || (locale === 'en' ? '(no message)' : '(sin mensaje)'),
+          _subject: inquiry.subject,
+          _replyto: inquiry.email,
+          _template: 'table',
+          _captcha: 'false',
+          _url: `${siteConfig.siteUrl}/#contacto`,
+        }),
+      });
+      const result = (await response.json()) as {success?: string | boolean; message?: string};
+      if (!response.ok || result.success === false || result.success === 'false') {
+        throw new Error(result.message || 'FormSubmit rejected the inquiry');
+      }
+      form.reset();
+      setStatus('sent');
+    } catch {
+      setStatus('error');
+    }
   }
 
   function onWhatsApp(event: MouseEvent<HTMLButtonElement>) {
     const form = event.currentTarget.form;
     if (!form || !form.reportValidity()) return;
-    const inquiry = buildInquiry(locale, new FormData(form));
+    const inquiry = inquiryFields(locale, new FormData(form));
     window.open(whatsappHref(inquiry.body), '_blank', 'noopener,noreferrer');
-    setSent(true);
   }
 
   return (
     <form className="consulting-contact-form" onSubmit={onSubmit}>
+      <input className="consulting-honey" type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <div className="consulting-field">
         <label htmlFor="contact-email">{t.email}</label>
         <input id="contact-email" required name="email" type="email" autoComplete="email" />
@@ -136,16 +180,17 @@ export function ContactForm({locale}: {locale: string}) {
         <textarea id="contact-message" name="message" rows={4} maxLength={1000} />
       </div>
       <div className="consulting-contact-actions">
-        <button className="consulting-button" type="submit">
-          {t.submit} <span>↗</span>
+        <button className="consulting-button" type="submit" disabled={status === 'sending'}>
+          {status === 'sending' ? t.sending : t.submit} <span>↗</span>
         </button>
         <button className="consulting-button consulting-button-secondary" type="button" onClick={onWhatsApp}>
           {t.whatsapp}
         </button>
       </div>
-      {sent && (
-        <p className="consulting-contact-success">
-          {t.success}{' '}
+      {status === 'sent' && <p className="consulting-contact-success">{t.success}</p>}
+      {status === 'error' && (
+        <p className="consulting-contact-error">
+          {t.error}{' '}
           <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.
         </p>
       )}

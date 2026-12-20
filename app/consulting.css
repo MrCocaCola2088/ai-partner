@@ -299,6 +299,7 @@ body {
 }
 
 .consulting-contact-form {
+  position: relative;
   display: grid;
   gap: 16px;
   max-width: 640px;
@@ -357,8 +358,21 @@ body {
   border: 1px solid var(--line);
 }
 
-.consulting-contact-success a {
+.consulting-contact-success a,
+.consulting-contact-error a {
   color: var(--cyan);
+}
+
+.consulting-contact-error {
+  color: #ffb4b4;
+}
+
+.consulting-honey {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }
 
 .consulting-footer {
