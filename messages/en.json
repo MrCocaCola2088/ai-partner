@@ -7,8 +7,15 @@
     "preguntas": "FAQ",
     "contacto": "Contact",
     "blog": "Blog",
-    "cta": "I want my WhatsApp agent",
+    "cta": "Get in touch",
+    "capabilities": "Capabilities",
+    "insights": "Insights",
+    "menu": "Main navigation",
     "toggleMenu": "Open or close menu"
+  },
+  "Language": {
+    "label": "Language",
+    "other": "Other"
   },
   "TopBar": {
     "text": "Try how an AI agent replies on WhatsApp.",
@@ -63,7 +70,7 @@
   "Agents": {
     "eyebrow": "The agents",
     "title": "AI agents ready to work in your business.",
-    "audience": "Built for shops, clinics and practices, hardware stores, distributors and real estate agencies with 3 to 50 people.",
+    "audience": "Built for businesses with 3 to 50 people: shops, clinics, hardware stores, real estate agencies, restaurants, workshops, salons and academies.",
     "items": [
       {"title": "WhatsApp service agent", "description": "Answers questions right away, shows your catalog and prices, and books appointments or visits."},
       {"title": "Quoting agent", "description": "Builds and sends quotes from your products and prices, in minutes."},
@@ -148,8 +155,66 @@
     "clinics": "Agent for clinics and practices",
     "realEstate": "Agent for real estate agencies",
     "hardware": "Agent for hardware stores and distributors",
+    "restaurants": "Agent for restaurants and delivery",
+    "workshops": "Agent for auto repair shops",
+    "salons": "Agent for salons and barbershops",
+    "academies": "Agent for academies and courses",
     "company": "AI Partner is a sole proprietorship registered in Santa Cruz, Bolivia. NIT 5861862012.",
-    "copyright": "© 2026 AI Partner. Made in Bolivia"
+    "copyright": "© 2026 AI Partner. Made in Bolivia",
+    "tagline": "Strategy · Technology · Transformation"
+  },
+  "Consulting": {
+    "heroEyebrow": "AI STRATEGY & TRANSFORMATION",
+    "heroTitle": "Make your next",
+    "heroTitleEm": "intelligent move.",
+    "heroIntro": "Practical AI strategy, thoughtful engineering, and a clear path from ambition to business impact.",
+    "heroCta": "Explore our capabilities",
+    "insightsLabel": "Featured insights",
+    "leadAlt": "Luminous blue sculptural ribbons",
+    "leadTag": "FEATURED PERSPECTIVE",
+    "leadTitle": "From AI ambition to measurable impact",
+    "leadText": "A practical framework for leaders navigating the next wave of transformation.",
+    "leadLink": "Explore capabilities",
+    "signalsAlt": "A field of illuminated particles",
+    "signalsTag": "PERSPECTIVE",
+    "signalsTitle": "Signals shaping enterprise AI",
+    "innovationAlt": "Layered violet and blue ribbons",
+    "innovationTag": "FIELD NOTE",
+    "innovationTitle": "Designing for human judgment",
+    "servicesEyebrow": "WHAT WE DO",
+    "servicesTitle": "Capabilities built for change.",
+    "cards": [
+      {"title": "AI strategy", "text": "Define the opportunities, operating model, and roadmap for responsible growth."},
+      {"title": "Product innovation", "text": "Turn promising ideas into useful AI-powered products and experiences."},
+      {"title": "Intelligent operations", "text": "Bring automation into everyday workflows with people in control."}
+    ],
+    "plansEyebrow": "MONTHLY PLANS",
+    "plansTitle": "Three plans. USD 300, 600, and 1000.",
+    "plansLink": "See plans",
+    "plans": [
+      {
+        "name": "BASIC",
+        "price": "USD 300",
+        "summary": "Consulting, CRM, and chatbot.",
+        "items": ["Access to consulting", "Basic CRM for 5 users", "AI chatbot"]
+      },
+      {
+        "name": "FDE",
+        "price": "USD 600",
+        "summary": "Implementation and connected marketing.",
+        "items": ["FDE work", "Solution optimization", "Marketing connected to the business"]
+      },
+      {
+        "name": "FULL",
+        "price": "USD 1000",
+        "summary": "Everything above, plus your own team.",
+        "items": ["The USD 300 and USD 600 plans", "Your own agent team", "Cover for 30 days of vacation or sick leave"]
+      }
+    ],
+    "contactEyebrow": "START A CONVERSATION",
+    "contactTitle": "What’s your next move?",
+    "contactText": "Tell us the challenge in your company. We reply on WhatsApp or by email.",
+    "contactCta": "Message on WhatsApp"
   },
   "CookieBanner": {
     "description": "We use configurable cookies and analytics to improve the experience and measure commercial performance.",
