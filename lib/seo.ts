@@ -77,6 +77,18 @@ export const routeSeo = {
         'Message us and we will show you how an AI agent would work in your business. Monthly subscription, implementation included.',
     },
   },
+  privacidad: {
+    es: {
+      title: 'Política de privacidad | AI Partner',
+      description:
+        'Cómo AI Partner trata los datos del sitio, los formularios, WhatsApp y las preferencias del navegador. Santa Cruz, Bolivia.',
+    },
+    en: {
+      title: 'Privacy policy | AI Partner',
+      description:
+        'How AI Partner handles site data, forms, WhatsApp messages and browser preferences. Santa Cruz, Bolivia.',
+    },
+  },
 } as const;
 
 type SeoCopy = {
@@ -123,6 +135,22 @@ export function pageMetadata(locale: string, path: string, copy: SeoCopy): Metad
       images: [image],
     },
     robots: {index: true, follow: true},
+  };
+}
+
+export function privacyMetadata(locale: string): Metadata {
+  const copy = locale === 'en' ? routeSeo.privacidad.en : routeSeo.privacidad.es;
+  const path = locale === 'en' ? '/privacy' : '/privacidad';
+  const metadata = pageMetadata(locale, path, copy);
+  return {
+    ...metadata,
+    alternates: {
+      canonical: absoluteUrl(locale, path),
+      languages: {
+        'es-BO': absoluteUrl('es', '/privacidad'),
+        en: absoluteUrl('en', '/privacy'),
+      },
+    },
   };
 }
 

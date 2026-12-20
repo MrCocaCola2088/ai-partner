@@ -11,6 +11,8 @@ const pages = [
   '/agente-ia-whatsapp/',
   '/ia-para-clinicas/',
   '/tecnologias/',
+  '/privacidad/',
+  '/en/privacy/',
 ] as const;
 
 async function pinLanguage(page: Page, language: 'es' | 'en') {
@@ -47,15 +49,17 @@ test('smoke: homepage sections and language toggle are visible', async ({page}) 
   await pinLanguage(page, 'en');
   const response = await page.goto('/en/');
   expect(response?.status()).toBe(200);
-  await expect(page.getByRole('heading', {name: /Make your next/i})).toBeVisible();
-  await expect(page.getByRole('link', {name: 'Capabilities', exact: true})).toBeVisible();
-  await expect(page.getByRole('link', {name: 'Insights', exact: true})).toBeVisible();
+  await expect(page.getByRole('heading', {name: /Your business answering WhatsApp/i})).toBeVisible();
+  await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Plans', exact: true})).toBeVisible();
+  await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Blog', exact: true})).toBeVisible();
   await expect(page.getByRole('button', {name: 'Español'})).toBeVisible();
   await expect(page.getByRole('button', {name: 'English'})).toBeVisible();
-  await expect(page.locator('#capacidades')).toBeVisible();
-  await expect(page.locator('#perspectivas')).toBeVisible();
+  await expect(page.locator('#proceso')).toBeVisible();
+  await expect(page.locator('#rubros')).toBeVisible();
+  await expect(page.locator('#planes')).toBeVisible();
   await expect(page.locator('#contacto')).toBeVisible();
   await expect(page.locator('.consulting-contact-form')).toBeVisible();
+  await expect(page.getByRole('link', {name: /See the WhatsApp demo/i}).first()).toBeVisible();
 });
 
 test('every homepage and key-page hyperlink checks out', async ({page, request}) => {

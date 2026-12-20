@@ -4,7 +4,7 @@ import {FormEvent, MouseEvent, useMemo, useState} from 'react';
 import {countryCodes, defaultCountryCode} from '@/lib/country-codes';
 import {siteConfig, whatsappHref} from '@/lib/site';
 
-const topics = ['strategy', 'product', 'operations', 'plans', 'other'] as const;
+const topics = ['whatsapp', 'plans', 'diagnosis', 'other'] as const;
 const formSubmitUrl = `https://formsubmit.co/ajax/${siteConfig.email}`;
 
 const copy = {
@@ -21,10 +21,9 @@ const copy = {
     success: 'Recibimos tu consulta. Te vamos a responder a este correo.',
     error: 'No se pudo enviar la consulta. Probá de nuevo o escribinos a',
     topics: {
-      strategy: 'Estrategia de IA',
-      product: 'Innovación de producto',
-      operations: 'Operaciones inteligentes',
+      whatsapp: 'Agente de WhatsApp',
       plans: 'Planes y precios',
+      diagnosis: 'Diagnóstico',
       other: 'Otro',
     },
   },
@@ -41,10 +40,9 @@ const copy = {
     success: 'We received your inquiry. We will reply to this email.',
     error: 'The inquiry could not be sent. Try again or write to',
     topics: {
-      strategy: 'AI strategy',
-      product: 'Product innovation',
-      operations: 'Intelligent operations',
+      whatsapp: 'WhatsApp agent',
       plans: 'Plans and pricing',
+      diagnosis: 'Diagnosis',
       other: 'Other',
     },
   },

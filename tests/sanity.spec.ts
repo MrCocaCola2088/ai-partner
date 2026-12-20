@@ -7,7 +7,7 @@ test.beforeEach(async ({page}) => {
 });
 
 test('sanity: key pages return 200 and show the brand', async ({page, request}) => {
-  for (const path of ['/', '/en/', '/precios/', '/en/precios/', '/blog/']) {
+  for (const path of ['/', '/en/', '/precios/', '/en/precios/', '/blog/', '/privacidad/', '/en/privacy/']) {
     const response = await request.get(path);
     expect(response.status(), path).toBe(200);
   }
