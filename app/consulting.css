@@ -122,6 +122,9 @@ body {
   padding: 14px 20px;
   margin-top: 25px;
   font-weight: 600;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
 }
 
 .consulting-button:hover {
@@ -277,7 +280,7 @@ body {
 }
 
 .consulting-contact {
-  padding-block: 80px;
+  padding-block: 80px 140px;
 }
 
 .consulting-contact h2 {
@@ -293,6 +296,69 @@ body {
 .consulting-contact small {
   display: block;
   margin-top: 10px;
+}
+
+.consulting-contact-form {
+  display: grid;
+  gap: 16px;
+  max-width: 640px;
+  margin: 28px 0 8px;
+}
+
+.consulting-field {
+  display: grid;
+  gap: 8px;
+}
+
+.consulting-contact-form label {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.consulting-contact-form label span {
+  color: var(--muted);
+}
+
+.consulting-contact-form input,
+.consulting-contact-form select,
+.consulting-contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  padding: 12px 14px;
+  font: inherit;
+}
+
+.consulting-contact-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.consulting-phone-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.9fr) minmax(0, 1.1fr);
+  gap: 16px;
+}
+
+.consulting-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.consulting-contact-actions .consulting-button {
+  margin-top: 0;
+}
+
+.consulting-button-secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.consulting-contact-success a {
+  color: var(--cyan);
 }
 
 .consulting-footer {
@@ -418,7 +484,8 @@ body {
 
   .consulting-feature-grid,
   .consulting-cards,
-  .consulting-plan-grid {
+  .consulting-plan-grid,
+  .consulting-phone-row {
     grid-template-columns: 1fr;
   }
 
@@ -433,9 +500,12 @@ body {
   }
 
   .consulting-services,
-  .consulting-contact,
   .consulting-plans {
     padding-block: 45px;
+  }
+
+  .consulting-contact {
+    padding-block: 45px 160px;
   }
 
   .consulting-footer {

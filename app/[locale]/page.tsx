@@ -1,13 +1,9 @@
 import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
+import {ContactForm} from '@/components/contact-form';
 import {Link} from '@/i18n/navigation';
 import {pageMetadata, routeSeo} from '@/lib/seo';
-import {siteConfig, whatsappHref} from '@/lib/site';
-
-const startMessage = {
-  es: 'Hola, quiero hablar con AI Partner.',
-  en: 'Hi, I want to talk with AI Partner.',
-};
+import {siteConfig} from '@/lib/site';
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
   const {locale} = await params;
@@ -19,7 +15,6 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
   const {locale} = await params;
   setRequestLocale(locale);
   const t = await getTranslations({locale});
-  const lang = locale === 'en' ? 'en' : 'es';
 
   return (
     <main>
@@ -134,9 +129,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
         </div>
         <h2>{t('Consulting.contactTitle')}</h2>
         <p>{t('Consulting.contactText')}</p>
-        <a className="consulting-button" href={whatsappHref(startMessage[lang])} target="_blank" rel="noreferrer">
-          {t('Consulting.contactCta')} <span>↗</span>
-        </a>
+        <ContactForm locale={locale} />
         <small>
           {siteConfig.email} · {siteConfig.phoneDisplay} · {siteConfig.city}
         </small>

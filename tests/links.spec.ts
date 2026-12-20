@@ -55,6 +55,7 @@ test('smoke: homepage sections and language toggle are visible', async ({page}) 
   await expect(page.locator('#capacidades')).toBeVisible();
   await expect(page.locator('#perspectivas')).toBeVisible();
   await expect(page.locator('#contacto')).toBeVisible();
+  await expect(page.locator('.consulting-contact-form')).toBeVisible();
 });
 
 test('every homepage and key-page hyperlink checks out', async ({page, request}) => {
