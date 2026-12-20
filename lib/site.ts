@@ -21,7 +21,7 @@ export const siteConfig = {
   assessmentUrl:
     process.env.NEXT_PUBLIC_ASSESSMENT_URL ?? 'https://forms.office.com/r/WjYk0T7Kt5',
   exchangeRate: Number(process.env.NEXT_PUBLIC_BOB_EXCHANGE_RATE ?? DEFAULT_BOB_EXCHANGE_RATE),
-  pricesUsd: [250, 500, 900] as const,
+  pricesUsd: [300, 600, 1000] as const,
   ogImagePath: '/og-image.png',
 };
 
@@ -48,6 +48,12 @@ export function getLocalizedPath(locale: string, path = '') {
     return normalized || '/';
   }
   return `/${locale}${normalized}`;
+}
+
+/** Homepage hash links. Spanish stays on `/#...`; English uses `/en/#...`. */
+export function homeHashHref(locale: string, hash: string) {
+  const id = hash.startsWith('#') ? hash : `#${hash}`;
+  return locale === 'en' ? `/en/${id}` : `/${id}`;
 }
 
 export function whatsappHref(message: string) {

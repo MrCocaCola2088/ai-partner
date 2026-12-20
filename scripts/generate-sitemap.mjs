@@ -1,7 +1,7 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 
 const site = 'https://ai-partner.website';
-const lastmod = '2026-11-27';
+const lastmod = '2026-12-20';
 
 function slugs(file) {
   const text = readFileSync(new URL(file, import.meta.url), 'utf8');
@@ -17,6 +17,8 @@ const landingSlugs = slugs('../lib/landings.ts');
 
 const esPages = [
   ['/', '1.0'],
+  ['/socio-de-ia-bolivia', '0.9'],
+  ['/ai-partner-bolivia', '0.9'],
   ['/precios', '0.9'],
   ['/diagnostico', '0.9'],
   ...landingSlugs.map((slug) => [`/${slug}`, '0.8']),

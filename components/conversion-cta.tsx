@@ -18,8 +18,8 @@ export function ConversionCta({locale}: {locale: string}) {
           </h2>
           <p className="mt-3 text-base leading-7 text-slate-700 dark:text-slate-200">
             {es
-              ? 'Escribinos y te mostramos cómo funcionaría en tu negocio, sin compromiso. Los planes son Básico (USD 250/mes), Crecimiento (USD 500/mes) y Pro (USD 900/mes), con implementación incluida.'
-              : 'Message us and we will show you how it would work in your business, with no obligation. Plans are Basic (USD 250/month), Growth (USD 500/month) and Pro (USD 900/month), with implementation included.'}
+              ? 'Escribinos y te mostramos cómo funcionaría en tu negocio, sin compromiso. Los planes son Básico (USD 300/mes), FDE (USD 600/mes) y Completo (USD 1000/mes).'
+              : 'Message us and we will show you how it would work in your business, with no obligation. Plans are Basic (USD 300/month), FDE (USD 600/month) and Full (USD 1000/month).'}
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">

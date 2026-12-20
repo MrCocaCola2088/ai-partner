@@ -69,15 +69,18 @@ export default async function BlogArticlePage({
         {lang === 'es' ? (
           <>
             Los planes publicados están en <Link className="text-cyan-200 underline" href="/precios">precios</Link>: Básico
-            USD 250, Crecimiento USD 500 y Pro USD 900 al mes, con implementación incluida. Si querés verlo en tu negocio,
-            escribinos por{' '}
-            <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>.
+            USD 300, FDE USD 600 y Completo USD 1000 al mes. Si querés verlo en tu negocio, escribinos por{' '}
+            <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>. AI Partner es tu{' '}
+            <Link className="text-cyan-200 underline" href="/socio-de-ia-bolivia">socio de IA en Bolivia</Link>
+            {' '}y también podés leer <Link className="text-cyan-200 underline" href="/ai-partner-bolivia">AI Partner Bolivia</Link>.
           </>
         ) : (
           <>
-            Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 250,
-            Growth USD 500 and Pro USD 900 per month, with implementation included. To see it in your business, message us
-            on <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>.
+            Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 300,
+            FDE USD 600 and Full USD 1000 per month. To see it in your business, message us
+            on <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>. AI Partner is your{' '}
+            <Link className="text-cyan-200 underline" href="/socio-de-ia-bolivia">AI partner in Bolivia</Link>
+            {' '}and you can also read <Link className="text-cyan-200 underline" href="/ai-partner-bolivia">AI Partner Bolivia</Link>.
           </>
         )}
       </p>

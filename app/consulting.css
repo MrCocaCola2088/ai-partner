@@ -96,8 +96,8 @@ body {
 }
 
 .consulting-hero h1 {
-  font: 500 clamp(52px, 8vw, 112px)/0.99 var(--serif);
-  letter-spacing: -0.065em;
+  font: 500 clamp(42px, 6.4vw, 88px)/1.02 var(--serif);
+  letter-spacing: -0.055em;
   margin: 24px 0;
 }
 
@@ -377,16 +377,136 @@ body {
 
 .consulting-footer {
   border-top: 1px solid var(--line);
-  padding-block: 28px;
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  align-items: center;
+  padding-block: 36px 160px;
+  display: grid;
+  gap: 22px;
   font-size: 13px;
 }
 
 .consulting-footer .consulting-brand {
   color: var(--text);
+}
+
+.consulting-footer-line {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.consulting-footer-nav,
+.consulting-footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+
+.consulting-footer-nav a,
+.consulting-footer-contact a {
+  color: #d5e4ee;
+  padding-block: 6px;
+}
+
+.consulting-footer-nav a:hover,
+.consulting-footer-contact a:hover {
+  color: var(--cyan);
+}
+
+.consulting-explore {
+  padding-block: 20px 40px;
+}
+
+.consulting-explore h2,
+.consulting-inner h1,
+.consulting-inner h2,
+.consulting-inner-cta h2 {
+  font: 500 clamp(32px, 4.4vw, 52px)/1.12 var(--serif);
+  letter-spacing: -0.04em;
+}
+
+.consulting-explore h2 {
+  margin: 16px 0 18px;
+}
+
+.consulting-explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.consulting-explore-grid a {
+  border: 1px solid var(--line);
+  padding: 14px 16px;
+  color: var(--text);
+}
+
+.consulting-explore-grid a:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+.consulting-inner {
+  padding-bottom: 80px;
+}
+
+.consulting-inner-hero {
+  padding-block: clamp(42px, 7vw, 84px) 28px;
+}
+
+.consulting-inner h1 {
+  margin: 18px 0 20px;
+  max-width: 16ch;
+}
+
+.consulting-inner-section {
+  padding-block: 18px 10px;
+}
+
+.consulting-inner-section h2 {
+  margin-bottom: 14px;
+}
+
+.consulting-inner-copy,
+.consulting-inner-note,
+.consulting-inner-cta p {
+  max-width: 720px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.consulting-inner-copy a,
+.consulting-inner-note a {
+  color: var(--cyan);
+}
+
+.consulting-inner-note {
+  margin-top: 24px;
+}
+
+.consulting-inner-cta {
+  padding-block: 36px 20px;
+}
+
+.consulting-plan-period {
+  margin-left: 6px;
+  font: 500 16px/1 Inter, 'Segoe UI', Arial, sans-serif;
+  color: #425868;
+}
+
+.consulting-faq details {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 18px 20px;
+  margin-bottom: 12px;
+}
+
+.consulting-faq summary {
+  color: var(--text);
+}
+
+.consulting-faq p {
+  color: var(--muted);
 }
 
 a:focus-visible,
@@ -499,7 +619,8 @@ body {
   .consulting-feature-grid,
   .consulting-cards,
   .consulting-plan-grid,
-  .consulting-phone-row {
+  .consulting-phone-row,
+  .consulting-explore-grid {
     grid-template-columns: 1fr;
   }
 
@@ -523,7 +644,7 @@ body {
   }
 
   .consulting-footer {
-    flex-wrap: wrap;
+    padding-bottom: 220px;
   }
 }
 

@@ -31,8 +31,8 @@ export default async function TechnologiesPage({params}: {params: Promise<{local
           </p>
           <p>
             {es
-              ? 'En el plan Pro conectamos esos agentes con el sistema que ya usás: planillas, sistema de ventas o facturación. El plan Básico y el plan Crecimiento cubren la atención, las cotizaciones y el seguimiento sin esa conexión.'
-              : 'On the Pro plan we connect those agents to the system you already use: spreadsheets, sales software or invoicing. Basic and Growth cover service, quotes and follow-up without that connection.'}
+              ? 'En el plan Completo se puede conectar el trabajo con el sistema que ya usás: planillas, sistema de ventas o facturación. Básico y FDE cubren consultoría, chatbot e implementación sin esa conexión.'
+              : 'On the Full plan the work can connect to the system you already use: spreadsheets, sales software or invoicing. Basic and FDE cover consulting, chatbot and implementation without that connection.'}
           </p>
           <p>
             {es ? (

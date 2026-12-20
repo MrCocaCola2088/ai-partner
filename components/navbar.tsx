@@ -3,11 +3,11 @@
 import {useLocale, useTranslations} from 'next-intl';
 import {LocaleSwitcher} from '@/components/locale-switcher';
 import {Link} from '@/i18n/navigation';
+import {homeHashHref} from '@/lib/site';
 
 export function Navbar() {
   const t = useTranslations('Nav');
   const locale = useLocale();
-  const prefix = `/${locale}`;
 
   return (
     <header className="consulting-header consulting-wrap">
@@ -18,11 +18,11 @@ export function Navbar() {
         AI Partner<span className="consulting-dot">.</span>
       </Link>
       <nav className="consulting-nav" aria-label={t('menu')}>
-        <a href={`${prefix}/#capacidades`}>{t('capabilities')}</a>
-        <a href={`${prefix}/#perspectivas`}>{t('insights')}</a>
+        <a href={homeHashHref(locale, 'capacidades')}>{t('capabilities')}</a>
+        <a href={homeHashHref(locale, 'perspectivas')}>{t('insights')}</a>
         <Link href="/precios">{t('pricing')}</Link>
         <LocaleSwitcher />
-        <a className="consulting-nav-cta" href={`${prefix}/#contacto`}>
+        <a className="consulting-nav-cta" href={homeHashHref(locale, 'contacto')}>
           {t('cta')} ↗
         </a>
       </nav>

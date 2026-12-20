@@ -65,8 +65,8 @@ export default async function LandingRoute({
         </h2>
         <p className="mt-4 max-w-3xl text-base leading-8 text-slate-600 dark:text-slate-300">
           {lang === 'es'
-            ? 'Básico USD 250 al mes, Crecimiento USD 500 y Pro USD 900. La implementación está incluida y no hay contrato de permanencia. Los precios se facturan en bolivianos al tipo de cambio del día.'
-            : 'Basic is USD 250 per month, Growth USD 500 and Pro USD 900. Implementation is included and there is no lock-in contract. Prices are billed in bolivianos at the day’s exchange rate.'}
+            ? 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. Los precios se facturan en bolivianos al tipo de cambio del día.'
+            : 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. Prices are billed in bolivianos at the day’s exchange rate.'}
         </p>
         <div className="mt-6">
           <PricingTable locale={locale} />

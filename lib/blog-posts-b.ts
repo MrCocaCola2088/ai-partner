@@ -17,8 +17,8 @@ export const blogPostsB: BlogPost[] = [
       {
         paragraphs: [
           {
-            es: 'Preguntar por el ROI de la IA es razonable. Contratar un plan de USD 250, USD 500 o USD 900 al mes sin una forma de mirar si sirvió no lo es. El problema aparece cuando el retorno se presenta como un porcentaje cerrado antes de conocer el proceso. Esta nota propone una medición chica, observable y honesta para una PyME en Bolivia. No trae un “retorno típico” porque ese número, dicho así, sería inventado.',
-            en: 'Asking about AI ROI is reasonable. Hiring a plan of USD 250, USD 500 or USD 900 per month with no way to see whether it helped is not. The problem appears when the return is presented as a closed percentage before the process is known. This note proposes a small, observable and honest measurement for an SMB in Bolivia. It does not bring a “typical return” because that number, stated that way, would be invented.',
+            es: 'Preguntar por el ROI de la IA es razonable. Contratar un plan de USD 300, USD 600 o USD 1000 al mes sin una forma de mirar si sirvió no lo es. El problema aparece cuando el retorno se presenta como un porcentaje cerrado antes de conocer el proceso. Esta nota propone una medición chica, observable y honesta para una PyME en Bolivia. No trae un “retorno típico” porque ese número, dicho así, sería inventado.',
+            en: 'Asking about AI ROI is reasonable. Hiring a plan of USD 300, USD 600 or USD 1000 per month with no way to see whether it helped is not. The problem appears when the return is presented as a closed percentage before the process is known. This note proposes a small, observable and honest measurement for an SMB in Bolivia. It does not bring a “typical return” because that number, stated that way, would be invented.',
           },
           {
             es: 'Medir no requiere un tablero sofisticado el primer mes. Requiere una línea de base: cómo se hace la tarea hoy, cuánto tarda una muestra real y qué error ya ocurre. Después se compara la misma tarea con el flujo nuevo. Si no hay línea de base, cualquier cifra posterior es un relato.',
@@ -43,8 +43,8 @@ export const blogPostsB: BlogPost[] = [
         heading: {es: 'Cómo relacionarlo con el costo del plan', en: 'How to relate it to the plan cost'},
         paragraphs: [
           {
-            es: 'El costo conocido está publicado: USD 250, USD 500 o USD 900 por mes, más las licencias que ya pagues de ChatGPT, Claude o de la herramienta de automatización. El retorno no es una fórmula universal. Una forma simple es comparar ese costo mensual con las horas de la muestra extrapoladas con cuidado, y decir en voz alta qué suposición usaste. Si la suposición es frágil, el número también lo es. Preferimos esa frase a un ROI de dos decimales.',
-            en: 'The known cost is published: USD 250, USD 500 or USD 900 per month, plus the ChatGPT, Claude or automation licenses you already pay. The return is not a universal formula. A simple way is to compare that monthly cost with the sample hours extrapolated carefully, and to say out loud which assumption you used. If the assumption is fragile, the number is too. We prefer that sentence to an ROI with two decimals.',
+            es: 'El costo conocido está publicado: USD 300, USD 600 o USD 1000 por mes, más las licencias que ya pagues de ChatGPT, Claude o de la herramienta de automatización. El retorno no es una fórmula universal. Una forma simple es comparar ese costo mensual con las horas de la muestra extrapoladas con cuidado, y decir en voz alta qué suposición usaste. Si la suposición es frágil, el número también lo es. Preferimos esa frase a un ROI de dos decimales.',
+            en: 'The known cost is published: USD 300, USD 600 or USD 1000 per month, plus the ChatGPT, Claude or automation licenses you already pay. The return is not a universal formula. A simple way is to compare that monthly cost with the sample hours extrapolated carefully, and to say out loud which assumption you used. If the assumption is fragile, the number is too. We prefer that sentence to an ROI with two decimals.',
           },
           {
             es: 'También hay retorno que no es hora: una respuesta fuera de horario que sigue el texto aprobado, o un reporte que ya no depende de una sola persona. Eso se puede describir sin convertirlo en plata inventada. “El sábado el agente responde el horario y deriva las quejas” es una observación. “Eso vale USD 4.000 al mes” sin una cuenta es un adorno.',
@@ -69,16 +69,16 @@ export const blogPostsB: BlogPost[] = [
         heading: {es: 'Empezar por la medición, no por la herramienta', en: 'Start with the measurement, not the tool'},
         paragraphs: [
           {
-            es: 'Si todavía no hay un agente, escribinos por WhatsApp para elegir la tarea juntos. Llegar con “quiero IA” obliga a adivinar. Llegar con “el lunes el reporte toma la mañana de una persona y estos son los pasos” permite decir si entra en el plan de USD 250 o si hace falta más alcance. La página de precios describe los tres planes; la medición dice cuál tiene sentido.',
-            en: 'If there is no agent yet, message us on WhatsApp to choose the task together. Arriving with “I want AI” forces a guess. Arriving with “on Monday the report takes one person’s morning and these are the steps” makes it possible to say whether it fits the USD 250 plan or needs more scope. The pricing page describes the three plans; the measurement says which one makes sense.',
+            es: 'Si todavía no hay un agente, escribinos por WhatsApp para elegir la tarea juntos. Llegar con “quiero IA” obliga a adivinar. Llegar con “el lunes el reporte toma la mañana de una persona y estos son los pasos” permite decir si entra en el plan de USD 300 o si hace falta más alcance. La página de precios describe los tres planes; la medición dice cuál tiene sentido.',
+            en: 'If there is no agent yet, message us on WhatsApp to choose the task together. Arriving with “I want AI” forces a guess. Arriving with “on Monday the report takes one person’s morning and these are the steps” makes it possible to say whether it fits the USD 300 plan or needs more scope. The pricing page describes the three plans; the measurement says which one makes sense.',
           },
           {
             es: 'El impacto real se parece más a una bitácora que a un gráfico de venta. Horas de una muestra, errores, excepciones y si el equipo sigue usando el flujo al mes. Con eso se decide continuar, ajustar o parar. Sin eso, cualquier testimonio bonito es ruido, incluso si viniera de una empresa conocida. Por eso en este sitio no publicamos resultados de clientes que no podemos mostrar con esa bitácora.',
             en: 'Real impact looks more like a log than a sales chart. Hours from a sample, errors, exceptions and whether the team is still using the flow a month later. With that you decide to continue, adjust or stop. Without it, any pretty testimonial is noise, even if it came from a known company. That is why this site does not publish client results we cannot show with that log.',
           },
           {
-            es: 'Si la bitácora del primer mes muestra que la gente volvió al método viejo, el siguiente paso no es subir de plan. Es preguntar qué estorbó: una instrucción larga, un sistema que nadie abre o una excepción que aparece demasiado seguido. Ajustar eso suele costar menos que sumar otra herramienta. También podés escribirnos por WhatsApp para leer esa bitácora juntos y decidir si el plan de USD 250 sigue alcanzando o si hace falta el de USD 500 o el de USD 900.',
-            en: 'If the first month’s log shows that people went back to the old method, the next step is not to upgrade the plan. It is to ask what got in the way: a long instruction, a system nobody opens or an exception that appears too often. Fixing that usually costs less than adding another tool. You can also message us on WhatsApp to read that log together and decide whether the USD 250 plan is still enough or you need USD 500 or USD 900.',
+            es: 'Si la bitácora del primer mes muestra que la gente volvió al método viejo, el siguiente paso no es subir de plan. Es preguntar qué estorbó: una instrucción larga, un sistema que nadie abre o una excepción que aparece demasiado seguido. Ajustar eso suele costar menos que sumar otra herramienta. También podés escribirnos por WhatsApp para leer esa bitácora juntos y decidir si el plan de USD 300 sigue alcanzando o si hace falta el de USD 600 o el de USD 1000.',
+            en: 'If the first month’s log shows that people went back to the old method, the next step is not to upgrade the plan. It is to ask what got in the way: a long instruction, a system nobody opens or an exception that appears too often. Fixing that usually costs less than adding another tool. You can also message us on WhatsApp to read that log together and decide whether the USD 300 plan is still enough or you need USD 600 or USD 1000.',
           },
         ],
       },
@@ -93,15 +93,15 @@ export const blogPostsB: BlogPost[] = [
       en: 'What does a WhatsApp AI chatbot cost in Bolivia? (2026)',
     },
     description: {
-      es: 'Precios publicados en 2026: planes de USD 250, 500 y 900 al mes para un agente de WhatsApp, y qué entra en cada uno.',
-      en: 'Published 2026 prices: USD 250, 500 and 900 per month for a WhatsApp agent, and what is included in each.',
+      es: 'Precios publicados en 2026: planes de USD 300, 600 y 1000 al mes para un agente de WhatsApp, y qué entra en cada uno.',
+      en: 'Published 2026 prices: USD 300, 600 and 1000 per month for a WhatsApp agent, and what is included in each.',
     },
     sections: [
       {
         paragraphs: [
           {
-            es: 'La pregunta por el precio de un chatbot de WhatsApp en Bolivia llega antes que la pregunta por la tecnología. En 2026 la respuesta de AI Partner está publicada y no depende de una llamada para “ver el número”: el plan Básico cuesta USD 250 al mes, Crecimiento USD 500 y Pro USD 900. La implementación está incluida. Esta nota explica qué cambia entre ellos y qué costos aparte pueden existir, para que el presupuesto no tenga sorpresas escondidas en la letra chica de un tercero.',
-            en: 'The question about the price of a WhatsApp chatbot in Bolivia arrives before the question about the technology. In 2026 AI Partner’s answer is published and does not depend on a call to “see the number”: the Basic plan costs USD 250 per month, Growth USD 500 and Pro USD 900. Implementation is included. This note explains what changes between them and which separate costs can exist, so the budget has no surprises hidden in a third party’s fine print.',
+            es: 'La pregunta por el precio de un chatbot de WhatsApp en Bolivia llega antes que la pregunta por la tecnología. En 2026 la respuesta de AI Partner está publicada y no depende de una llamada para “ver el número”: el plan Básico cuesta USD 300 al mes, FDE USD 600 y Completo USD 1000. La implementación está incluida. Esta nota explica qué cambia entre ellos y qué costos aparte pueden existir, para que el presupuesto no tenga sorpresas escondidas en la letra chica de un tercero.',
+            en: 'The question about the price of a WhatsApp chatbot in Bolivia arrives before the question about the technology. In 2026 AI Partner’s answer is published and does not depend on a call to “see the number”: the Basic plan costs USD 300 per month, FDE USD 600 and Full USD 1000. Implementation is included. This note explains what changes between them and which separate costs can exist, so the budget has no surprises hidden in a third party’s fine print.',
           },
           {
             es: 'Un chatbot con IA no es un mensaje fijo de bienvenida. Es un asistente que responde con información de tu empresa, hace preguntas y deriva lo que no debe resolver. El precio del plan cubre el trabajo de diseñarlo, probarlo y acompañarlo. No es el precio de “una app de WhatsApp” genérica descargada del store.',
@@ -113,12 +113,12 @@ export const blogPostsB: BlogPost[] = [
         heading: {es: 'Qué incluye cada plan', en: 'What each plan includes'},
         paragraphs: [
           {
-            es: 'Básico, USD 250 al mes, es un agente de atención por WhatsApp: respuestas, catálogo y agenda. Alcanza, por ejemplo, para que un negocio responda horarios, precios públicos y tome datos de una consulta, con una persona al tanto de las excepciones. No es el plan para facturación, inventario o la integración con otro sistema: eso está en Pro.',
-            en: 'Basic, USD 250 per month, is one WhatsApp service agent: replies, catalog and scheduling. It is enough, for example, for a business to answer hours, public prices and collect details from an inquiry, with a person watching the exceptions. It is not the plan for invoicing, inventory or integration with another system: that is Pro.',
+            es: 'Básico, USD 300 al mes, incluye acceso a consultoría, un CRM básico para 5 usuarios y un chatbot de IA. Alcanza para ordenar el primer uso de IA, con una persona al tanto de las excepciones.',
+            en: 'Basic, USD 300 per month, includes access to consulting, a basic CRM for 5 users and an AI chatbot. It is enough to organize the first use of AI, with a person watching the exceptions.',
           },
           {
-            es: 'Crecimiento, USD 500 al mes, suma un segundo agente: cotizaciones, seguimiento de ventas y un reporte semanal. Pro, USD 900 al mes, llega hasta cuatro agentes e incluye facturación, inventario, integración con tu sistema y soporte prioritario. Escribinos por WhatsApp si no está claro cuál te sirve. No hay contrato de permanencia.',
-            en: 'Growth, USD 500 per month, adds a second agent: quotes, sales follow-up and a weekly report. Pro, USD 900 per month, goes up to four agents and includes invoicing, inventory, integration with your system and priority support. Message us on WhatsApp if it is not clear which one you need. There is no lock-in contract.',
+            es: 'FDE, USD 600 al mes, suma trabajo de FDE, optimización de soluciones y marketing conectado al negocio. Completo, USD 1000 al mes, incluye los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia. Escribinos por WhatsApp si no está claro cuál te sirve.',
+            en: 'FDE, USD 600 per month, adds FDE work, solution optimization and marketing connected to the business. Full, USD 1000 per month, includes the previous plans, your own agent team and cover for 30 days of vacation or sick leave. Message us on WhatsApp if it is not clear which one you need.',
           },
         ],
       },
@@ -130,8 +130,8 @@ export const blogPostsB: BlogPost[] = [
             en: 'WhatsApp Business has its own conditions when the API is used: business-initiated conversations, templates and the API provider can have a fee. That fee is not the AI Partner plan and we do not invent a number for it here, because it depends on volume and on the provider you choose. We separate them in the conversation: the AI Partner subscription on one side, platform costs on the other. Agent implementation is included in the plan.',
           },
           {
-            es: 'Las licencias de modelo, si el agente usa ChatGPT, Claude u otro, también pueden ir aparte según cómo se conecte. A veces entran en el uso que la empresa ya paga. A veces hay un consumo variable. Lo correcto es verlo con el flujo real, no estimarlo “porque en internet decía”. Si el número de mensajes es bajo, el plan de USD 250 suele pesar más que el consumo del modelo. Si el número es alto, el consumo se mira antes de prometer un techo.',
-            en: 'Model licenses, if the agent uses ChatGPT, Claude or another, can also sit apart depending on how it is connected. Sometimes they are inside what the company already pays. Sometimes there is variable usage. The right move is to look at it with the real flow, not estimate it “because the internet said so”. If message volume is low, the USD 250 plan usually weighs more than model usage. If volume is high, usage is reviewed before promising a ceiling.',
+            es: 'Las licencias de modelo, si el agente usa ChatGPT, Claude u otro, también pueden ir aparte según cómo se conecte. A veces entran en el uso que la empresa ya paga. A veces hay un consumo variable. Lo correcto es verlo con el flujo real, no estimarlo “porque en internet decía”. Si el número de mensajes es bajo, el plan de USD 300 suele pesar más que el consumo del modelo. Si el número es alto, el consumo se mira antes de prometer un techo.',
+            en: 'Model licenses, if the agent uses ChatGPT, Claude or another, can also sit apart depending on how it is connected. Sometimes they are inside what the company already pays. Sometimes there is variable usage. The right move is to look at it with the real flow, not estimate it “because the internet said so”. If message volume is low, the USD 300 plan usually weighs more than model usage. If volume is high, usage is reviewed before promising a ceiling.',
           },
         ],
       },
@@ -139,12 +139,12 @@ export const blogPostsB: BlogPost[] = [
         heading: {es: 'Cómo no pagar de más el primer mes', en: 'How not to overpay the first month'},
         paragraphs: [
           {
-            es: 'El exceso más común es pedir “que responda todo” en la primera versión. Eso alarga la base de conocimiento, multiplica las pruebas y empuja al plan más caro sin necesidad. Una primera versión útil responde lo repetido y deriva el resto. Se puede ampliar al mes siguiente si el equipo ya actualiza el contenido. Empezar en USD 900 porque suena más completo, cuando el negocio tiene un solo local y diez preguntas, es gastar alcance que no se va a usar.',
-            en: 'The most common excess is asking the first version to “answer everything”. That lengthens the knowledge base, multiplies the tests and pushes you to the more expensive plan without need. A useful first version answers what repeats and escalates the rest. It can grow the next month if the team already updates the content. Starting at USD 900 because it sounds more complete, when the business has one site and ten questions, is buying scope you will not use.',
+            es: 'El exceso más común es pedir “que responda todo” en la primera versión. Eso alarga la base de conocimiento, multiplica las pruebas y empuja al plan más caro sin necesidad. Una primera versión útil responde lo repetido y deriva el resto. Se puede ampliar al mes siguiente si el equipo ya actualiza el contenido. Empezar en USD 1000 porque suena más completo, cuando el negocio tiene un solo local y diez preguntas, es gastar alcance que no se va a usar.',
+            en: 'The most common excess is asking the first version to “answer everything”. That lengthens the knowledge base, multiplies the tests and pushes you to the more expensive plan without need. A useful first version answers what repeats and escalates the rest. It can grow the next month if the team already updates the content. Starting at USD 1000 because it sounds more complete, when the business has one site and ten questions, is buying scope you will not use.',
           },
           {
-            es: 'Por ejemplo, una peluquería o un consultorio que hoy contesta horario, precio de la evaluación y dirección podría vivir el primer mes en el plan de USD 250, con esas tres respuestas y una derivación. Una inmobiliaria con muchos proyectos y varios asesores probablemente no. El ejemplo no es una cotización: muestra por qué el plan se elige según los mensajes reales. Llevá los tipos de mensaje reales, no el deseo de que el bot venda solo.',
-            en: 'For example, a salon or a practice that today answers hours, evaluation price and address could spend the first month on the USD 250 plan, with those three replies and a handoff. A real estate agency with many projects and several agents probably could not. The example is not a quote: it shows why the plan is chosen from the real messages. Bring the real message types, not the wish that the bot will sell on its own.',
+            es: 'Por ejemplo, una peluquería o un consultorio que hoy contesta horario, precio de la evaluación y dirección podría vivir el primer mes en el plan de USD 300, con esas tres respuestas y una derivación. Una inmobiliaria con muchos proyectos y varios asesores probablemente no. El ejemplo no es una cotización: muestra por qué el plan se elige según los mensajes reales. Llevá los tipos de mensaje reales, no el deseo de que el bot venda solo.',
+            en: 'For example, a salon or a practice that today answers hours, evaluation price and address could spend the first month on the USD 300 plan, with those three replies and a handoff. A real estate agency with many projects and several agents probably could not. The example is not a quote: it shows why the plan is chosen from the real messages. Bring the real message types, not the wish that the bot will sell on its own.',
           },
         ],
       },
@@ -160,8 +160,8 @@ export const blogPostsB: BlogPost[] = [
             en: 'The cost of doing nothing also exists, but we will not disguise it as a statistic. It is the time of the person who answers the phone after hours and the message that stays unanswered. If that time already hurts, the pricing page puts a plan and a price on it, not a sales projection.',
           },
           {
-            es: 'Un presupuesto completo de 2026, entonces, tiene tres líneas y no una. La primera es el plan de AI Partner: USD 250, USD 500 o USD 900 al mes, sin contrato largo. La segunda es la plataforma de WhatsApp, si la API aplica a tu volumen. La tercera es el uso del modelo, si no entra en una cuenta que ya pagás. Con esas tres líneas se puede comparar contra el tiempo de la persona que hoy responde el celular, sin necesidad de una proyección de ventas.',
-            en: 'A complete 2026 budget, then, has three lines and not one. The first is the AI Partner plan: USD 250, USD 500 or USD 900 per month, with no long contract. The second is the WhatsApp platform, if the API applies to your volume. The third is model usage, if it is not inside an account you already pay for. With those three lines you can compare against the time of the person who answers the phone today, without a sales projection.',
+            es: 'Un presupuesto completo de 2026, entonces, tiene tres líneas y no una. La primera es el plan de AI Partner: USD 300, USD 600 o USD 1000 al mes, sin contrato largo. La segunda es la plataforma de WhatsApp, si la API aplica a tu volumen. La tercera es el uso del modelo, si no entra en una cuenta que ya pagás. Con esas tres líneas se puede comparar contra el tiempo de la persona que hoy responde el celular, sin necesidad de una proyección de ventas.',
+            en: 'A complete 2026 budget, then, has three lines and not one. The first is the AI Partner plan: USD 300, USD 600 or USD 1000 per month, with no long contract. The second is the WhatsApp platform, if the API applies to your volume. The third is model usage, if it is not inside an account you already pay for. With those three lines you can compare against the time of the person who answers the phone today, without a sales projection.',
           },
         ],
       },
@@ -226,8 +226,8 @@ export const blogPostsB: BlogPost[] = [
             en: 'The most important limit is clinical: the assistant does not comment on pain, medication or treatments. The second is data: the chat does not need more information than what is required to arrive on time. The third is expectation: a reminder does not fix a chaotic calendar or a cancellation policy nobody applies. If a patient can miss the visit at no cost and with no notice, the message helps them remember, it does not change the practice’s rule.',
           },
           {
-            es: 'Una clínica con respuestas de horario y agenda suele entrar en el plan Básico de USD 250 al mes. Si además hay cotizaciones y seguimiento, se mira Crecimiento a USD 500. Facturación, inventario o la integración con el sistema que ya usás están en Pro, a USD 900. La página de agentes para clínicas desarrolla ese alcance. Escribinos por WhatsApp con la agenda real antes de elegir.',
-            en: 'A clinic with hours replies and scheduling usually fits the Basic plan at USD 250 per month. If you also want quotes and follow-up, look at Growth at USD 500. Invoicing, inventory or integration with the system you already use are on Pro, at USD 900. The page for clinic agents develops that scope. Message us on WhatsApp with the real calendar before choosing.',
+            es: 'Una clínica puede empezar en Básico, USD 300 al mes, con consultoría, CRM básico y chatbot de IA. Si hace falta implementación más cercana, FDE es USD 600. Completo, USD 1000, suma un equipo de agentes propio y cobertura por 30 días. La página de agentes para clínicas desarrolla el flujo operativo. Escribinos por WhatsApp con la agenda real antes de elegir.',
+            en: 'A clinic can start on Basic, USD 300 per month, with consulting, a basic CRM and an AI chatbot. If closer implementation is needed, FDE is USD 600. Full, USD 1000, adds your own agent team and 30 days of cover. The page for clinic agents develops the operating flow. Message us on WhatsApp with the real calendar before choosing.',
           },
         ],
       },
@@ -239,8 +239,8 @@ export const blogPostsB: BlogPost[] = [
             en: 'A sound trial lasts a few weeks and notes four numbers the clinic defines: reminders sent, confirmations, change requests and visits where the patient did not arrive. They are compared with previous weeks only if the definition of “did not arrive” is the same. If it is not, the series starts from zero and you wait. Publishing “we cut absences 30%” without that series is exactly what this site does not do.',
           },
           {
-            es: 'Si querés armar esos textos y esa lista con tu recepción, escribinos por WhatsApp. Llevá cómo confirman hoy y dónde está la agenda. Con eso se ve si el recordatorio es el primer flujo o si antes hay que ordenar la fuente. El precio del plan se elige después de esa conversación, dentro de los USD 250, USD 500 o USD 900 publicados.',
-            en: 'If you want to build those texts and that list with your front desk, write to us on WhatsApp. Bring how you confirm today and where the calendar lives. With that we see whether the reminder is the first flow or whether the source has to be organized first. The plan price is chosen after that conversation, inside the published USD 250, USD 500 or USD 900.',
+            es: 'Si querés armar esos textos y esa lista con tu recepción, escribinos por WhatsApp. Llevá cómo confirman hoy y dónde está la agenda. Con eso se ve si el recordatorio es el primer flujo o si antes hay que ordenar la fuente. El precio del plan se elige después de esa conversación, dentro de los USD 300, USD 600 o USD 1000 publicados.',
+            en: 'If you want to build those texts and that list with your front desk, write to us on WhatsApp. Bring how you confirm today and where the calendar lives. With that we see whether the reminder is the first flow or whether the source has to be organized first. The plan price is chosen after that conversation, inside the published USD 300, USD 600 or USD 1000.',
           },
           {
             es: 'También conviene avisarle al paciente, en el primer mensaje, que puede contestar para cambiar el horario y que una pregunta de salud la ve una persona. Ese aviso baja la chance de que alguien espere un consejo clínico del recordatorio. La recepción revisa la lista al abrir y no pierde la mañana redactando. Si después de unas semanas la lista no se usa, el flujo está de más y se apaga. Esa decisión es más sana que mantener un envío que nadie mira.',

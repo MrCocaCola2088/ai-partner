@@ -2,8 +2,9 @@ import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {ContactForm} from '@/components/contact-form';
 import {Link} from '@/i18n/navigation';
+import {industryNav} from '@/lib/industry-nav';
 import {pageMetadata, routeSeo} from '@/lib/seo';
-import {siteConfig} from '@/lib/site';
+import {homeHashHref, siteConfig} from '@/lib/site';
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
   const {locale} = await params;
@@ -15,6 +16,8 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
   const {locale} = await params;
   setRequestLocale(locale);
   const t = await getTranslations({locale});
+  const footer = await getTranslations({locale, namespace: 'Footer'});
+  const es = locale !== 'en';
 
   return (
     <main>
@@ -36,7 +39,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
           <em>{t('Consulting.heroTitleEm')}</em>
         </h1>
         <p className="consulting-intro">{t('Consulting.heroIntro')}</p>
-        <a className="consulting-button" href={`/${locale}/#capacidades`}>
+        <a className="consulting-button" href={homeHashHref(locale, 'capacidades')}>
           {t('Consulting.heroCta')} <span>↗</span>
         </a>
       </section>
@@ -48,7 +51,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
             <span className="consulting-tag">{t('Consulting.leadTag')}</span>
             <h2>{t('Consulting.leadTitle')}</h2>
             <p>{t('Consulting.leadText')}</p>
-            <a className="consulting-text-link" href={`/${locale}/#capacidades`}>
+            <a className="consulting-text-link" href={homeHashHref(locale, 'capacidades')}>
               {t('Consulting.leadLink')} →
             </a>
           </div>
@@ -120,6 +123,32 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
             {t('Consulting.plansLink')} →
           </Link>
         </p>
+      </section>
+
+      <section className="consulting-explore consulting-wrap" id="explorar">
+        <div className="consulting-eyebrow">
+          <span className="consulting-line" />
+          {es ? 'SEGUÍ EXPLORANDO' : 'KEEP EXPLORING'}
+        </div>
+        <h2>{es ? 'Todo el sitio, desde un solo lugar.' : 'The whole site, from one place.'}</h2>
+        <p className="consulting-intro">
+          {es
+            ? 'AI Partner es tu socio de IA en Bolivia. Estas páginas explican planes, diagnóstico, tecnología y casos por rubro.'
+            : 'AI Partner is your AI partner in Bolivia. These pages cover plans, assessment, technology and industry uses.'}
+        </p>
+        <div className="consulting-explore-grid">
+          <Link href="/blog">{es ? 'Blog' : 'Blog'}</Link>
+          <Link href="/diagnostico">{es ? 'Diagnóstico' : 'Assessment'}</Link>
+          <Link href="/tecnologias">{es ? 'Tecnologías' : 'Technology'}</Link>
+          <Link href="/precios">{es ? 'Planes y precios' : 'Plans and prices'}</Link>
+          <Link href="/socio-de-ia-bolivia">{es ? 'Socio de IA en Bolivia' : 'AI partner in Bolivia'}</Link>
+          <Link href="/ai-partner-bolivia">AI Partner Bolivia</Link>
+          {industryNav.map((item) => (
+            <Link key={item.href} href={item.href}>
+              {footer(item.label)}
+            </Link>
+          ))}
+        </div>
       </section>
 
       <section className="consulting-contact consulting-wrap" id="contacto">

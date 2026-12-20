@@ -20,8 +20,8 @@ export const landingPages: LandingPage[] = [
       en: 'WhatsApp agent for shops | AI Partner',
     },
     metaDescription: {
-      es: 'Un agente de IA atiende el WhatsApp de tu comercio las 24 horas: respuestas, catálogo y agenda. Suscripción desde USD 250/mes, implementación incluida.',
-      en: 'An AI agent answers your shop’s WhatsApp around the clock: replies, catalog and scheduling. Subscription from USD 250/month, implementation included.',
+      es: 'Un agente de IA atiende el WhatsApp de tu comercio las 24 horas: respuestas, catálogo y agenda. Suscripción desde USD 300/mes, implementación incluida.',
+      en: 'An AI agent answers your shop’s WhatsApp around the clock: replies, catalog and scheduling. Subscription from USD 300/month, implementation included.',
     },
     h1: {
       es: 'Agente de WhatsApp para comercios',
@@ -49,8 +49,8 @@ export const landingPages: LandingPage[] = [
             en: 'It answers the questions that repeat: price, stock, hours and how to get there. It shows the catalog you approved. It does not invent a price that was not loaded. If the customer asks for something the agent does not have, it says so and hands off.',
           },
           {
-            es: 'En el plan Crecimiento se suman las cotizaciones y el seguimiento de quien preguntó y no compró. En el plan Pro se agregan facturación, inventario e integración con el sistema que ya usás. El plan Básico es un agente de atención: respuestas, catálogo y agenda.',
-            en: 'The Growth plan adds quotes and follow-up for people who asked and did not buy. The Pro plan adds invoicing, inventory and integration with the system you already use. Basic is one service agent: replies, catalog and scheduling.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -95,8 +95,8 @@ export const landingPages: LandingPage[] = [
       {
         question: {es: '¿Cuánto cuesta?', en: 'How much does it cost?'},
         answer: {
-          es: 'Básico USD 250 al mes, Crecimiento USD 500 y Pro USD 900. La implementación está incluida.',
-          en: 'Basic is USD 250 per month, Growth USD 500 and Pro USD 900. Implementation is included.',
+          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. La implementación está incluida.',
+          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. Implementation is included.',
         },
       },
     ],
@@ -139,8 +139,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
         paragraphs: [
           {
-            es: 'Un solo agente de atención, con respuestas, catálogo de servicios y agenda, es el plan Básico a USD 250 al mes. Si además querés cotizaciones o seguimiento, es Crecimiento a USD 500. Varias sedes, facturación, inventario o la conexión con el sistema que ya usás entran en Pro, USD 900. Podés subir o bajar de plan cuando quieras.',
-            en: 'One service agent, with replies, a service catalog and scheduling, is the Basic plan at USD 250 per month. If you also want quotes or follow-up, that is Growth at USD 500. Several sites, invoicing, inventory or a connection to the system you already use fit Pro, USD 900. You can move up or down a plan whenever you want.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -166,8 +166,8 @@ export const landingPages: LandingPage[] = [
       {
         question: {es: '¿Sirve si la agenda está en una planilla?', en: 'Does it work if the calendar is a spreadsheet?'},
         answer: {
-          es: 'Sí. Podemos empezar con una agenda simple. En el plan Pro se puede conectar con el sistema que ya usás.',
-          en: 'Yes. We can start with a simple calendar. On the Pro plan it can connect to the system you already use.',
+          es: 'Sí. Podemos empezar con una agenda simple. En el plan Completo se puede conectar con el sistema que ya usás.',
+          en: 'Yes. We can start with a simple calendar. On the Full plan it can connect to the system you already use.',
         },
       },
       {
@@ -217,8 +217,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Planes', en: 'Plans'},
         paragraphs: [
           {
-            es: 'Una oficina chica, con un agente de atención que responde fichas y agenda visitas, empieza en Básico, USD 250 al mes. Cotizaciones y seguimiento de quien preguntó y no avanzó están en Crecimiento, USD 500. Varias carteras, facturación o la integración con el sistema de la inmobiliaria están en Pro, USD 900.',
-            en: 'A small office, with one service agent that answers listing cards and books visits, starts on Basic, USD 250 per month. Quotes and follow-up for people who asked and did not move forward are on Growth, USD 500. Several portfolios, invoicing or integration with the agency system are on Pro, USD 900.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -244,8 +244,8 @@ export const landingPages: LandingPage[] = [
       {
         question: {es: '¿Hay que cargar cada inmueble en otro sistema?', en: 'Do we have to retype every property?'},
         answer: {
-          es: 'Usamos la fuente que ya tengas. En el plan Pro conectamos el agente con ese sistema. Si el dato no está, el agente no lo inventa.',
-          en: 'We use the source you already have. On the Pro plan we connect the agent to that system. If the detail is not there, the agent does not invent it.',
+          es: 'Usamos la fuente que ya tengas. En el plan Completo conectamos el agente con ese sistema. Si el dato no está, el agente no lo inventa.',
+          en: 'We use the source you already have. On the Full plan we connect the agent to that system. If the detail is not there, the agent does not invent it.',
         },
       },
       {
@@ -264,8 +264,8 @@ export const landingPages: LandingPage[] = [
       en: 'Agent for hardware stores and distributors | AI Partner',
     },
     metaDescription: {
-      es: 'Un agente de IA responde stock, precios y cotizaciones por WhatsApp para ferreterías y distribuidoras. Suscripción desde USD 250/mes, implementación incluida.',
-      en: 'An AI agent answers stock, prices and quotes on WhatsApp for hardware stores and distributors. Subscription from USD 250/month, implementation included.',
+      es: 'Un agente de IA responde stock, precios y cotizaciones por WhatsApp para ferreterías y distribuidoras. Suscripción desde USD 300/mes, implementación incluida.',
+      en: 'An AI agent answers stock, prices and quotes on WhatsApp for hardware stores and distributors. Subscription from USD 300/month, implementation included.',
     },
     h1: {
       es: 'Agente para ferreterías y distribuidoras',
@@ -286,8 +286,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Atención, cotización y stock', en: 'Service, quotes and stock'},
         paragraphs: [
           {
-            es: 'El plan Básico, USD 250 al mes, es un agente de atención: respuestas, catálogo y agenda. El plan Crecimiento, USD 500, suma un segundo agente para cotizaciones y seguimiento, más un reporte semanal. El plan Pro, USD 900, llega hasta cuatro agentes e incluye facturación, inventario y la integración con tu sistema.',
-            en: 'The Basic plan, USD 250 per month, is one service agent: replies, catalog and scheduling. Growth, USD 500, adds a second agent for quotes and follow-up, plus a weekly report. Pro, USD 900, goes up to four agents and includes invoicing, inventory and integration with your system.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
           {
             es: 'Si el precio o el stock no está cargado, el agente no lo inventa: pasa la pregunta a una persona. Eso se prueba antes de conectar el número de clientes.',
@@ -310,15 +310,15 @@ export const landingPages: LandingPage[] = [
       {
         question: {es: '¿Tengo que dejar mi sistema actual?', en: 'Do I have to leave my current system?'},
         answer: {
-          es: 'No. En el plan Pro conectamos los agentes con las planillas o el sistema de ventas o facturación que ya usás.',
-          en: 'No. On the Pro plan we connect the agents to the spreadsheets or the sales or invoicing system you already use.',
+          es: 'No. En el plan Completo conectamos los agentes con las planillas o el sistema de ventas o facturación que ya usás.',
+          en: 'No. On the Full plan we connect the agents to the spreadsheets or the sales or invoicing system you already use.',
         },
       },
       {
         question: {es: '¿El agente actualiza el inventario?', en: 'Does the agent update inventory?'},
         answer: {
-          es: 'En el plan Pro, sí: consulta y actualiza el stock y avisa cuando un producto se está acabando. En Básico y Crecimiento esa parte no está incluida.',
-          en: 'On the Pro plan, yes: it checks and updates stock and warns you when a product is running out. Basic and Growth do not include that.',
+          es: 'En el plan Completo, sí: consulta y actualiza el stock y avisa cuando un producto se está acabando. En Básico y FDE esa parte no está incluida.',
+          en: 'On the Full plan, yes: it checks and updates stock and warns you when a product is running out. Basic and FDE do not include that.',
         },
       },
       {
@@ -368,8 +368,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
         paragraphs: [
           {
-            es: 'Un agente de atención, con carta, precios y agenda, es el plan Básico a USD 250 al mes. Cotizaciones para eventos y el seguimiento de quien preguntó y no reservó están en Crecimiento, USD 500. Varios locales, facturación, inventario o la conexión con el sistema que ya usás entran en Pro, USD 900.',
-            en: 'One service agent, with the menu, prices and scheduling, is the Basic plan at USD 250 per month. Quotes for events and follow-up for people who asked and did not book are on Growth, USD 500. Several locations, invoicing, inventory or a connection to the system you already use fit Pro, USD 900.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -388,8 +388,8 @@ export const landingPages: LandingPage[] = [
       {
         question: {es: '¿El agente cobra el pedido?', en: 'Does the agent charge the order?'},
         answer: {
-          es: 'No en el plan Básico. Informa precios y pasa el pago a una persona. Facturación entra en el plan Pro.',
-          en: 'Not on the Basic plan. It shares prices and hands payment to a person. Invoicing is on the Pro plan.',
+          es: 'No en el plan Básico. Informa precios y pasa el pago a una persona. Facturación entra en el plan Completo.',
+          en: 'Not on the Basic plan. It shares prices and hands payment to a person. Invoicing is on the Full plan.',
         },
       },
       {
@@ -446,8 +446,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Planes', en: 'Plans'},
         paragraphs: [
           {
-            es: 'Un agente de atención, con servicios, precios y agenda, es Básico, USD 250 al mes. Cotizaciones de servicios publicados y el seguimiento de quien preguntó y no trajo el auto están en Crecimiento, USD 500. Facturación, inventario de repuestos o la integración con el sistema del taller están en Pro, USD 900.',
-            en: 'One service agent, with services, prices and scheduling, is Basic, USD 250 per month. Quotes for published services and follow-up for people who asked and did not bring the car are on Growth, USD 500. Invoicing, parts inventory or integration with the shop system are on Pro, USD 900.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -524,8 +524,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
         paragraphs: [
           {
-            es: 'Un solo agente de atención, con servicios y agenda, es el plan Básico a USD 250 al mes. Si además querés seguimiento de quien preguntó y no reservó, es Crecimiento a USD 500. Varias sedes, facturación o la conexión con el sistema que ya usás entran en Pro, USD 900. Podés subir o bajar de plan cuando quieras.',
-            en: 'One service agent, with services and scheduling, is the Basic plan at USD 250 per month. If you also want follow-up for people who asked and did not book, that is Growth at USD 500. Several sites, invoicing or a connection to the system you already use fit Pro, USD 900. You can move up or down a plan whenever you want.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -602,8 +602,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Planes', en: 'Plans'},
         paragraphs: [
           {
-            es: 'Una academia chica, con un agente que responde fichas y agenda una visita o una clase de prueba, empieza en Básico, USD 250 al mes. Cotizaciones para grupos y el seguimiento de quien preguntó y no se anotó están en Crecimiento, USD 500. Varias sedes, facturación o la integración con el sistema de alumnos están en Pro, USD 900.',
-            en: 'A small academy, with one agent that answers course cards and books a visit or a trial class, starts on Basic, USD 250 per month. Quotes for groups and follow-up for people who asked and did not enroll are on Growth, USD 500. Several sites, invoicing or integration with the student system are on Pro, USD 900.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -622,15 +622,15 @@ export const landingPages: LandingPage[] = [
       {
         question: {es: '¿El agente inscribe y cobra?', en: 'Does the agent enroll and charge?'},
         answer: {
-          es: 'Toma los datos y pasa la inscripción a una persona. El cobro y la factura, si los querés en el agente, entran en el plan Pro.',
-          en: 'It collects the details and hands enrollment to a person. Charging and the invoice, if you want them in the agent, are on the Pro plan.',
+          es: 'Toma los datos y pasa la inscripción a una persona. El cobro y la factura, si los querés en el agente, entran en el plan Completo.',
+          en: 'It collects the details and hands enrollment to a person. Charging and the invoice, if you want them in the agent, are on the Full plan.',
         },
       },
       {
         question: {es: '¿Sirve si los horarios están en una planilla?', en: 'Does it work if schedules are in a spreadsheet?'},
         answer: {
-          es: 'Sí. Podemos empezar con esa planilla. En el plan Pro se puede conectar con el sistema que ya usás.',
-          en: 'Yes. We can start with that spreadsheet. On the Pro plan it can connect to the system you already use.',
+          es: 'Sí. Podemos empezar con esa planilla. En el plan Completo se puede conectar con el sistema que ya usás.',
+          en: 'Yes. We can start with that spreadsheet. On the Full plan it can connect to the system you already use.',
         },
       },
       {
