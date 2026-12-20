@@ -8,7 +8,7 @@
     "build": "next build",
     "postbuild": "node scripts/place-default-locale.mjs",
     "start": "next start",
-    "preview": "serve out -l 3000",
+    "preview": "node scripts/preview.mjs",
     "test:e2e": "playwright test",
     "test:e2e:report": "playwright show-report",
     "lint": "eslint ."
