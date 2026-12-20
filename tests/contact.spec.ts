@@ -21,4 +21,19 @@ test('contact: homepage form collects email, phone, topic, and optional message'
   await form.getByLabel('Teléfono').fill('77056858');
   await form.getByLabel('Tema').selectOption('strategy');
   await expect(form.getByLabel('Mensaje (opcional)')).toHaveValue('');
+
+  await page.route('https://formsubmit.co/ajax/**', async (route) => {
+    const payload = route.request().postDataJSON() as {email?: string; phone?: string; topic?: string};
+    expect(payload.email).toBe('hola@example.com');
+    expect(payload.phone).toBe('+591 77056858');
+    expect(payload.topic).toBe('Estrategia de IA');
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({success: true}),
+    });
+  });
+
+  await form.getByRole('button', {name: /Enviar consulta/}).click();
+  await expect(page.getByText('Recibimos tu consulta. Te vamos a responder a este correo.')).toBeVisible();
 });
