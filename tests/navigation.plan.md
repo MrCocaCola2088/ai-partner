@@ -20,17 +20,18 @@ Desktop header tabs (viewport at least 1280px wide):
 
 | Tab | Spanish target | English target |
 |---|---|---|
-| Home | `/` | `/en/` |
 | How it works | `/#proceso` | `/en/#proceso` |
-| Agents | `/#agentes` | `/en/#agentes` |
-| FAQ | `/#preguntas` | `/en/#preguntas` |
-| Contact | `/#contacto` | `/en/#contacto` |
 | Plans | `/precios` | `/en/precios` |
+| Industries | `/#rubros` | `/en/#rubros` |
+| Blog | `/blog` | `/en/blog` |
+| Diagnosis | `/diagnostico` | `/en/diagnostico` |
 | ES / EN | the other locale home | the other locale home |
 
-The WhatsApp button leaves the site. It is not part of this plan.
+The WhatsApp demo button leaves the site. It is not part of this plan.
 
-Homepage sections used by the hash tabs: `proceso`, `agentes`, `preguntas`, `contacto`.
+Homepage sections used by the hash tabs: `proceso`, `rubros`.
+
+The footer also links to the eight industry pages, `/tecnologias`, `/blog`, `/diagnostico`, and the privacy policy (`/privacidad` in Spanish, `/en/privacy` in English).
 
 ## Scenario: navigation tabs return HTTP 200
 

@@ -7,6 +7,7 @@ import {LanguageRuntime} from '@/components/language-runtime';
 import {Navbar} from '@/components/navbar';
 import {ThemeProvider} from '@/components/providers/theme-provider';
 import {SiteFooter} from '@/components/site-footer';
+import {TopBar} from '@/components/top-bar';
 import {routing} from '@/i18n/routing';
 
 export const dynamicParams = false;
@@ -41,6 +42,7 @@ export default async function LocaleLayout({
       <ThemeProvider>
         <div className="relative min-h-screen">
           <LanguageRuntime />
+          <TopBar />
           <Navbar />
           {children}
           <SiteFooter />

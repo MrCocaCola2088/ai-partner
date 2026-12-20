@@ -41,6 +41,9 @@ function writeRedirect(dir, target) {
 writeRedirect(join(outDir, 'pricing'), '/precios/');
 writeRedirect(join(outDir, 'es', 'pricing'), '/precios/');
 writeRedirect(join(outDir, 'en', 'pricing'), '/en/precios/');
+writeRedirect(join(outDir, 'privacy'), '/privacidad/');
+writeRedirect(join(outDir, 'es', 'privacy'), '/privacidad/');
+writeRedirect(join(outDir, 'en', 'privacidad'), '/en/privacy/');
 
 const home = readFileSync(join(outDir, 'index.html'), 'utf8');
 if (!home.includes('Tu negocio atendiendo por WhatsApp las 24 horas')) {
@@ -51,6 +54,18 @@ if (!home.includes('Tu negocio atendiendo por WhatsApp las 24 horas')) {
 const precios = readFileSync(join(outDir, 'precios', 'index.html'), 'utf8');
 if (!precios.includes('Básico') || !precios.includes('Crecimiento') || !precios.includes('>250<') || !precios.includes('>900<')) {
   console.error('out/precios/index.html is missing the subscription prices.');
+  process.exit(1);
+}
+
+const privacyEs = readFileSync(join(outDir, 'privacidad', 'index.html'), 'utf8');
+if (!privacyEs.includes('Política de privacidad')) {
+  console.error('out/privacidad/index.html is missing the Spanish privacy policy.');
+  process.exit(1);
+}
+
+const privacyEn = readFileSync(join(outDir, 'en', 'privacy', 'index.html'), 'utf8');
+if (!privacyEn.includes('Privacy policy')) {
+  console.error('out/en/privacy/index.html is missing the English privacy policy.');
   process.exit(1);
 }
 

@@ -7,9 +7,13 @@
     "preguntas": "Preguntas frecuentes",
     "contacto": "Contacto",
     "blog": "Blog",
-    "cta": "Hablemos",
+    "cta": "Ver demo",
     "capabilities": "Capacidades",
     "insights": "Perspectivas",
+    "diagnostico": "Diagnóstico",
+    "tecnologias": "Tecnología",
+    "industries": "Rubros",
+    "privacy": "Privacidad",
     "menu": "Navegación principal",
     "toggleMenu": "Abrir o cerrar menú"
   },
@@ -161,64 +165,15 @@
     "academies": "Agente para academias y cursos",
     "company": "AI Partner es una empresa unipersonal registrada en Santa Cruz, Bolivia. NIT 5861862012.",
     "copyright": "© 2026 AI Partner. Hecho en Bolivia",
-    "tagline": "Estrategia · Tecnología · Transformación"
-  },
-  "Consulting": {
-    "heroEyebrow": "ESTRATEGIA Y TRANSFORMACIÓN CON IA",
-    "heroTitle": "Tu próximo",
-    "heroTitleEm": "movimiento inteligente.",
-    "heroIntro": "Estrategia práctica de IA, ingeniería cuidadosa y un camino claro de la ambición al impacto en el negocio.",
-    "heroCta": "Explorar nuestras capacidades",
-    "insightsLabel": "Perspectivas destacadas",
-    "leadAlt": "Cintas azules luminosas",
-    "leadTag": "PERSPECTIVA DESTACADA",
-    "leadTitle": "De la ambición de IA al impacto medible",
-    "leadText": "Un marco práctico para líderes que navegan la próxima ola de transformación.",
-    "leadLink": "Explorar capacidades",
-    "signalsAlt": "Campo de partículas iluminadas",
-    "signalsTag": "PERSPECTIVA",
-    "signalsTitle": "Señales que dan forma a la IA empresarial",
-    "innovationAlt": "Cintas violetas y azules",
-    "innovationTag": "NOTA DE CAMPO",
-    "innovationTitle": "Diseñar para el juicio humano",
-    "servicesEyebrow": "QUÉ HACEMOS",
-    "servicesTitle": "Capacidades construidas para el cambio.",
-    "cards": [
-      {"title": "Estrategia de IA", "text": "Definí las oportunidades, el modelo operativo y la hoja de ruta para un crecimiento responsable."},
-      {"title": "Innovación de producto", "text": "Convertí ideas prometedoras en productos y experiencias útiles con IA."},
-      {"title": "Operaciones inteligentes", "text": "Llevá la automatización a los flujos diarios, con las personas al mando."}
-    ],
-    "plansEyebrow": "PLANES MENSUALES",
-    "plansTitle": "Tres planes. USD 300, 600 y 1000.",
-    "plansLink": "Ver planes",
-    "plans": [
-      {
-        "name": "BÁSICO",
-        "price": "USD 300",
-        "summary": "Consultoría, CRM y chatbot.",
-        "items": ["Acceso a consultoría", "CRM básico para 5 usuarios", "Chatbot de IA"]
-      },
-      {
-        "name": "FDE",
-        "price": "USD 600",
-        "summary": "Implementación y marketing conectado.",
-        "items": ["Trabajo de FDE", "Optimización de soluciones", "Marketing conectado al negocio"]
-      },
-      {
-        "name": "COMPLETO",
-        "price": "USD 1000",
-        "summary": "Todo lo anterior y un equipo propio.",
-        "items": ["Los planes de USD 300 y USD 600", "Equipo de agentes propio", "Cobertura por 30 días de vacaciones o licencia"]
-      }
-    ],
-    "contactEyebrow": "EMPEZAR UNA CONVERSACIÓN",
-    "contactTitle": "¿Cuál es tu próximo movimiento?",
-    "contactText": "Dejanos tu correo, tu teléfono y el tema. El mensaje es opcional. Respondemos por correo o por WhatsApp.",
-    "contactCta": "Enviar consulta"
+    "tagline": "Agentes de IA para WhatsApp",
+    "diagnostico": "Diagnóstico",
+    "tecnologias": "Tecnología",
+    "privacy": "Privacidad"
   },
   "CookieBanner": {
-    "description": "Usamos cookies y herramientas de analítica configurables para mejorar la experiencia y medir rendimiento comercial.",
-    "accept": "Aceptar"
+    "description": "Guardamos en este navegador tu idioma y esta preferencia. Si elegís otro idioma, Google Translate puede usar cookies propias. No vendemos tus datos.",
+    "accept": "Aceptar",
+    "privacy": "Ver privacidad"
   },
   "LiveChat": {
     "label": "Chat en vivo · Próximamente"
