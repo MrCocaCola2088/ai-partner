@@ -7,7 +7,7 @@ test('security: public pages do not expose secrets or unsafe blank links', async
     window.localStorage.setItem('ai-partner-language', 'es');
   });
 
-  for (const path of ['/', '/en/', '/precios/', '/diagnostico/']) {
+  for (const path of ['/', '/en/', '/precios/', '/diagnostico/', '/privacidad/', '/en/privacy/']) {
     const response = await request.get(path);
     expect(response.status(), path).toBe(200);
     const html = await response.text();

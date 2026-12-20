@@ -7,9 +7,13 @@
     "preguntas": "FAQ",
     "contacto": "Contact",
     "blog": "Blog",
-    "cta": "Get in touch",
+    "cta": "See demo",
     "capabilities": "Capabilities",
     "insights": "Insights",
+    "diagnostico": "Get started",
+    "tecnologias": "Technology",
+    "industries": "Industries",
+    "privacy": "Privacy",
     "menu": "Main navigation",
     "toggleMenu": "Open or close menu"
   },
@@ -23,8 +27,8 @@
   },
   "Hero": {
     "badge": "AI agent software for small businesses · Santa Cruz, Bolivia",
-    "title": "Your business answering WhatsApp 24 hours a day, without hiring more people.",
-    "description": "AI Partner is AI agent software for small businesses. Our agents reply to your customers, show your catalog, book appointments, send quotes and follow up on sales. You pay a monthly subscription and implementation is included: we leave it running for you.",
+    "title": "AI Partner: your AI partner in Bolivia",
+    "description": "From Santa Cruz de la Sierra, Bolivia, AI Partner implements practical AI agents for small businesses. They answer your WhatsApp, show your catalog, book appointments, send quotes and follow up. You pay a monthly subscription and implementation is included.",
     "primaryCta": "I want my WhatsApp agent",
     "secondaryCta": "See plans and prices",
     "seals": [
@@ -82,8 +86,8 @@
   },
   "Pricing": {
     "eyebrow": "Plans and prices",
-    "title": "One monthly subscription. Three published plans.",
-    "description": "Basic USD 300, FDE USD 600 and Full USD 1000. Reference prices in US dollars, billed in bolivianos.",
+    "title": "One monthly subscription. Implementation included.",
+    "description": "Three plans with a fixed price. Implementation and setup are included in all three.",
     "perMonth": "/month",
     "note": "Prices are US dollars for reference. They are billed in bolivianos at the day’s exchange rate. You can move up or down a plan whenever you want.",
     "included": "Included",
@@ -161,64 +165,15 @@
     "academies": "Agent for academies and courses",
     "company": "AI Partner is a sole proprietorship registered in Santa Cruz, Bolivia. NIT 5861862012.",
     "copyright": "© 2026 AI Partner. Made in Bolivia",
-    "tagline": "Strategy · Technology · Transformation"
-  },
-  "Consulting": {
-    "heroEyebrow": "AI PARTNER IN BOLIVIA · SANTA CRUZ",
-    "heroTitle": "AI Partner:",
-    "heroTitleEm": "your AI partner in Bolivia",
-    "heroIntro": "From Santa Cruz de la Sierra, Bolivia, AI Partner implements practical AI agents for small businesses: service, follow-up and day-to-day integration, with a clear path from idea to operations.",
-    "heroCta": "Explore our capabilities",
-    "insightsLabel": "Featured insights",
-    "leadAlt": "Abstract AI Partner illustration about AI strategy for businesses in Bolivia",
-    "leadTag": "FEATURED PERSPECTIVE",
-    "leadTitle": "From AI ambition to measurable impact",
-    "leadText": "A practical framework for leaders navigating the next wave of transformation.",
-    "leadLink": "Explore capabilities",
-    "signalsAlt": "Abstract illustration of signals and data for AI decisions",
-    "signalsTag": "PERSPECTIVE",
-    "signalsTitle": "Signals shaping enterprise AI",
-    "innovationAlt": "Abstract illustration about designing AI with human judgment",
-    "innovationTag": "FIELD NOTE",
-    "innovationTitle": "Designing for human judgment",
-    "servicesEyebrow": "WHAT WE DO",
-    "servicesTitle": "Capabilities built for change.",
-    "cards": [
-      {"title": "AI strategy", "text": "Define the opportunities, operating model, and roadmap for responsible growth."},
-      {"title": "Product innovation", "text": "Turn promising ideas into useful AI-powered products and experiences."},
-      {"title": "Intelligent operations", "text": "Bring automation into everyday workflows with people in control."}
-    ],
-    "plansEyebrow": "MONTHLY PLANS",
-    "plansTitle": "Three plans. USD 300, 600, and 1000.",
-    "plansLink": "See plans",
-    "plans": [
-      {
-        "name": "BASIC",
-        "price": "USD 300",
-        "summary": "Consulting, CRM, and chatbot.",
-        "items": ["Access to consulting", "Basic CRM for 5 users", "AI chatbot"]
-      },
-      {
-        "name": "FDE",
-        "price": "USD 600",
-        "summary": "Implementation and connected marketing.",
-        "items": ["FDE work", "Solution optimization", "Marketing connected to the business"]
-      },
-      {
-        "name": "FULL",
-        "price": "USD 1000",
-        "summary": "Everything above, plus your own team.",
-        "items": ["The USD 300 and USD 600 plans", "Your own agent team", "Cover for 30 days of vacation or sick leave"]
-      }
-    ],
-    "contactEyebrow": "START A CONVERSATION",
-    "contactTitle": "What’s your next move?",
-    "contactText": "Leave your email, phone number, and topic. The message is optional. We reply by email or WhatsApp.",
-    "contactCta": "Send inquiry"
+    "tagline": "AI agents for WhatsApp",
+    "diagnostico": "Get started",
+    "tecnologias": "Technology",
+    "privacy": "Privacy"
   },
   "CookieBanner": {
-    "description": "We use configurable cookies and analytics to improve the experience and measure commercial performance.",
-    "accept": "Accept"
+    "description": "This browser stores your language and this preference. If you choose another language, Google Translate may set its own cookies. We do not sell your data.",
+    "accept": "Accept",
+    "privacy": "See privacy"
   },
   "LiveChat": {
     "label": "Live chat · Coming soon"

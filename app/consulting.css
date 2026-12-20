@@ -1,10 +1,10 @@
 :root {
-  --ink: #071c29;
-  --surface: #102c3d;
+  --ink: #0B1220;
+  --surface: #122033;
   --text: #f5f8fb;
   --muted: #b8cbd7;
-  --accent: #4874ff;
-  --cyan: #55d9f4;
+  --accent: #22d3ee;
+  --cyan: #22d3ee;
   --line: #345263;
   --measure: 1180px;
   --serif: Georgia, 'Times New Roman', serif;
@@ -58,6 +58,44 @@ body {
   flex-wrap: wrap;
   gap: 16px 30px;
   font-size: 14px;
+}
+
+.consulting-nav-desktop,
+.consulting-nav-desktop-cta {
+  display: none;
+}
+
+.consulting-nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  padding: 8px;
+  cursor: pointer;
+}
+
+.consulting-nav-mobile {
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 8px;
+}
+
+@media (min-width: 1024px) {
+  .consulting-nav-desktop {
+    display: flex;
+  }
+
+  .consulting-nav-desktop-cta {
+    display: inline-flex;
+  }
+
+  .consulting-nav-toggle,
+  .consulting-nav-mobile {
+    display: none;
+  }
 }
 
 .consulting-nav a:hover,
@@ -118,7 +156,7 @@ body {
   align-items: center;
   gap: 24px;
   background: var(--accent);
-  color: white;
+  color: #0B1220;
   padding: 14px 20px;
   margin-top: 25px;
   font-weight: 600;
@@ -128,7 +166,7 @@ body {
 }
 
 .consulting-button:hover {
-  background: #305be2;
+  background: #67e8f9;
 }
 
 .consulting-feature-grid {
@@ -541,7 +579,7 @@ button:focus-visible {
 
 .language-toggle button.is-active {
   background: white;
-  color: #071c29;
+  color: #0B1220;
 }
 
 .language-menu {
@@ -556,7 +594,7 @@ button:focus-visible {
   margin: 0;
   padding: 6px;
   list-style: none;
-  background: #102c3d;
+  background: #122033;
   border: 1px solid var(--line);
 }
 

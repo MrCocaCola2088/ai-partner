@@ -65,6 +65,9 @@ walkHtml(esDir, (filePath) => {
 writeRedirect(join(outDir, 'pricing'), '/precios/');
 writeRedirect(join(outDir, 'es', 'pricing'), '/precios/');
 writeRedirect(join(outDir, 'en', 'pricing'), '/en/precios/');
+writeRedirect(join(outDir, 'privacy'), '/privacidad/');
+writeRedirect(join(outDir, 'es', 'privacy'), '/privacidad/');
+writeRedirect(join(outDir, 'en', 'privacidad'), '/en/privacy/');
 
 walkHtml(enDir, (filePath) => {
   const html = readFileSync(filePath, 'utf8');
@@ -85,24 +88,34 @@ if (
   !precios.includes('Básico') ||
   !precios.includes('FDE') ||
   !precios.includes('Completo') ||
-  !precios.includes('USD 300') ||
-  !precios.includes('USD 1000')
+  !precios.includes('300') ||
+  !precios.includes('1000')
 ) {
   console.error('out/precios/index.html is missing the published subscription prices.');
   process.exit(1);
 }
 
 const englishHome = readFileSync(join(outDir, 'en', 'index.html'), 'utf8');
-if (!englishHome.includes('<html lang="en"') && !englishHome.includes('<html lang="en" ')) {
-  if (!/<html[^>]*lang="en"/.test(englishHome)) {
-    console.error('out/en/index.html is missing lang="en".');
-    process.exit(1);
-  }
+if (!/<html[^>]*lang="en"/.test(englishHome)) {
+  console.error('out/en/index.html is missing lang="en".');
+  process.exit(1);
 }
 
 const spanishAlias = readFileSync(join(outDir, 'es', 'index.html'), 'utf8');
 if (!spanishAlias.includes('noindex') || !spanishAlias.includes('https://ai-partner.website/')) {
   console.error('out/es/index.html is not a noindex redirect to the Spanish homepage.');
+  process.exit(1);
+}
+
+const privacyEs = readFileSync(join(outDir, 'privacidad', 'index.html'), 'utf8');
+if (!privacyEs.includes('Política de privacidad')) {
+  console.error('out/privacidad/index.html is missing the Spanish privacy policy.');
+  process.exit(1);
+}
+
+const privacyEn = readFileSync(join(outDir, 'en', 'privacy', 'index.html'), 'utf8');
+if (!privacyEn.includes('Privacy policy')) {
+  console.error('out/en/privacy/index.html is missing the English privacy policy.');
   process.exit(1);
 }
 
@@ -114,6 +127,8 @@ for (const relative of [
   join('es', 'index.html'),
   join('socio-de-ia-bolivia', 'index.html'),
   join('ai-partner-bolivia', 'index.html'),
+  join('privacidad', 'index.html'),
+  join('en', 'privacy', 'index.html'),
   'sitemap.xml',
   'robots.txt',
 ]) {

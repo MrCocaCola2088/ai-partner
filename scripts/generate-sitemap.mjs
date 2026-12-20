@@ -25,6 +25,7 @@ const esPages = [
   ['/blog', '0.7'],
   ['/tecnologias', '0.6'],
   ...blogSlugs.map((slug) => [`/blog/${slug}`, '0.6']),
+  ['/privacidad', '0.3'],
 ];
 
 function publicPath(path) {
@@ -32,13 +33,16 @@ function publicPath(path) {
   return path.endsWith('/') ? path : `${path}/`;
 }
 
-const urls = esPages.flatMap(([path, priority]) => {
-  const english = path === '/' ? '/en/' : `/en${publicPath(path)}`;
-  return [
-    {loc: `${site}${publicPath(path)}`, priority},
-    {loc: `${site}${english}`, priority: '0.4'},
-  ];
-});
+function englishPath(path) {
+  if (path === '/') return '/en/';
+  if (path === '/privacidad') return '/en/privacy/';
+  return `/en${publicPath(path)}`;
+}
+
+const urls = esPages.flatMap(([path, priority]) => [
+  {loc: `${site}${publicPath(path)}`, priority},
+  {loc: `${site}${englishPath(path)}`, priority: '0.4'},
+]);
 
 const body = urls
   .map(
