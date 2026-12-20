@@ -42,7 +42,14 @@ Then open:
 - Spanish: http://127.0.0.1:3000/
 - English: http://127.0.0.1:3000/en/
 
-Stop the development server first if port 3000 is already in use.
+If preview says port 3000 is already in use, free it and start again:
+
+```bash
+fuser -k 3000/tcp
+npm run preview
+```
+
+The clipboard warning from `serve` is harmless. The preview script now keeps the site on port 3000.
 
 ## Tests and checks
 
