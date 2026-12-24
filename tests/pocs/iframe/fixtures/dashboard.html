@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Iframe PoC dashboard</title>
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <a href="./dashboard.html" data-testid="nav-dashboard">Dashboard</a>
+    </nav>
+    <h1 data-testid="dashboard-title">Tenant Dashboard</h1>
+    <p data-testid="parent-payment-event">Waiting for payment</p>
+    <section data-testid="embedded-widgets">
+      <h2>Payment Widget</h2>
+      <iframe
+        data-testid="payment-iframe"
+        title="Payment widget"
+        src="./payment.html"
+        style="width: 420px; height: 280px; border: 1px solid #ccc"
+      ></iframe>
+
+      <h2>Analytics Widget</h2>
+      <iframe
+        data-testid="analytics-iframe"
+        title="Analytics widget"
+        src="./analytics.html"
+        style="width: 420px; height: 150px; border: 1px solid #ccc"
+      ></iframe>
+    </section>
+    <script>
+      window.addEventListener('message', (event) => {
+        if (event.data?.type === 'payment-success') {
+          document.querySelector('[data-testid="parent-payment-event"]').textContent =
+            'Parent received payment-success';
+        }
+      });
+    </script>
+  </body>
+</html>

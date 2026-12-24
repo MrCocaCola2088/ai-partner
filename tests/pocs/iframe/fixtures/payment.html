@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Payment widget</title>
+  </head>
+  <body>
+    <form>
+      <label>
+        Card Number
+        <input data-testid="card-number" value="4242" />
+      </label>
+      <button data-testid="pay-now" type="button">Pay Now</button>
+      <div data-testid="payment-status" role="status"></div>
+    </form>
+    <iframe
+      data-testid="confirm-iframe"
+      title="Payment confirmation"
+      src="./payment-confirm.html"
+      style="width: 360px; height: 120px; border: 1px solid #ddd"
+    ></iframe>
+    <script>
+      document.querySelector('[data-testid="pay-now"]').addEventListener('click', () => {
+        document.querySelector('[data-testid="payment-status"]').textContent = 'Payment successful';
+        window.parent.postMessage({type: 'payment-success'}, '*');
+      });
+
+      window.addEventListener('message', (event) => {
+        if (event.data?.type === 'payment-confirmed') {
+          document.querySelector('[data-testid="payment-status"]').textContent = 'Payment confirmed';
+          window.parent.postMessage({type: 'payment-success', source: 'nested-confirm'}, '*');
+        }
+      });
+    </script>
+  </body>
+</html>

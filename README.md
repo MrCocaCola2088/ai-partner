@@ -59,18 +59,36 @@ Install the Playwright browser once:
 npx playwright install chromium
 ```
 
-Build the site, then run the navigation test. Playwright serves the static preview on port 3000:
+Build the site, then run the site Playwright tests. Playwright serves the static preview on port 3000:
 
 ```bash
 npm run build
 npm run test:e2e
 ```
 
+`tests/site-navigation.spec.ts` crawls every sitemap route, checks internal links and hash targets, clicks header/footer/CTA navigation, and reports external links. Status codes such as 403 from bot protection are recorded instead of failing the suite.
+
 Open the HTML report:
 
 ```bash
 npm run test:e2e:report
 ```
+
+## Playwright PoCs
+
+Three QA proof-of-concept suites live under `tests/pocs/` and are not published with the marketing site:
+
+- **Iframe** (`tests/pocs/iframe/`): `frameLocator`, nested frames, cross-frame assertions, `postMessage`, and keyboard focus.
+- **Clock** (`tests/pocs/clock/`): deterministic `page.clock` coverage for trials, billing, scheduled reports, and timers.
+- **Shadow DOM** (`tests/pocs/shadow-dom/`): open Shadow DOM and Web Components using `data-testid` selectors and `pages/dashboard.page.ts`.
+
+These suites use standalone fixture HTML and do not need `npm run build`:
+
+```bash
+npm run test:pocs
+```
+
+See `tests/pocs/README.md` for the source repositories and file layout.
 
 Other checks:
 

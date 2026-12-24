@@ -11,6 +11,8 @@
     "preview": "node scripts/preview.mjs",
     "test:e2e": "playwright test",
     "test:e2e:report": "playwright show-report",
+    "test:pocs": "playwright test -c playwright.pocs.config.ts",
+    "test:pocs:report": "playwright show-report playwright-report-pocs",
     "lint": "eslint ."
   },
   "dependencies": {
