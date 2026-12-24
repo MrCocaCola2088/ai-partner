@@ -86,8 +86,8 @@ export const blogPostsA: BlogPost[] = [
             en: 'For example, an importer that writes similar quotes could spend the first two weeks only on a prompt template and a list of data that must not be pasted into the chat. Only then would it automate the step “when the customer email arrives, create the row”. Doing it backwards —connecting tools before knowing what should be said— produces a bot that sounds confident and is wrong.',
           },
           {
-            es: 'Los planes de AI Partner son Básico a USD 250 al mes (un agente de atención por WhatsApp), Crecimiento a USD 500 (dos agentes, con cotizaciones y seguimiento) y Pro a USD 900 (hasta cuatro agentes, con facturación, inventario e integración). La implementación está incluida y no hay contrato de permanencia. El detalle está en la página de precios.',
-            en: 'AI Partner plans are Basic at USD 250 per month (one WhatsApp service agent), Growth at USD 500 (two agents, with quotes and follow-up) and Pro at USD 900 (up to four agents, with invoicing, inventory and integration). Implementation is included and there is no lock-in contract. The detail is on the pricing page.',
+            es: 'Los planes publicados son Básico USD 300 al mes (consultoría, CRM básico para 5 usuarios y chatbot de IA), FDE USD 600 (trabajo de FDE, optimización de soluciones y marketing conectado al negocio) y Completo USD 1000 (los planes anteriores, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia). El detalle está en la página de precios.',
+            en: 'The published plans are Basic USD 300 per month (consulting, a basic CRM for 5 users and an AI chatbot), FDE USD 600 (FDE work, solution optimization and marketing connected to the business) and Full USD 1000 (the previous plans, your own agent team and cover for 30 days of vacation or sick leave). The detail is on the pricing page.',
           },
         ],
       },
@@ -172,8 +172,8 @@ export const blogPostsA: BlogPost[] = [
             en: 'The second criterion is the data that must not leave the company. Before debating models, define what is never pasted: customer lists, salaries, clinical histories, credentials. Both tools have team and privacy options that need a careful read. One afternoon of training prevents more incidents than switching vendors every quarter.',
           },
           {
-            es: 'El tercer criterio es el costo total, no solo la suscripción. USD 20 o USD 25 por persona se ven chicos al lado de las horas del equipo. La suscripción —desde USD 250 al mes, con la implementación incluida— existe porque una licencia sola no deja el agente funcionando. En la página de precios está la diferencia entre Básico, Crecimiento y Pro.',
-            en: 'The third criterion is total cost, not only the subscription. USD 20 or USD 25 per person looks small next to the team’s hours. The subscription —from USD 250 per month, with implementation included— exists because a license alone does not leave the agent running. The pricing page shows the difference between Basic, Growth and Pro.',
+            es: 'El tercer criterio es el costo total, no solo la suscripción. USD 20 o USD 25 por persona se ven chicos al lado de las horas del equipo. La suscripción —desde USD 300 al mes, con la implementación incluida— existe porque una licencia sola no deja el agente funcionando. En la página de precios está la diferencia entre Básico, FDE y Completo.',
+            en: 'The third criterion is total cost, not only the subscription. USD 20 or USD 25 per person looks small next to the team’s hours. The subscription —from USD 300 per month, with implementation included— exists because a license alone does not leave the agent running. The pricing page shows the difference between Basic, FDE and Full.',
           },
         ],
       },
@@ -285,8 +285,8 @@ export const blogPostsA: BlogPost[] = [
             en: 'For example, an agency that publishes on Friday could let an assistant ask about sale or rent, area, range and availability to visit, and offer blocks the office already opened. The agent would receive a summary, not a chat that starts with “info”. Price and availability would come from the listing. If the listing is stale, the assistant does not guess: it says an agent will confirm.',
           },
           {
-            es: 'Los cinco escenarios se pueden empezar de a uno. El plan Básico, USD 250 al mes, es un agente de atención. Crecimiento (USD 500) y Pro (USD 900) suman cotizaciones, seguimiento y, en Pro, facturación, inventario e integración. Si uno de estos ejemplos se parece a tu semana, escribinos por WhatsApp para bajarlo a tu operación, sin convertir el ejemplo en una promesa.',
-            en: 'The five scenarios can be started one at a time. The Basic plan, USD 250 per month, is one service agent. Growth (USD 500) and Pro (USD 900) add quotes, follow-up and, on Pro, invoicing, inventory and integration. If one of these examples looks like your week, message us on WhatsApp to bring it down to your operation, without turning the example into a promise.',
+            es: 'Los cinco escenarios se pueden empezar de a uno. El plan Básico, USD 300 al mes, cubre consultoría, CRM básico y chatbot de IA. FDE (USD 600) suma implementación y marketing conectado. Completo (USD 1000) agrega un equipo de agentes propio y cobertura por 30 días. Si uno de estos ejemplos se parece a tu semana, escribinos por WhatsApp para bajarlo a tu operación, sin convertir el ejemplo en una promesa.',
+            en: 'The five scenarios can be started one at a time. The Basic plan, USD 300 per month, covers consulting, a basic CRM and an AI chatbot. FDE (USD 600) adds implementation and connected marketing. Full (USD 1000) adds your own agent team and 30 days of cover. If one of these examples looks like your week, message us on WhatsApp to bring it down to your operation, without turning the example into a promise.',
           },
           {
             es: 'Antes de elegir cuál de los cinco se parece más a tu operación, anotá durante una semana qué tarea se repitió, quién la hizo y qué sistema tocó. Ese inventario chico evita automatizar el proceso que duele en la reunión y no el que duele el martes a las once. Con esa nota encima de la mesa, la conversación por WhatsApp es más corta y el plan queda más claro.',

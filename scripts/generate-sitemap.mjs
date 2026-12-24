@@ -17,6 +17,8 @@ const landingSlugs = slugs('../lib/landings.ts');
 
 const esPages = [
   ['/', '1.0'],
+  ['/socio-de-ia-bolivia', '0.9'],
+  ['/ai-partner-bolivia', '0.9'],
   ['/precios', '0.9'],
   ['/diagnostico', '0.9'],
   ...landingSlugs.map((slug) => [`/${slug}`, '0.8']),

@@ -13,6 +13,8 @@ const pages = [
   '/tecnologias/',
   '/privacidad/',
   '/en/privacy/',
+  '/socio-de-ia-bolivia/',
+  '/ai-partner-bolivia/',
 ] as const;
 
 async function pinLanguage(page: Page, language: 'es' | 'en') {
@@ -49,7 +51,7 @@ test('smoke: homepage sections and language toggle are visible', async ({page}) 
   await pinLanguage(page, 'en');
   const response = await page.goto('/en/');
   expect(response?.status()).toBe(200);
-  await expect(page.getByRole('heading', {name: /Your business answering WhatsApp/i})).toBeVisible();
+  await expect(page.getByRole('heading', {name: /your AI partner in Bolivia/i})).toBeVisible();
   await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Plans', exact: true})).toBeVisible();
   await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Blog', exact: true})).toBeVisible();
   await expect(page.getByRole('button', {name: 'Español'})).toBeVisible();

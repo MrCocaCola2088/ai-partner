@@ -177,8 +177,8 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
           </h2>
           <p className="mt-4 text-lg text-slate-600 dark:text-slate-300">
             {lang === 'es'
-              ? 'Cada página explica el flujo de WhatsApp de ese negocio, con los mismos planes de USD 250, 500 y 900.'
-              : 'Each page explains that business’s WhatsApp flow, with the same USD 250, 500 and 900 plans.'}
+              ? 'Cada página explica el flujo de WhatsApp de ese negocio, con los mismos planes de USD 300, 600 y 1000.'
+              : 'Each page explains that business’s WhatsApp flow, with the same USD 300, 600 and 1000 plans.'}
           </p>
         </div>
         <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
@@ -194,6 +194,14 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
             </Card>
           ))}
         </div>
+        <p className="mt-6 flex flex-wrap gap-4 text-sm">
+          <Link className="text-cyan-200 underline" href="/socio-de-ia-bolivia">
+            {lang === 'es' ? 'Socio de IA en Bolivia' : 'AI partner in Bolivia'}
+          </Link>
+          <Link className="text-cyan-200 underline" href="/ai-partner-bolivia">
+            AI Partner Bolivia
+          </Link>
+        </p>
       </section>
 
       <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8" id="planes">

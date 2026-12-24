@@ -41,8 +41,8 @@ export default async function StartPage({params}: {params: Promise<{locale: stri
                 ? 'Contanos qué vende tu negocio y quién responde hoy el WhatsApp.'
                 : 'Tell us what your business sells and who answers WhatsApp today.',
               es
-                ? 'Elegís un plan: Básico (USD 250), Crecimiento (USD 500) o Pro (USD 900).'
-                : 'You choose a plan: Basic (USD 250), Growth (USD 500) or Pro (USD 900).',
+                ? 'Elegís un plan: Básico (USD 300), FDE (USD 600) o Completo (USD 1000).'
+                : 'You choose a plan: Basic (USD 300), FDE (USD 600) or Full (USD 1000).',
               es
                 ? 'Nosotros cargamos tu información, conectamos el agente y lo probamos antes de que hable con clientes.'
                 : 'We load your information, connect the agent and test it before it talks to customers.',

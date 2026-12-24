@@ -11,7 +11,7 @@ test('mobile: homepage fits the screen and keeps navigation usable', async ({pag
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   expect(overflow, 'horizontal overflow').toBeLessThanOrEqual(1);
 
-  await expect(page.getByRole('heading', {name: /Your business answering WhatsApp/i})).toBeVisible();
+  await expect(page.getByRole('heading', {name: /your AI partner in Bolivia/i})).toBeVisible();
   await expect(page.getByRole('button', {name: 'Open or close menu'})).toBeVisible();
   await page.getByRole('button', {name: 'Open or close menu'}).click();
   await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Plans', exact: true})).toBeVisible();
