@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Shadow DOM PoC login</title>
+  </head>
+  <body>
+    <h1>Sign in</h1>
+    <form data-testid="login-form">
+      <label>
+        Email
+        <input data-testid="email-input" name="email" type="email" />
+      </label>
+      <label>
+        Password
+        <input data-testid="password-input" name="password" type="password" />
+      </label>
+      <button data-testid="submit-login" type="submit">Sign in</button>
+    </form>
+    <script>
+      document.querySelector('[data-testid="login-form"]').addEventListener('submit', (event) => {
+        event.preventDefault();
+        window.location.href = './dashboard.html';
+      });
+    </script>
+  </body>
+</html>

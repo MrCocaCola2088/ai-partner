@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Clock PoC dashboard</title>
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <a href="./dashboard.html">Dashboard</a>
+    </nav>
+    <p data-testid="dashboard-ready">Dashboard ready</p>
+    <p data-testid="trial-banner"></p>
+    <p data-testid="current-time"></p>
+    <p data-testid="next-billing-date"></p>
+    <p data-testid="session-countdown"></p>
+    <button data-testid="run-scheduled-report" type="button" disabled>Run scheduled report</button>
+    <p data-testid="report-status" role="status"></p>
+    <script>
+      const trialEnd = Date.parse('2026-12-15T00:00:00Z');
+      const reportAt = Date.parse('2026-12-22T09:00:00Z');
+      const sessionEndsAt = Date.now() + 60_000;
+
+      function formatUtcDate(timestamp) {
+        return new Date(timestamp).toISOString().slice(0, 10);
+      }
+
+      function nextBillingDate(now) {
+        const current = new Date(now);
+        const year = current.getUTCFullYear();
+        const month = current.getUTCMonth();
+        const candidate = Date.UTC(year, month, 1);
+        const billing = now < candidate ? candidate : Date.UTC(year, month + 1, 1);
+        return formatUtcDate(billing);
+      }
+
+      function render() {
+        const now = Date.now();
+        const daysLeft = Math.ceil((trialEnd - now) / 86_400_000);
+        const trialBanner = document.querySelector('[data-testid="trial-banner"]');
+        trialBanner.textContent = daysLeft > 0 ? `${daysLeft} days left in trial` : 'Trial expired';
+
+        document.querySelector('[data-testid="current-time"]').textContent = new Date(now).toISOString();
+        document.querySelector('[data-testid="next-billing-date"]').textContent = nextBillingDate(now);
+
+        const remainingMs = Math.max(0, sessionEndsAt - now);
+        const remainingSeconds = Math.ceil(remainingMs / 1000);
+        document.querySelector('[data-testid="session-countdown"]').textContent =
+          remainingSeconds > 0 ? `${remainingSeconds}s remaining` : 'Session expired';
+
+        const reportButton = document.querySelector('[data-testid="run-scheduled-report"]');
+        reportButton.disabled = now < reportAt;
+      }
+
+      document.querySelector('[data-testid="run-scheduled-report"]').addEventListener('click', () => {
+        document.querySelector('[data-testid="report-status"]').textContent = 'Report generated';
+      });
+
+      render();
+      setInterval(render, 250);
+    </script>
+  </body>
+</html>
