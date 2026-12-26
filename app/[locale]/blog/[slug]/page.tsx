@@ -7,7 +7,8 @@ import {Link} from '@/i18n/navigation';
 import {routing} from '@/i18n/routing';
 import {blogPosts, getBlogPost, postPlainText, readingMinutes} from '@/lib/blog-posts';
 import {articleJsonLd, pageMetadata} from '@/lib/seo';
-import {formatLongDate} from '@/lib/site';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
+import {formatLongDate, whatsappHref} from '@/lib/site';
 
 export const dynamicParams = false;
 
@@ -71,13 +72,34 @@ export default async function BlogArticlePage({
             Los planes publicados están en <Link className="text-cyan-200 underline" href="/precios">precios</Link>: Básico
             USD 250, Crecimiento USD 500 y Pro USD 900 al mes, con implementación incluida. Si querés verlo en tu negocio,
             escribinos por{' '}
-            <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>.
+            <a
+              className="text-cyan-200 underline"
+              href={whatsappHref(demoWhatsappMessage[ctaLang(locale)])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="blog-inline-whatsapp"
+            >
+              WhatsApp
+            </a>
+            .
           </>
         ) : (
           <>
             Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 250,
             Growth USD 500 and Pro USD 900 per month, with implementation included. To see it in your business, message us
-            on <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>.
+            on{' '}
+            <a
+              className="text-cyan-200 underline"
+              href={whatsappHref(demoWhatsappMessage[ctaLang(locale)])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="blog-inline-whatsapp"
+            >
+              WhatsApp
+            </a>
+            .
           </>
         )}
       </p>

@@ -5,19 +5,15 @@ import {useLocale, useTranslations} from 'next-intl';
 import {useState} from 'react';
 import {LocaleSwitcher} from '@/components/locale-switcher';
 import {Link} from '@/i18n/navigation';
+import {ctaLang, existingDemoWhatsappMessage} from '@/lib/cta';
 import {whatsappHref} from '@/lib/site';
-
-const demoMessage = {
-  es: 'Hola, quiero ver cómo responde un agente de IA en WhatsApp.',
-  en: 'Hi, I want to see how an AI agent replies on WhatsApp.',
-};
 
 export function Navbar() {
   const t = useTranslations('Nav');
   const locale = useLocale();
   const [open, setOpen] = useState(false);
   const prefix = locale === 'es' ? '' : '/en';
-  const lang = locale === 'en' ? 'en' : 'es';
+  const lang = ctaLang(locale);
 
   return (
     <header className="consulting-header consulting-wrap">
@@ -37,9 +33,11 @@ export function Navbar() {
       </nav>
       <a
         className="consulting-nav-cta consulting-nav-desktop-cta"
-        href={whatsappHref(demoMessage[lang])}
+        href={whatsappHref(existingDemoWhatsappMessage[lang])}
         target="_blank"
         rel="noreferrer"
+        data-aip-event="cta_whatsapp_click"
+        data-aip-placement="nav-demo"
       >
         {t('cta')} ↗
       </a>
@@ -72,9 +70,11 @@ export function Navbar() {
           <LocaleSwitcher />
           <a
             className="consulting-nav-cta"
-            href={whatsappHref(demoMessage[lang])}
+            href={whatsappHref(existingDemoWhatsappMessage[lang])}
             target="_blank"
             rel="noreferrer"
+            data-aip-event="cta_whatsapp_click"
+            data-aip-placement="nav-mobile-demo"
             onClick={() => setOpen(false)}
           >
             {t('cta')} ↗

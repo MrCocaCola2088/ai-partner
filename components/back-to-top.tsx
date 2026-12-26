@@ -22,7 +22,7 @@ export function BackToTop() {
     <Button
       type="button"
       size="icon"
-      className="fixed bottom-24 right-4 z-40 shadow-2xl"
+      className="fixed right-4 bottom-24 z-40 shadow-2xl max-[700px]:bottom-[calc(6.25rem+env(safe-area-inset-bottom,0px))] max-[700px]:z-[46]"
       onClick={() => window.scrollTo({top: 0, behavior: 'smooth'})}
     >
       <ArrowUp className="size-4" />

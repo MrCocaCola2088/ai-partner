@@ -5,6 +5,7 @@ import {Badge} from '@/components/ui/badge';
 import {Button} from '@/components/ui/button';
 import {Card, CardContent} from '@/components/ui/card';
 import {pageMetadata, routeSeo} from '@/lib/seo';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
 import {siteConfig, whatsappHref} from '@/lib/site';
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
@@ -17,8 +18,7 @@ export default async function PricingPage({params}: {params: Promise<{locale: st
   const {locale} = await params;
   setRequestLocale(locale);
   const t = await getTranslations({locale});
-  const lang = locale === 'en' ? 'en' : 'es';
-  const message = lang === 'es' ? 'Hola, quiero mi agente de WhatsApp.' : 'Hi, I want my WhatsApp agent.';
+  const lang = ctaLang(locale);
 
   return (
     <main className="mx-auto max-w-7xl px-4 pb-20 pt-14 sm:px-6 lg:px-8 lg:pb-28 lg:pt-20">
@@ -38,7 +38,13 @@ export default async function PricingPage({params}: {params: Promise<{locale: st
             <p className="mt-3 text-base leading-7 text-slate-700 dark:text-slate-200">{t('FinalCta.description')}</p>
           </div>
           <Button asChild>
-            <a href={whatsappHref(message)} target="_blank" rel="noreferrer">
+            <a
+              href={whatsappHref(demoWhatsappMessage[lang])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="precios-final-cta"
+            >
               {t('FinalCta.primaryCta')} → {siteConfig.phoneDisplay}
             </a>
           </Button>

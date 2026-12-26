@@ -16,7 +16,10 @@ test('mobile: homepage fits the screen and keeps navigation usable', async ({pag
   await page.getByRole('button', {name: 'Open or close menu'}).click();
   await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Plans', exact: true})).toBeVisible();
   await expect(page.getByRole('button', {name: 'English'})).toBeVisible();
-  await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: /See demo/})).toBeVisible();
+  await expect(page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: /Try the demo/})).toBeVisible();
+  await expect(page.getByRole('region', {name: 'Quick actions'})).toBeVisible();
+  await expect(page.getByRole('region', {name: 'Quick actions'}).getByRole('link', {name: 'Try the demo'})).toBeVisible();
+  await expect(page.getByRole('region', {name: 'Quick actions'}).getByRole('link', {name: 'Diagnosis'})).toBeVisible();
 
   await page.getByRole('button', {name: 'Other'}).click();
   await expect(page.getByRole('listbox')).toBeVisible();

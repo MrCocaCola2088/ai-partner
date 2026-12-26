@@ -7,7 +7,7 @@
     "preguntas": "FAQ",
     "contacto": "Contact",
     "blog": "Blog",
-    "cta": "See demo",
+    "cta": "Try the demo",
     "capabilities": "Capabilities",
     "insights": "Insights",
     "diagnostico": "Get started",
@@ -23,14 +23,17 @@
   },
   "TopBar": {
     "text": "Try how an AI agent replies on WhatsApp.",
-    "cta": "See the WhatsApp demo"
+    "cta": "See the WhatsApp demo",
+    "diagnostico": "or request your free diagnosis"
   },
   "Hero": {
     "badge": "AI agent software for small businesses · Santa Cruz, Bolivia",
     "title": "Your business answering WhatsApp 24 hours a day, without hiring more people.",
     "description": "AI Partner is AI agent software for small businesses. Our agents reply to your customers, show your catalog, book appointments, send quotes and follow up on sales. You pay a monthly subscription and implementation is included: we leave it running for you.",
-    "primaryCta": "I want my WhatsApp agent",
+    "primaryCta": "Try the WhatsApp demo (free)",
+    "agentCta": "I want my agent — free diagnosis",
     "secondaryCta": "See plans and prices",
+    "bookingCta": "Book a 15-minute call",
     "seals": [
       "Monthly subscription",
       "Implementation included",
@@ -168,7 +171,8 @@
     "tagline": "AI agents for WhatsApp",
     "diagnostico": "Get started",
     "tecnologias": "Technology",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "whatsappCta": "Message us on WhatsApp"
   },
   "CookieBanner": {
     "description": "This browser stores your language and this preference. If you choose another language, Google Translate may set its own cookies. We do not sell your data.",
@@ -177,6 +181,11 @@
   },
   "LiveChat": {
     "label": "Live chat · Coming soon"
+  },
+  "MobileCta": {
+    "label": "Quick actions",
+    "demo": "Try the demo",
+    "diagnostico": "Diagnosis"
   },
   "Accessibility": {
     "switchToLight": "Switch to light mode",
