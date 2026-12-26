@@ -88,9 +88,15 @@ test('mobile sticky CTA bar is visible on a phone viewport and hidden on desktop
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   expect(overflow).toBeLessThanOrEqual(1);
 
+  await page.evaluate(() => document.fonts.ready);
   const heroBox = await page.getByRole('link', {name: /Probá la demo en WhatsApp \(gratis\)/}).boundingBox();
   const barBox = await bar.boundingBox();
-  expect(heroBox && barBox && heroBox.y + heroBox.height <= barBox.y).toBeTruthy();
+  expect(heroBox, 'hero CTA box').toBeTruthy();
+  expect(barBox, 'sticky bar box').toBeTruthy();
+  expect(
+    heroBox!.y + heroBox!.height,
+    `hero CTA bottom ${heroBox!.y + heroBox!.height} should sit above sticky bar ${barBox!.y}`,
+  ).toBeLessThanOrEqual(barBox!.y);
 
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   const footerLink = page.locator('footer').getByRole('link', {name: 'Privacidad'});

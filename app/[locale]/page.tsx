@@ -44,15 +44,15 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
         </>
       )}
 
-      <section className="mx-auto max-w-7xl px-4 pb-16 pt-6 sm:px-6 sm:pt-10 lg:px-8 lg:pb-24 lg:pt-12">
+      <section className="mx-auto max-w-7xl px-4 pb-16 pt-3 sm:px-6 sm:pt-10 lg:px-8 lg:pb-24 lg:pt-12">
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
             <Badge>{t('Hero.badge')}</Badge>
-            <h1 className="mt-4 max-w-4xl text-4xl font-semibold tracking-tight text-balance text-slate-950 dark:text-white sm:mt-6 sm:text-5xl lg:text-6xl">
+            <h1 className="mt-2 max-w-4xl text-3xl font-semibold tracking-tight text-balance text-slate-950 dark:text-white sm:mt-6 sm:text-5xl lg:text-6xl">
               {t('Hero.title')}
             </h1>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 dark:text-slate-300 sm:mt-6 sm:text-lg sm:leading-8">{t('Hero.description')}</p>
-            <div className="mt-5 flex flex-col gap-3 sm:mt-6 sm:flex-row sm:flex-wrap">
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600 dark:text-slate-300 sm:mt-6 sm:text-lg sm:leading-8">{t('Hero.description')}</p>
+            <div className="mt-3 flex flex-col gap-2 sm:mt-6 sm:flex-row sm:flex-wrap sm:gap-3">
               <Button size="lg" asChild className="h-auto min-h-12 whitespace-normal px-5 py-3 text-center">
                 <a
                   href={whatsappHref(demoWhatsappMessage[lang])}
