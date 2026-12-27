@@ -119,5 +119,6 @@ export function detectPreferredLanguage(): SiteLanguage {
 
 export function localePath(locale: PrimaryLanguage, pathname: string) {
   const path = pathname === '/' ? '/' : pathname.endsWith('/') ? pathname : `${pathname}/`;
-  return path === '/' ? `/${locale}/` : `/${locale}${path}`;
+  if (locale === 'es') return path;
+  return path === '/' ? '/en/' : `/en${path}`;
 }

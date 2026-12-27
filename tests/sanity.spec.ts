@@ -13,7 +13,7 @@ test('sanity: key pages return 200 and show the brand', async ({page, request}) 
   }
 
   await page.goto('/');
-  await expect(page.getByRole('link', {name: /AI Partner/})).toBeVisible();
+  await expect(page.locator('header').getByRole('link', {name: 'AI Partner.'})).toBeVisible();
   await expect(page.locator('h1')).toBeVisible();
   await expect(page.locator('header nav')).toBeVisible();
   await expect(page.locator('footer')).toBeVisible();

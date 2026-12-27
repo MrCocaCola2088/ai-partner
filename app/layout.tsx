@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Agentes de IA que atienden tu WhatsApp, cotizan, agendan y hacen seguimiento por vos. Suscripción mensual desde USD 250, implementación incluida. Para pymes de Santa Cruz.',
+    'AI Partner, tu socio de IA en Bolivia. Agentes de IA e implementación práctica desde Santa Cruz de la Sierra para pymes.',
   applicationName: siteConfig.name,
   authors: [{name: siteConfig.founderName, url: siteConfig.linkedinUrl}],
   creator: siteConfig.founderName,
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: siteConfig.ogImagePath,
         width: 1200,
         height: 630,
-        alt: 'AI Partner — software de agentes de IA para pymes en Santa Cruz',
+        alt: 'AI Partner — socio de IA en Bolivia, Santa Cruz de la Sierra',
       },
     ],
   },

@@ -248,7 +248,7 @@ test.describe('AI Partner hyperlinks and full site navigation', () => {
     await page.goto('/');
     await page.getByRole('button', {name: 'English'}).click();
     await expect(page).toHaveURL(/\/en\/?$/);
-    await expect(page.getByRole('heading', {name: /Your business answering WhatsApp/i})).toBeVisible();
+    await expect(page.getByRole('heading', {name: /your AI partner in Bolivia/i})).toBeVisible();
 
     await page.getByRole('navigation', {name: 'Main navigation'}).getByRole('link', {name: 'Plans', exact: true}).click();
     await expect(page).toHaveURL(/\/en\/precios\/?$/);

@@ -32,15 +32,15 @@ test('homepage CTAs use the optimized copy, prefills, and diagnosis paths', asyn
 
   await expect(page.getByRole('link', {name: 'Empezar con Básico por WhatsApp'})).toHaveAttribute(
     'href',
-    `https://wa.me/59177056858?text=${encodeURIComponent('Hola, quiero empezar con el plan Básico (USD 250/mes). Mi negocio es: ___')}`,
+    `https://wa.me/59177056858?text=${encodeURIComponent('Hola, quiero empezar con el plan Básico (USD 300/mes). Mi negocio es: ___')}`,
   );
-  await expect(page.getByRole('link', {name: 'Empezar con Crecimiento por WhatsApp'})).toHaveAttribute(
+  await expect(page.getByRole('link', {name: 'Empezar con FDE por WhatsApp'})).toHaveAttribute(
     'href',
-    `https://wa.me/59177056858?text=${encodeURIComponent('Hola, quiero empezar con el plan Crecimiento (USD 500/mes). Mi negocio es: ___')}`,
+    `https://wa.me/59177056858?text=${encodeURIComponent('Hola, quiero empezar con el plan FDE (USD 600/mes). Mi negocio es: ___')}`,
   );
-  await expect(page.getByRole('link', {name: 'Hablar sobre Pro por WhatsApp'})).toHaveAttribute(
+  await expect(page.getByRole('link', {name: 'Hablar sobre Completo por WhatsApp'})).toHaveAttribute(
     'href',
-    `https://wa.me/59177056858?text=${encodeURIComponent('Hola, quiero hablar sobre el plan Pro (USD 900/mes). Mi negocio es: ___')}`,
+    `https://wa.me/59177056858?text=${encodeURIComponent('Hola, quiero hablar sobre el plan Completo (USD 1000/mes). Mi negocio es: ___')}`,
   );
 
   await expect(page.getByRole('link', {name: 'Agendá una llamada de 15 min'})).toHaveAttribute(
