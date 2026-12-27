@@ -209,7 +209,7 @@ test.describe('AI Partner hyperlinks and full site navigation', () => {
     await page.getByRole('link', {name: 'Ver planes y precios'}).click();
     await expect(page).toHaveURL(/\/precios\/?$/);
 
-    const demoCta = page.locator('header').getByRole('link', {name: /Ver demo|See demo/});
+    const demoCta = page.locator('header').getByRole('link', {name: /Probá la demo|Try the demo/});
     await expect(demoCta).toHaveAttribute('href', /wa\.me\/59177056858/);
     await expect(demoCta).toHaveAttribute('target', '_blank');
     await expect(demoCta).toHaveAttribute('rel', /noreferrer|noopener/);
@@ -239,10 +239,10 @@ test.describe('AI Partner hyperlinks and full site navigation', () => {
     await expect(page).toHaveURL(/\/privacidad\/?$/);
 
     await page.goto('/');
-    await footer.getByRole('link', {name: /WhatsApp \+591 77056858/}).click({trial: true});
-    await expect(footer.getByRole('link', {name: /WhatsApp \+591 77056858/})).toHaveAttribute(
+    await footer.getByRole('link', {name: /Escribinos por WhatsApp/}).click({trial: true});
+    await expect(footer.getByRole('link', {name: /Escribinos por WhatsApp/})).toHaveAttribute(
       'href',
-      'https://wa.me/59177056858',
+      /https:\/\/wa\.me\/59177056858\?text=/,
     );
 
     await page.goto('/');

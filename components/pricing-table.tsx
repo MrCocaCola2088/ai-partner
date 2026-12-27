@@ -57,8 +57,15 @@ export async function PricingTable({locale}: {locale: string}) {
             <th className="p-4" scope="row" />
             {subscriptionPlans.map((plan) => (
               <td key={plan.id} className="p-4">
-                <Button asChild className="w-full">
-                  <a href={planWhatsappHref(plan, lang)} target="_blank" rel="noreferrer">
+                <Button asChild className="h-auto min-h-11 w-full whitespace-normal px-3 py-2 text-center leading-5">
+                  <a
+                    href={planWhatsappHref(plan, lang)}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-aip-event="cta_plan_click"
+                    data-aip-placement="plan-card"
+                    data-aip-plan={plan.id}
+                  >
                     {plan.cta[lang]}
                   </a>
                 </Button>

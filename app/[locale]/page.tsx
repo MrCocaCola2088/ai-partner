@@ -11,17 +11,8 @@ import {Link} from '@/i18n/navigation';
 import {blogPosts} from '@/lib/blog-posts';
 import {industryNav} from '@/lib/industry-nav';
 import {pageMetadata, routeSeo} from '@/lib/seo';
+import {ctaLang, demoWhatsappMessage, existingDemoWhatsappMessage} from '@/lib/cta';
 import {siteConfig, whatsappHref} from '@/lib/site';
-
-const demoMessage = {
-  es: 'Hola, quiero ver cómo responde un agente de IA en WhatsApp.',
-  en: 'Hi, I want to see how an AI agent replies on WhatsApp.',
-};
-
-const startMessage = {
-  es: 'Hola, quiero mi agente de WhatsApp.',
-  en: 'Hi, I want my WhatsApp agent.',
-};
 
 const problemIcons = [MessageCircle, Repeat, FileSpreadsheet, Phone, Receipt];
 const agentIcons = [MessageCircle, FileSpreadsheet, Repeat, Receipt, Package, Boxes];
@@ -37,7 +28,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
   setRequestLocale(locale);
   const t = await getTranslations({locale});
   const footer = await getTranslations({locale, namespace: 'Footer'});
-  const lang = locale === 'en' ? 'en' : 'es';
+  const lang = ctaLang(locale);
   const faqItems = [0, 1, 2, 3, 4, 5, 6].map((index) => ({
     question: t(`Faq.items.${index}.question`),
     answer: t(`Faq.items.${index}.answer`),
@@ -53,24 +44,28 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
         </>
       )}
 
-      <section className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6 lg:px-8 lg:pb-24 lg:pt-16">
+      <section className="mx-auto max-w-7xl px-4 pb-16 pt-3 sm:px-6 sm:pt-10 lg:px-8 lg:pb-24 lg:pt-12">
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
             <Badge>{t('Hero.badge')}</Badge>
-            <h1 className="mt-6 max-w-4xl text-4xl font-semibold tracking-tight text-balance text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">
+            <h1 className="mt-2 max-w-4xl text-3xl font-semibold tracking-tight text-balance text-slate-950 dark:text-white sm:mt-6 sm:text-5xl lg:text-6xl">
               {t('Hero.title')}
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300">{t('Hero.description')}</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <Button size="lg" asChild>
-                <a href={whatsappHref(demoMessage[lang])} target="_blank" rel="noreferrer">
-                  {t('TopBar.cta')} <ArrowRight className="size-4" />
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600 dark:text-slate-300 sm:mt-6 sm:text-lg sm:leading-8">{t('Hero.description')}</p>
+            <div className="mt-3 flex flex-col gap-2 sm:mt-6 sm:flex-row sm:flex-wrap sm:gap-3">
+              <Button size="lg" asChild className="h-auto min-h-12 whitespace-normal px-5 py-3 text-center">
+                <a
+                  href={whatsappHref(demoWhatsappMessage[lang])}
+                  target="_blank"
+                  rel="noreferrer"
+                  data-aip-event="cta_whatsapp_click"
+                  data-aip-placement="hero-primary"
+                >
+                  {t('Hero.primaryCta')} <ArrowRight className="size-4" />
                 </a>
               </Button>
-              <Button size="lg" variant="secondary" asChild>
-                <a href={whatsappHref(startMessage[lang])} target="_blank" rel="noreferrer">
-                  {t('Hero.primaryCta')}
-                </a>
+              <Button size="lg" variant="secondary" asChild className="h-auto min-h-12 whitespace-normal px-5 py-3 text-center">
+                <Link href="/diagnostico">{t('Hero.agentCta')}</Link>
               </Button>
               <Button size="lg" variant="secondary" asChild>
                 <Link href="/precios">{t('Hero.secondaryCta')}</Link>
@@ -286,7 +281,14 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
                 </p>
                 <p className="flex items-center gap-2">
                   <Phone className="size-4 text-cyan-700 dark:text-cyan-200" />
-                  <a className="hover:underline" href={whatsappHref(demoMessage[lang])} target="_blank" rel="noreferrer">
+                  <a
+                    className="hover:underline"
+                    href={whatsappHref(existingDemoWhatsappMessage[lang])}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-aip-event="cta_whatsapp_click"
+                    data-aip-placement="contact-phone"
+                  >
                     {siteConfig.phoneDisplay}
                   </a>
                 </p>
@@ -298,14 +300,25 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
                 </p>
               </div>
             </div>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <Button asChild>
-                <a href={whatsappHref(demoMessage[lang])} target="_blank" rel="noreferrer">
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <Button asChild className="h-auto min-h-11 whitespace-normal px-4 py-2 text-center">
+                <a
+                  href={whatsappHref(demoWhatsappMessage[lang])}
+                  target="_blank"
+                  rel="noreferrer"
+                  data-aip-event="cta_whatsapp_click"
+                  data-aip-placement="contact-whatsapp"
+                >
                   {t('TopBar.cta')} → {siteConfig.phoneDisplay}
                 </a>
               </Button>
               <Button variant="secondary" asChild>
                 <Link href="/diagnostico">{t('Nav.diagnostico')}</Link>
+              </Button>
+              <Button variant="secondary" asChild className="h-auto min-h-11 whitespace-normal px-4 py-2 text-center">
+                <a href={siteConfig.bookingUrl} target="_blank" rel="noreferrer">
+                  {t('Hero.bookingCta')}
+                </a>
               </Button>
             </div>
           </CardContent>

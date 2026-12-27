@@ -22,7 +22,7 @@ export function CookieBanner() {
   }
 
   return (
-    <div className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-3xl rounded-3xl border border-white/10 bg-slate-950/90 p-4 text-sm text-slate-200 shadow-2xl backdrop-blur-xl dark:bg-slate-950/90 sm:flex sm:items-center sm:justify-between sm:gap-4">
+    <div className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-3xl rounded-3xl border border-white/10 bg-slate-950/90 p-4 text-sm text-slate-200 shadow-2xl backdrop-blur-xl max-[700px]:bottom-[calc(5.25rem+env(safe-area-inset-bottom,0px))] dark:bg-slate-950/90 sm:flex sm:items-center sm:justify-between sm:gap-4">
       <p>
         {t('description')}{' '}
         <Link className="text-cyan-200 underline" href={privacyPath(locale)}>

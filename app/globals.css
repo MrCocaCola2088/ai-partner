@@ -26,6 +26,12 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (max-width: 700px) {
+  html {
+    scroll-padding-bottom: calc(5.75rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 body {
   background: #0B1220;
   color: #f5f8fb;
@@ -38,4 +44,54 @@ body {
 
 section {
   scroll-margin-top: 96px;
+}
+
+.mobile-cta-bar {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .has-mobile-cta {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .mobile-cta-bar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 45;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: #0b1220;
+    border-top: 1px solid #345263;
+    box-shadow: 0 -12px 32px rgba(2, 8, 20, 0.45);
+  }
+
+  .mobile-cta-bar-primary,
+  .mobile-cta-bar-secondary {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .mobile-cta-bar-primary {
+    background: #22d3ee;
+    color: #0b1220;
+  }
+
+  .mobile-cta-bar-secondary {
+    border: 1px solid #345263;
+    background: transparent;
+    color: #f5f8fb;
+  }
 }

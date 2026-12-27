@@ -2,6 +2,7 @@
 
 import {FormEvent, MouseEvent, useMemo, useState} from 'react';
 import {countryCodes, defaultCountryCode} from '@/lib/country-codes';
+import {trackCtaEvent} from '@/lib/attribution';
 import {siteConfig, whatsappHref} from '@/lib/site';
 
 const topics = ['whatsapp', 'plans', 'diagnosis', 'other'] as const;
@@ -122,6 +123,7 @@ export function ContactForm({locale}: {locale: string}) {
         throw new Error(result.message || 'FormSubmit rejected the inquiry');
       }
       form.reset();
+      trackCtaEvent('form_submit', {placement: 'contact-form', form: 'contact'});
       setStatus('sent');
     } catch {
       setStatus('error');
@@ -132,7 +134,9 @@ export function ContactForm({locale}: {locale: string}) {
     const form = event.currentTarget.form;
     if (!form || !form.reportValidity()) return;
     const inquiry = inquiryFields(locale, new FormData(form));
-    window.open(whatsappHref(inquiry.body), '_blank', 'noopener,noreferrer');
+    const href = whatsappHref(inquiry.body);
+    trackCtaEvent('cta_whatsapp_click', {placement: 'contact-form-whatsapp', href});
+    window.open(href, '_blank', 'noopener,noreferrer');
   }
 
   return (
