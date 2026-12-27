@@ -3,80 +3,70 @@ import {whatsappHref} from '@/lib/site';
 export type PlanLang = 'es' | 'en';
 
 export type SubscriptionPlan = {
-  id: 'basico' | 'fde' | 'completo';
-  priceUsd: 300 | 600 | 1000;
+  id: 'basico' | 'crecimiento' | 'pro';
+  priceUsd: 250 | 500 | 900;
   name: Record<PlanLang, string>;
   cta: Record<PlanLang, string>;
   message: Record<PlanLang, string>;
-  summary: Record<PlanLang, string>;
-  items: Record<PlanLang, string[]>;
+  agents: Record<PlanLang, string>;
+  whatsapp: boolean;
+  quotes: boolean;
+  report: boolean;
+  billing: boolean;
+  integration: boolean;
   support: Record<PlanLang, string>;
 };
 
 export const subscriptionPlans: SubscriptionPlan[] = [
   {
     id: 'basico',
-    priceUsd: 300,
+    priceUsd: 250,
     name: {es: 'Básico', en: 'Basic'},
-    cta: {es: 'Empezar con Básico', en: 'Start with Basic'},
+    cta: {es: 'Empezar con Básico por WhatsApp', en: 'Start with Basic on WhatsApp'},
     message: {
-      es: 'Hola, quiero empezar con el plan Básico.',
-      en: 'Hi, I want to start with the Basic plan.',
+      es: 'Hola, quiero empezar con el plan Básico (USD 250/mes). Mi negocio es: ___',
+      en: 'Hi, I want to start with the Basic plan (USD 250/month). My business is: ___',
     },
-    summary: {
-      es: 'Consultoría, CRM y chatbot.',
-      en: 'Consulting, CRM, and chatbot.',
-    },
-    items: {
-      es: ['Acceso a consultoría', 'CRM básico para 5 usuarios', 'Chatbot de IA'],
-      en: ['Access to consulting', 'Basic CRM for 5 users', 'AI chatbot'],
-    },
+    agents: {es: '1 agente', en: '1 agent'},
+    whatsapp: true,
+    quotes: false,
+    report: false,
+    billing: false,
+    integration: false,
     support: {es: 'Por WhatsApp', en: 'On WhatsApp'},
   },
   {
-    id: 'fde',
-    priceUsd: 600,
-    name: {es: 'FDE', en: 'FDE'},
-    cta: {es: 'Empezar con FDE', en: 'Start with FDE'},
+    id: 'crecimiento',
+    priceUsd: 500,
+    name: {es: 'Crecimiento', en: 'Growth'},
+    cta: {es: 'Empezar con Crecimiento por WhatsApp', en: 'Start with Growth on WhatsApp'},
     message: {
-      es: 'Hola, quiero empezar con el plan FDE.',
-      en: 'Hi, I want to start with the FDE plan.',
+      es: 'Hola, quiero empezar con el plan Crecimiento (USD 500/mes). Mi negocio es: ___',
+      en: 'Hi, I want to start with the Growth plan (USD 500/month). My business is: ___',
     },
-    summary: {
-      es: 'Implementación y marketing conectado.',
-      en: 'Implementation and connected marketing.',
-    },
-    items: {
-      es: ['Trabajo de FDE', 'Optimización de soluciones', 'Marketing conectado al negocio'],
-      en: ['FDE work', 'Solution optimization', 'Marketing connected to the business'],
-    },
+    agents: {es: '2 agentes', en: '2 agents'},
+    whatsapp: true,
+    quotes: true,
+    report: true,
+    billing: false,
+    integration: false,
     support: {es: 'Por WhatsApp', en: 'On WhatsApp'},
   },
   {
-    id: 'completo',
-    priceUsd: 1000,
-    name: {es: 'Completo', en: 'Full'},
-    cta: {es: 'Hablar sobre Completo', en: 'Talk about Full'},
+    id: 'pro',
+    priceUsd: 900,
+    name: {es: 'Pro', en: 'Pro'},
+    cta: {es: 'Hablar sobre Pro por WhatsApp', en: 'Talk about Pro on WhatsApp'},
     message: {
-      es: 'Hola, quiero hablar sobre el plan Completo.',
-      en: 'Hi, I want to talk about the Full plan.',
+      es: 'Hola, quiero hablar sobre el plan Pro (USD 900/mes). Mi negocio es: ___',
+      en: 'Hi, I want to talk about the Pro plan (USD 900/month). My business is: ___',
     },
-    summary: {
-      es: 'Todo lo anterior y un equipo propio.',
-      en: 'Everything above, plus your own team.',
-    },
-    items: {
-      es: [
-        'Los planes de USD 300 y USD 600',
-        'Equipo de agentes propio',
-        'Cobertura por 30 días de vacaciones o licencia',
-      ],
-      en: [
-        'The USD 300 and USD 600 plans',
-        'Your own agent team',
-        'Cover for 30 days of vacation or sick leave',
-      ],
-    },
+    agents: {es: 'Hasta 4 agentes', en: 'Up to 4 agents'},
+    whatsapp: true,
+    quotes: true,
+    report: true,
+    billing: true,
+    integration: true,
     support: {es: 'Prioritario', en: 'Priority'},
   },
 ];

@@ -7,7 +7,7 @@
     "preguntas": "Preguntas frecuentes",
     "contacto": "Contacto",
     "blog": "Blog",
-    "cta": "Ver demo",
+    "cta": "Probá la demo",
     "capabilities": "Capacidades",
     "insights": "Perspectivas",
     "diagnostico": "Diagnóstico",
@@ -23,14 +23,17 @@
   },
   "TopBar": {
     "text": "Probá cómo responde un agente de IA en WhatsApp.",
-    "cta": "Ver demo por WhatsApp"
+    "cta": "Ver demo por WhatsApp",
+    "diagnostico": "o pedí tu diagnóstico gratis"
   },
   "Hero": {
     "badge": "Software de agentes de IA para pymes · Santa Cruz, Bolivia",
     "title": "AI Partner: tu socio de IA en Bolivia",
     "description": "Desde Santa Cruz de la Sierra, Bolivia, AI Partner implementa agentes de IA prácticos para pymes. Responden tu WhatsApp, muestran tu catálogo, agendan citas, mandan cotizaciones y hacen seguimiento. Pagás una suscripción mensual y la implementación está incluida.",
-    "primaryCta": "Quiero mi agente de WhatsApp",
+    "primaryCta": "Probá la demo en WhatsApp (gratis)",
+    "agentCta": "Quiero mi agente — diagnóstico gratis",
     "secondaryCta": "Ver planes y precios",
+    "bookingCta": "Agendá una llamada de 15 min",
     "seals": [
       "Suscripción mensual",
       "Implementación incluida",
@@ -168,7 +171,8 @@
     "tagline": "Agentes de IA para WhatsApp",
     "diagnostico": "Diagnóstico",
     "tecnologias": "Tecnología",
-    "privacy": "Privacidad"
+    "privacy": "Privacidad",
+    "whatsappCta": "Escribinos por WhatsApp"
   },
   "CookieBanner": {
     "description": "Guardamos en este navegador tu idioma y esta preferencia. Si elegís otro idioma, Google Translate puede usar cookies propias. No vendemos tus datos.",
@@ -177,6 +181,11 @@
   },
   "LiveChat": {
     "label": "Chat en vivo · Próximamente"
+  },
+  "MobileCta": {
+    "label": "Acciones rápidas",
+    "demo": "Probá la demo",
+    "diagnostico": "Diagnóstico"
   },
   "Accessibility": {
     "switchToLight": "Cambiar a modo claro",

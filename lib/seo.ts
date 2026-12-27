@@ -30,26 +30,26 @@ export const routeSeo = {
   },
   precios: {
     es: {
-      title: 'Planes y precios: USD 300, 600 y 1000 al mes | AI Partner',
+      title: 'Planes y precios: USD 250, 500 y 900 al mes | AI Partner',
       description:
-        'Básico, FDE y Completo. Suscripción mensual de AI Partner, tu socio de IA en Bolivia. Se factura en bolivianos al tipo de cambio del día.',
+        'Básico, Crecimiento y Pro. Suscripción mensual de AI Partner, tu socio de IA en Bolivia. Se factura en bolivianos al tipo de cambio del día.',
     },
     en: {
-      title: 'Plans and prices: USD 300, 600 and 1000 per month | AI Partner',
+      title: 'Plans and prices: USD 250, 500 and 900 per month | AI Partner',
       description:
-        'Basic, FDE and Full. Monthly AI Partner subscription. Billed in bolivianos at the day’s exchange rate.',
+        'Basic, Growth and Pro. Monthly AI Partner subscription. Billed in bolivianos at the day’s exchange rate.',
     },
   },
   tecnologias: {
     es: {
       title: 'Funciona sobre WhatsApp Business | AI Partner',
       description:
-        'Los agentes de AI Partner atienden por WhatsApp Business. En el plan Completo se conectan con el sistema que ya usás.',
+        'Los agentes de AI Partner atienden por WhatsApp Business. En el plan Pro se conectan con el sistema que ya usás.',
     },
     en: {
       title: 'Runs on WhatsApp Business | AI Partner',
       description:
-        'AI Partner agents work on WhatsApp Business. The Full plan connects them to the system you already use.',
+        'AI Partner agents work on WhatsApp Business. The Pro plan connects them to the system you already use.',
     },
   },
   blog: {
@@ -220,7 +220,7 @@ export function businessJsonLd() {
         address: postalAddress,
         areaServed,
         sameAs,
-        priceRange: 'USD 300–1000/mes',
+        priceRange: 'USD 250–900/mes',
         parentOrganization: {'@id': organizationId},
       },
       {

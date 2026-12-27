@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {PricingTable} from '@/components/pricing-table';
 import {pageMetadata, routeSeo} from '@/lib/seo';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
 import {siteConfig, whatsappHref} from '@/lib/site';
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
@@ -14,8 +15,7 @@ export default async function PricingPage({params}: {params: Promise<{locale: st
   const {locale} = await params;
   setRequestLocale(locale);
   const t = await getTranslations({locale});
-  const lang = locale === 'en' ? 'en' : 'es';
-  const message = lang === 'es' ? 'Hola, quiero mi agente de WhatsApp.' : 'Hi, I want my WhatsApp agent.';
+  const lang = ctaLang(locale);
 
   return (
     <main className="consulting-inner">
@@ -34,7 +34,14 @@ export default async function PricingPage({params}: {params: Promise<{locale: st
       <section className="consulting-wrap consulting-inner-cta">
         <h2>{t('FinalCta.title')}</h2>
         <p>{t('FinalCta.description')}</p>
-        <a className="consulting-button" href={whatsappHref(message)} target="_blank" rel="noreferrer">
+        <a
+          className="consulting-button"
+          href={whatsappHref(demoWhatsappMessage[lang])}
+          target="_blank"
+          rel="noreferrer"
+          data-aip-event="cta_whatsapp_click"
+          data-aip-placement="precios-final-cta"
+        >
           {t('FinalCta.primaryCta')} → {siteConfig.phoneDisplay} <span>↗</span>
         </a>
       </section>

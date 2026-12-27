@@ -1,11 +1,12 @@
 import {Button} from '@/components/ui/button';
 import {Card, CardContent} from '@/components/ui/card';
 import {Link} from '@/i18n/navigation';
-import {siteConfig, whatsappHref} from '@/lib/site';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
+import {whatsappHref} from '@/lib/site';
 
 export function ConversionCta({locale}: {locale: string}) {
   const es = locale === 'es';
-  const message = es ? 'Hola, quiero mi agente de WhatsApp.' : 'Hi, I want my WhatsApp agent.';
+  const lang = ctaLang(locale);
 
   return (
     <Card className="border-cyan-400/20 bg-cyan-400/10">
@@ -18,18 +19,24 @@ export function ConversionCta({locale}: {locale: string}) {
           </h2>
           <p className="mt-3 text-base leading-7 text-slate-700 dark:text-slate-200">
             {es
-              ? 'Escribinos y te mostramos cómo funcionaría en tu negocio, sin compromiso. Los planes son Básico (USD 300/mes), FDE (USD 600/mes) y Completo (USD 1000/mes).'
-              : 'Message us and we will show you how it would work in your business, with no obligation. Plans are Basic (USD 300/month), FDE (USD 600/month) and Full (USD 1000/month).'}
+              ? 'Escribinos y te mostramos cómo funcionaría en tu negocio, sin compromiso. Los planes son Básico (USD 250/mes), Crecimiento (USD 500/mes) y Pro (USD 900/mes), con implementación incluida.'
+              : 'Message us and we will show you how it would work in your business, with no obligation. Plans are Basic (USD 250/month), Growth (USD 500/month) and Pro (USD 900/month), with implementation included.'}
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button asChild>
-            <a href={whatsappHref(message)} target="_blank" rel="noreferrer">
-              WhatsApp {siteConfig.phoneDisplay}
+            <a
+              href={whatsappHref(demoWhatsappMessage[lang])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="conversion-cta"
+            >
+              {es ? 'Escribinos por WhatsApp' : 'Message us on WhatsApp'}
             </a>
           </Button>
           <Button variant="secondary" asChild>
-            <Link href="/precios">{es ? 'Ver planes' : 'See plans'}</Link>
+            <Link href="/diagnostico">{es ? 'Diagnóstico gratis' : 'Free diagnosis'}</Link>
           </Button>
         </div>
       </CardContent>

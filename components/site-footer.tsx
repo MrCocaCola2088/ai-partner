@@ -4,12 +4,14 @@ import {useLocale, useTranslations} from 'next-intl';
 import {Link} from '@/i18n/navigation';
 import {industryNav} from '@/lib/industry-nav';
 import {privacyPath} from '@/lib/privacy';
-import {siteConfig} from '@/lib/site';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
+import {siteConfig, whatsappHref} from '@/lib/site';
 
 export function SiteFooter() {
   const t = useTranslations('Footer');
   const locale = useLocale();
   const prefix = locale === 'es' ? '' : '/en';
+  const lang = ctaLang(locale);
 
   return (
     <footer className="border-t border-white/10">
@@ -26,8 +28,15 @@ export function SiteFooter() {
           </p>
           <p className="mt-3 leading-7">{siteConfig.city}</p>
           <p className="mt-4 leading-7">
-            <a className="hover:text-white" href={siteConfig.whatsappUrl} target="_blank" rel="noreferrer">
-              WhatsApp {siteConfig.phoneDisplay}
+            <a
+              className="hover:text-white"
+              href={whatsappHref(demoWhatsappMessage[lang])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="footer-whatsapp"
+            >
+              {t('whatsappCta')}
             </a>
             <br />
             <a className="hover:text-white" href={`mailto:${siteConfig.email}`}>

@@ -6,6 +6,7 @@ import {Button} from '@/components/ui/button';
 import {Card, CardContent} from '@/components/ui/card';
 import {Link} from '@/i18n/navigation';
 import {pageMetadata, routeSeo} from '@/lib/seo';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
 import {siteConfig, whatsappHref} from '@/lib/site';
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
@@ -18,7 +19,7 @@ export default async function StartPage({params}: {params: Promise<{locale: stri
   const {locale} = await params;
   setRequestLocale(locale);
   const es = locale !== 'en';
-  const message = es ? 'Hola, quiero mi agente de WhatsApp.' : 'Hi, I want my WhatsApp agent.';
+  const lang = ctaLang(locale);
 
   return (
     <main className="mx-auto max-w-7xl px-4 pb-20 pt-14 sm:px-6 lg:px-8 lg:pb-28 lg:pt-20">
@@ -41,8 +42,8 @@ export default async function StartPage({params}: {params: Promise<{locale: stri
                 ? 'Contanos qué vende tu negocio y quién responde hoy el WhatsApp.'
                 : 'Tell us what your business sells and who answers WhatsApp today.',
               es
-                ? 'Elegís un plan: Básico (USD 300), FDE (USD 600) o Completo (USD 1000).'
-                : 'You choose a plan: Basic (USD 300), FDE (USD 600) or Full (USD 1000).',
+                ? 'Elegís un plan: Básico (USD 250), Crecimiento (USD 500) o Pro (USD 900).'
+                : 'You choose a plan: Basic (USD 250), Growth (USD 500) or Pro (USD 900).',
               es
                 ? 'Nosotros cargamos tu información, conectamos el agente y lo probamos antes de que hable con clientes.'
                 : 'We load your information, connect the agent and test it before it talks to customers.',
@@ -55,8 +56,14 @@ export default async function StartPage({params}: {params: Promise<{locale: stri
               </div>
             ))}
             <Button asChild>
-              <a href={whatsappHref(message)} target="_blank" rel="noreferrer">
-                WhatsApp {siteConfig.phoneDisplay}
+              <a
+                href={whatsappHref(demoWhatsappMessage[lang])}
+                target="_blank"
+                rel="noreferrer"
+                data-aip-event="cta_whatsapp_click"
+                data-aip-placement="diagnostico-whatsapp"
+              >
+                {es ? 'Escribinos por WhatsApp' : 'Message us on WhatsApp'}
               </a>
             </Button>
             <p className="text-sm leading-7 text-slate-600 dark:text-slate-300">

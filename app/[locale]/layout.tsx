@@ -1,9 +1,11 @@
 import {NextIntlClientProvider, hasLocale} from 'next-intl';
 import {getMessages, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
+import {AttributionRuntime} from '@/components/attribution-runtime';
 import {BackToTop} from '@/components/back-to-top';
 import {CookieBanner} from '@/components/cookie-banner';
 import {LanguageRuntime} from '@/components/language-runtime';
+import {MobileCtaBar} from '@/components/mobile-cta-bar';
 import {Navbar} from '@/components/navbar';
 import {ThemeProvider} from '@/components/providers/theme-provider';
 import {SiteFooter} from '@/components/site-footer';
@@ -40,14 +42,16 @@ export default async function LocaleLayout({
         }}
       />
       <ThemeProvider>
-        <div className="relative min-h-screen">
+        <div className="relative min-h-screen has-mobile-cta">
           <LanguageRuntime />
+          <AttributionRuntime />
           <TopBar />
           <Navbar />
           {children}
           <SiteFooter />
           <BackToTop />
           <CookieBanner />
+          <MobileCtaBar />
         </div>
       </ThemeProvider>
     </NextIntlClientProvider>

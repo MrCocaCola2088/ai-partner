@@ -61,7 +61,7 @@ test('smoke: homepage sections and language toggle are visible', async ({page}) 
   await expect(page.locator('#planes')).toBeVisible();
   await expect(page.locator('#contacto')).toBeVisible();
   await expect(page.locator('.consulting-contact-form')).toBeVisible();
-  await expect(page.getByRole('link', {name: /See the WhatsApp demo/i}).first()).toBeVisible();
+  await expect(page.getByRole('link', {name: /Try the WhatsApp demo \(free\)/i}).first()).toBeVisible();
 });
 
 test('every homepage and key-page hyperlink checks out', async ({page, request}) => {

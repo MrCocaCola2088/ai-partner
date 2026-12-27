@@ -64,8 +64,8 @@ export const seoLandings: SeoLanding[] = [
         },
         paragraphs: [
           {
-            es: 'AI Partner combina consultoría, implementación y software de agentes. Un negocio puede empezar con un chatbot de IA y un CRM básico, pasar a un trabajo de FDE que optimiza la solución y conecta el marketing con la operación, o armar un equipo de agentes propio. El objetivo es el mismo en Santa Cruz, La Paz, Cochabamba u otra ciudad: que la IA haga una tarea real y que el equipo sepa supervisarla.',
-            en: 'AI Partner combines consulting, implementation and agent software. In practice, a business can start with an AI chatbot and a basic CRM, move to FDE work that optimizes the solution and connects marketing with operations, or build its own agent team when the scope requires it. The goal is the same in Santa Cruz, La Paz, Cochabamba or another city: that AI does a real task and that the team knows how to supervise it.',
+            es: 'AI Partner combina consultoría, implementación y software de agentes. Un negocio puede empezar con el plan Básico, sumar cotizaciones y seguimiento en Crecimiento, o conectar los agentes con su sistema en Pro. El objetivo es el mismo en Santa Cruz, La Paz, Cochabamba u otra ciudad: que la IA haga una tarea real y que el equipo sepa supervisarla.',
+            en: 'AI Partner combines consulting, implementation and agent software. In practice, a business can start on Basic, add quotes and follow-up on Growth, or connect the agents to its system on Pro. The goal is the same in Santa Cruz, La Paz, Cochabamba or another city: that AI does a real task and that the team knows how to supervise it.',
           },
           {
             es: 'La implementación usa la información que el negocio aprueba: catálogo, precios públicos, horarios y preguntas frecuentes. Si un dato no está cargado, el agente no lo inventa. Cuando hace falta una persona, se deriva.',
@@ -100,8 +100,8 @@ export const seoLandings: SeoLanding[] = [
         },
         paragraphs: [
           {
-            es: 'Los precios están publicados. Básico cuesta USD 300 al mes: consultoría, CRM básico para 5 usuarios y chatbot de IA. FDE cuesta USD 600: trabajo de FDE, optimización de soluciones y marketing conectado al negocio. Completo cuesta USD 1000: los planes de USD 300 y USD 600, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia.',
-            en: 'Prices are published so there is not a different figure in every conversation. Basic costs USD 300 per month and includes access to consulting, a basic CRM for 5 users and an AI chatbot. FDE costs USD 600 per month and includes FDE work, solution optimization and marketing connected to the business. Full costs USD 1000 per month: it adds the USD 300 and USD 600 plans, your own agent team and cover for 30 days of vacation or sick leave.',
+            es: 'Los precios están publicados. Básico cuesta USD 250 al mes, Crecimiento USD 500 y Pro USD 900. La implementación está incluida.',
+            en: 'Prices are published so there is not a different figure in every conversation. Basic costs USD 250 per month, Growth USD 500 and Pro USD 900. Implementation is included.',
           },
           {
             es: 'Los montos están en dólares de referencia y se facturan en bolivianos al tipo de cambio del día. El detalle está en la página de precios. No hay un caso de éxito inventado en esta página.',
@@ -116,8 +116,8 @@ export const seoLandings: SeoLanding[] = [
         },
         paragraphs: [
           {
-            es: 'El primer paso es una conversación corta. Contás qué hace el negocio, quién atiende hoy a los clientes y qué te gustaría dejar de hacer a mano. Con eso se elige Básico, FDE o Completo. Después se carga la información, se configura el flujo y se prueba.',
-            en: 'The first step is a short conversation. You say what the business does, who serves customers today and what you would like to stop doing by hand. With that it is possible to say whether Basic is enough or whether FDE or Full is needed. Then the information is loaded, the flow is configured and it is tested. Only then does the agent or the agent team talk to customers.',
+            es: 'El primer paso es una conversación corta. Contás qué hace el negocio, quién atiende hoy a los clientes y qué te gustaría dejar de hacer a mano. Con eso se elige Básico, Crecimiento o Pro. Después se carga la información, se configura el flujo y se prueba.',
+            en: 'The first step is a short conversation. You say what the business does, who serves customers today and what you would like to stop doing by hand. With that it is possible to say whether Basic is enough or whether Growth or Pro is needed. Then the information is loaded, the flow is configured and it is tested. Only then does the agent or the agent team talk to customers.',
           },
           {
             es: 'En Santa Cruz de la Sierra el arranque puede ser más cercano. En otra ciudad de Bolivia, el mismo proceso corre en remoto. El canal directo es WhatsApp al +591 77056858.',
@@ -153,8 +153,8 @@ export const seoLandings: SeoLanding[] = [
           en: 'How much do the plans cost?',
         },
         answer: {
-          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. Se facturan en bolivianos al tipo de cambio del día. El detalle está en la página de precios.',
-          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. They are billed in bolivianos at the day’s exchange rate. The detail is on the pricing page.',
+          es: 'Básico USD 250 al mes, Crecimiento USD 500 y Pro USD 900. Se facturan en bolivianos al tipo de cambio del día. El detalle está en la página de precios.',
+          en: 'Basic is USD 250 per month, Growth USD 500 and Pro USD 900. They are billed in bolivianos at the day’s exchange rate. The detail is on the pricing page.',
         },
       },
       {
@@ -186,8 +186,8 @@ export const seoLandings: SeoLanding[] = [
       en: 'AI Partner Bolivia | AI partner in Santa Cruz',
     },
     metaDescription: {
-      es: 'AI Partner Bolivia: socio de IA en Santa Cruz de la Sierra. Agentes de IA, implementación y planes de USD 300, 600 y 1000 para pymes.',
-      en: 'AI Partner Bolivia: AI partner in Santa Cruz de la Sierra. AI agents, implementation and USD 300, 600 and 1000 plans for small businesses.',
+      es: 'AI Partner Bolivia: socio de IA en Santa Cruz de la Sierra. Agentes de IA, implementación y planes de USD 250, 500 y 900 para pymes.',
+      en: 'AI Partner Bolivia: AI partner in Santa Cruz de la Sierra. AI agents, implementation and USD 250, 500 and 900 plans for small businesses.',
     },
     eyebrow: {
       es: 'AI PARTNER · BOLIVIA',
@@ -219,8 +219,8 @@ export const seoLandings: SeoLanding[] = [
             en: 'AI Partner is built for small businesses in Bolivia that already feel the cost of answering late, quoting by hand or losing follow-up. Shops, clinics, real estate agencies, hardware stores, restaurants, workshops, salons and academies have their own pages on this site because each industry repeats different questions. The common point is the same: the team cannot keep up, and a tool alone, without implementation, usually stays half-finished.',
           },
           {
-            es: 'También sirve para quien todavía no quiere un agente y sí quiere ordenar la decisión. La consultoría del plan Básico existe para eso: mirar el proceso, elegir un primer alcance y no comprar de más. Si el negocio ya sabe que necesita implementación más cercana, el plan FDE cubre ese trabajo. Si hace falta un equipo de agentes propio y cobertura cuando falta gente, el plan Completo es el techo publicado.',
-            en: 'It also helps someone who does not want an agent yet and does want to sort the decision. Consulting on the Basic plan exists for that: look at the process, choose a first scope and avoid buying too much. If the business already knows it needs closer implementation, the FDE plan covers that work. If it needs its own agent team and cover when people are away, the Full plan is the published ceiling.',
+            es: 'También sirve para quien todavía no quiere un agente y sí quiere ordenar la decisión. La consultoría del plan Básico existe para eso: mirar el proceso, elegir un primer alcance y no comprar de más. Si además hace falta cotizar y hacer seguimiento, entra Crecimiento. Si hace falta conectar el sistema que ya usás, el plan Pro es el techo publicado.',
+            en: 'It also helps someone who does not want an agent yet and does want to sort the decision. Consulting on the Basic plan exists for that: look at the process, choose a first scope and avoid buying too much. If quotes and follow-up are also needed, that is Growth. If the system you already use needs to be connected, Pro is the published ceiling.',
           },
         ],
       },
@@ -231,8 +231,8 @@ export const seoLandings: SeoLanding[] = [
         },
         paragraphs: [
           {
-            es: 'El trabajo concreto depende del plan. En Básico, USD 300 al mes, entra acceso a consultoría, un CRM básico para 5 usuarios y un chatbot de IA. En FDE, USD 600 al mes, entra trabajo de FDE, optimización de soluciones y marketing conectado al negocio. En Completo, USD 1000 al mes, se suman esos dos planes, un equipo de agentes propio y cobertura por 30 días de vacaciones o licencia.',
-            en: 'The concrete work depends on the plan. Basic, USD 300 per month, includes access to consulting, a basic CRM for 5 users and an AI chatbot. FDE, USD 600 per month, includes FDE work, solution optimization and marketing connected to the business. Full, USD 1000 per month, adds those two plans, your own agent team and cover for 30 days of vacation or sick leave.',
+            es: 'El trabajo concreto depende del plan. Básico, USD 250 al mes, es un agente de atención. Crecimiento, USD 500, suma cotizaciones y seguimiento. Pro, USD 900, agrega facturación, inventario e integración con tu sistema.',
+            en: 'The concrete work depends on the plan. Basic, USD 250 per month, is one service agent. Growth, USD 500, adds quotes and follow-up. Pro, USD 900, adds invoicing, inventory and integration with your system.',
           },
           {
             es: 'En todos los casos la información sale del negocio. Se cargan precios públicos, horarios, servicios y las respuestas que el equipo ya da. El agente no inventa un dato que no está. Si la consulta se sale del alcance, la pasa a una persona. Esa prueba se hace antes de conectar el canal con clientes reales.',
@@ -308,8 +308,8 @@ export const seoLandings: SeoLanding[] = [
           en: 'What are AI Partner’s plans?',
         },
         answer: {
-          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. El detalle de cada plan está en la página de precios.',
-          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. The detail of each plan is on the pricing page.',
+          es: 'Básico USD 250 al mes, Crecimiento USD 500 y Pro USD 900. El detalle de cada plan está en la página de precios.',
+          en: 'Basic is USD 250 per month, Growth USD 500 and Pro USD 900. The detail of each plan is on the pricing page.',
         },
       },
       {

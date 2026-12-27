@@ -2,6 +2,7 @@ import {defineConfig} from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests',
+  testIgnore: ['**/pocs/**'],
   fullyParallel: false,
   forbidOnly: !!process.env.CI,
   retries: 0,

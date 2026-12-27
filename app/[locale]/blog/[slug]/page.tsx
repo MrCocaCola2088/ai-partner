@@ -7,7 +7,8 @@ import {Link} from '@/i18n/navigation';
 import {routing} from '@/i18n/routing';
 import {blogPosts, getBlogPost, postPlainText, readingMinutes} from '@/lib/blog-posts';
 import {articleJsonLd, pageMetadata} from '@/lib/seo';
-import {formatLongDate} from '@/lib/site';
+import {ctaLang, demoWhatsappMessage} from '@/lib/cta';
+import {formatLongDate, whatsappHref} from '@/lib/site';
 
 export const dynamicParams = false;
 
@@ -44,6 +45,7 @@ export default async function BlogArticlePage({
   const lang = locale === 'en' ? 'en' : 'es';
   const words = postPlainText(post, lang).split(' ').filter(Boolean).length;
   const others = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3);
+  const demoMessage = lang === 'es' ? 'Hola, quiero probar el agente de WhatsApp.' : 'Hi, I want to try the WhatsApp agent.';
   const jsonLd = articleJsonLd({
     locale,
     path: `/blog/${post.slug}`,
@@ -69,16 +71,38 @@ export default async function BlogArticlePage({
         {lang === 'es' ? (
           <>
             Los planes publicados están en <Link className="text-cyan-200 underline" href="/precios">precios</Link>: Básico
-            USD 300, FDE USD 600 y Completo USD 1000 al mes. Si querés verlo en tu negocio, escribinos por{' '}
-            <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>. AI Partner es tu{' '}
+            USD 250, Crecimiento USD 500 y Pro USD 900 al mes, con implementación incluida. Si querés verlo en tu negocio,
+            escribinos por{' '}
+            <a
+              className="text-cyan-200 underline"
+              href={whatsappHref(demoWhatsappMessage[ctaLang(locale)])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="blog-inline-whatsapp"
+            >
+              WhatsApp
+            </a>
+            . AI Partner es tu{' '}
             <Link className="text-cyan-200 underline" href="/socio-de-ia-bolivia">socio de IA en Bolivia</Link>
             {' '}y también podés leer <Link className="text-cyan-200 underline" href="/ai-partner-bolivia">AI Partner Bolivia</Link>.
           </>
         ) : (
           <>
-            Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 300,
-            FDE USD 600 and Full USD 1000 per month. To see it in your business, message us
-            on <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>. AI Partner is your{' '}
+            Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 250,
+            Growth USD 500 and Pro USD 900 per month, with implementation included. To see it in your business, message us
+            on{' '}
+            <a
+              className="text-cyan-200 underline"
+              href={whatsappHref(demoWhatsappMessage[ctaLang(locale)])}
+              target="_blank"
+              rel="noreferrer"
+              data-aip-event="cta_whatsapp_click"
+              data-aip-placement="blog-inline-whatsapp"
+            >
+              WhatsApp
+            </a>
+            . AI Partner is your{' '}
             <Link className="text-cyan-200 underline" href="/socio-de-ia-bolivia">AI partner in Bolivia</Link>
             {' '}and you can also read <Link className="text-cyan-200 underline" href="/ai-partner-bolivia">AI Partner Bolivia</Link>.
           </>

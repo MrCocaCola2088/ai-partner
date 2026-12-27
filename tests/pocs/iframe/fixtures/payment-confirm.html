@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Payment confirmation</title>
+  </head>
+  <body>
+    <p data-testid="confirm-copy">Nested confirmation frame</p>
+    <button data-testid="confirm-payment" type="button">Confirm payment</button>
+    <div data-testid="confirm-status" role="status"></div>
+    <script>
+      document.querySelector('[data-testid="confirm-payment"]').addEventListener('click', () => {
+        document.querySelector('[data-testid="confirm-status"]').textContent = 'Confirmed';
+        window.parent.postMessage({type: 'payment-confirmed'}, '*');
+      });
+    </script>
+  </body>
+</html>
