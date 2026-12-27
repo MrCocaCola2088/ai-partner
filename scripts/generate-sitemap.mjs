@@ -1,7 +1,7 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 
 const site = 'https://ai-partner.website';
-const lastmod = '2026-12-20';
+const lastmod = '2026-12-27';
 
 function slugs(file) {
   const text = readFileSync(new URL(file, import.meta.url), 'utf8');
@@ -12,6 +12,7 @@ const blogSlugs = [
   ...slugs('../lib/blog-posts-a.ts'),
   ...slugs('../lib/blog-posts-b.ts'),
   ...slugs('../lib/blog-posts-c.ts'),
+  ...slugs('../lib/blog-posts-d.ts'),
 ];
 const landingSlugs = slugs('../lib/landings.ts');
 

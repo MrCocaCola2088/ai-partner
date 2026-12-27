@@ -45,6 +45,7 @@ export default async function BlogArticlePage({
   const lang = locale === 'en' ? 'en' : 'es';
   const words = postPlainText(post, lang).split(' ').filter(Boolean).length;
   const others = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3);
+  const demoMessage = lang === 'es' ? 'Hola, quiero probar el agente de WhatsApp.' : 'Hi, I want to try the WhatsApp agent.';
   const jsonLd = articleJsonLd({
     locale,
     path: `/blog/${post.slug}`,
@@ -71,18 +72,7 @@ export default async function BlogArticlePage({
           <>
             Los planes publicados están en <Link className="text-cyan-200 underline" href="/precios">precios</Link>: Básico
             USD 250, Crecimiento USD 500 y Pro USD 900 al mes, con implementación incluida. Si querés verlo en tu negocio,
-            escribinos por{' '}
-            <a
-              className="text-cyan-200 underline"
-              href={whatsappHref(demoWhatsappMessage[ctaLang(locale)])}
-              target="_blank"
-              rel="noreferrer"
-              data-aip-event="cta_whatsapp_click"
-              data-aip-placement="blog-inline-whatsapp"
-            >
-              WhatsApp
-            </a>
-            .
+
           </>
         ) : (
           <>
