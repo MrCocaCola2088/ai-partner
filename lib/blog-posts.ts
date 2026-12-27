@@ -1,10 +1,11 @@
 import {blogPostsA, type BlogPost} from '@/lib/blog-posts-a';
 import {blogPostsB} from '@/lib/blog-posts-b';
 import {blogPostsC} from '@/lib/blog-posts-c';
+import {blogPostsD} from '@/lib/blog-posts-d';
 
 export type {BlogPost};
 
-export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC].sort((a, b) =>
+export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC, ...blogPostsD].sort((a, b) =>
   a.published < b.published ? 1 : -1
 );
 
@@ -17,7 +18,7 @@ export function postPlainText(post: BlogPost, locale: 'es' | 'en') {
     post.title[locale],
     ...post.sections.flatMap((section) => [
       section.heading?.[locale] ?? '',
-      ...section.paragraphs.map((paragraph) => paragraph[locale]),
+      ...section.paragraphs.map((paragraph) => paragraph[locale].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')),
     ]),
   ]
     .join(' ')

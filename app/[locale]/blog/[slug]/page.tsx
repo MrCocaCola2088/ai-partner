@@ -7,7 +7,7 @@ import {Link} from '@/i18n/navigation';
 import {routing} from '@/i18n/routing';
 import {blogPosts, getBlogPost, postPlainText, readingMinutes} from '@/lib/blog-posts';
 import {articleJsonLd, pageMetadata} from '@/lib/seo';
-import {formatLongDate} from '@/lib/site';
+import {formatLongDate, whatsappHref} from '@/lib/site';
 
 export const dynamicParams = false;
 
@@ -44,6 +44,7 @@ export default async function BlogArticlePage({
   const lang = locale === 'en' ? 'en' : 'es';
   const words = postPlainText(post, lang).split(' ').filter(Boolean).length;
   const others = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3);
+  const demoMessage = lang === 'es' ? 'Hola, quiero probar el agente de WhatsApp.' : 'Hi, I want to try the WhatsApp agent.';
   const jsonLd = articleJsonLd({
     locale,
     path: `/blog/${post.slug}`,
@@ -70,14 +71,20 @@ export default async function BlogArticlePage({
           <>
             Los planes publicados están en <Link className="text-cyan-200 underline" href="/precios">precios</Link>: Básico
             USD 250, Crecimiento USD 500 y Pro USD 900 al mes, con implementación incluida. Si querés verlo en tu negocio,
-            escribinos por{' '}
-            <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>.
+            probá el{' '}
+            <a className="text-cyan-200 underline" href={whatsappHref(demoMessage)} target="_blank" rel="noreferrer">
+              demo de WhatsApp
+            </a>{' '}
+            o pedí un <Link className="text-cyan-200 underline" href="/diagnostico">diagnóstico</Link>.
           </>
         ) : (
           <>
             Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 250,
-            Growth USD 500 and Pro USD 900 per month, with implementation included. To see it in your business, message us
-            on <a className="text-cyan-200 underline" href="https://wa.me/59177056858">WhatsApp</a>.
+            Growth USD 500 and Pro USD 900 per month, with implementation included. To see it in your business, try the{' '}
+            <a className="text-cyan-200 underline" href={whatsappHref(demoMessage)} target="_blank" rel="noreferrer">
+              WhatsApp demo
+            </a>{' '}
+            or request a <Link className="text-cyan-200 underline" href="/diagnostico">diagnosis</Link>.
           </>
         )}
       </p>
