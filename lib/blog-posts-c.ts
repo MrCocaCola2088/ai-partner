@@ -10,8 +10,8 @@ export const blogPostsC: BlogPost[] = [
       en: 'WhatsApp Business vs. an AI agent: real differences',
     },
     description: {
-      es: 'Qué hace WhatsApp Business solo y qué agrega un agente de IA. Cuándo alcanza el primero y cuándo mirar un plan desde USD 250/mes.',
-      en: 'What WhatsApp Business does alone and what an AI agent adds. When the first is enough and when to look at a plan from USD 250/month.',
+      es: 'Qué hace WhatsApp Business solo y qué agrega un agente de IA. Cuándo alcanza el primero y cuándo mirar un plan desde USD 300/mes.',
+      en: 'What WhatsApp Business does alone and what an AI agent adds. When the first is enough and when to look at a plan from USD 300/month.',
     },
     sections: [
       {
@@ -30,8 +30,8 @@ export const blogPostsC: BlogPost[] = [
         heading: {es: 'Qué alcanza con WhatsApp Business', en: 'What WhatsApp Business is enough for'},
         paragraphs: [
           {
-            es: 'Si las consultas son pocas y casi siempre iguales, las respuestas rápidas y el mensaje de ausencia resuelven una parte. El perfil con dirección, horario y catálogo también evita preguntas. Para un negocio que recibe diez mensajes al día y tiene a alguien mirando el teléfono, sumar un agente puede ser alcance de más. En la conversación por WhatsApp tiene que poder decirse eso. No todo el mundo necesita el plan de USD 250.',
-            en: 'If inquiries are few and almost always the same, quick replies and the away message solve a part. The profile with address, hours and catalog also avoids questions. For a business that receives ten messages a day and has someone watching the phone, adding an agent can be more scope than needed. The WhatsApp conversation has to be able to say that. Not everyone needs the USD 250 plan.',
+            es: 'Si las consultas son pocas y casi siempre iguales, las respuestas rápidas y el mensaje de ausencia resuelven una parte. El perfil con dirección, horario y catálogo también evita preguntas. Para un negocio que recibe diez mensajes al día y tiene a alguien mirando el teléfono, sumar un agente puede ser alcance de más. En la conversación por WhatsApp tiene que poder decirse eso. No todo el mundo necesita el plan de USD 300.',
+            en: 'If inquiries are few and almost always the same, quick replies and the away message solve a part. The profile with address, hours and catalog also avoids questions. For a business that receives ten messages a day and has someone watching the phone, adding an agent can be more scope than needed. The WhatsApp conversation has to be able to say that. Not everyone needs the USD 300 plan.',
           },
           {
             es: 'El límite aparece cuando hay variantes. “Precio” puede significar evaluación, control o un servicio que no está en el catálogo. La respuesta rápida manda el mismo bloque. La persona igual tiene que leer y completar. Si eso pasa decenas de veces por día, o fuera del horario en que hay alguien disponible, el canal solo ya no ordena la cola.',
@@ -69,16 +69,16 @@ export const blogPostsC: BlogPost[] = [
         heading: {es: 'Precio y siguiente paso', en: 'Price and next step'},
         paragraphs: [
           {
-            es: 'Cuando el agente sí hace falta, los planes publicados son USD 250, USD 500 y USD 900 al mes. El primero cubre un alcance acotado. Los siguientes cubren más reglas, más canales internos o más revisión. La comparación completa de precios está en la página de precios, y el detalle del agente en la página de agente de IA para WhatsApp. WhatsApp Business en sí puede tener costo cero en la app o costo de API: eso se mira aparte.',
-            en: 'When the agent is actually needed, the published plans are USD 250, USD 500 and USD 900 per month. The first covers a bounded scope. The next ones cover more rules, more internal channels or more review. The full price comparison is on the pricing page, and the agent detail is on the WhatsApp AI agent page. WhatsApp Business itself can be free in the app or carry an API cost: that is looked at separately.',
+            es: 'Cuando el agente sí hace falta, los planes publicados son USD 300, USD 600 y USD 1000 al mes. El primero cubre un alcance acotado. Los siguientes cubren más reglas, más canales internos o más revisión. La comparación completa de precios está en la página de precios, y el detalle del agente en la página de agente de IA para WhatsApp. WhatsApp Business en sí puede tener costo cero en la app o costo de API: eso se mira aparte.',
+            en: 'When the agent is actually needed, the published plans are USD 300, USD 600 and USD 1000 per month. The first covers a bounded scope. The next ones cover more rules, more internal channels or more review. The full price comparison is on the pricing page, and the agent detail is on the WhatsApp AI agent page. WhatsApp Business itself can be free in the app or carry an API cost: that is looked at separately.',
           },
           {
             es: 'Si no estás seguro de en qué lado estás, anotá los tipos de mensaje de una semana o escribinos por WhatsApp. Con esa lista se ve si alcanza la respuesta rápida o si vale la pena el agente. Escribirnos por WhatsApp al +591 77056858 con tres ejemplos de conversaciones reales —sin datos sensibles— también alcanza para orientar la primera respuesta.',
             en: 'If you are not sure which side you are on, note the message types from one week or message us on WhatsApp. With that list you can see whether a quick reply is enough or the agent is worth it. Writing to us on WhatsApp at +591 77056858 with three examples of real conversations —without sensitive data— is also enough to steer the first reply.',
           },
           {
-            es: 'Una diferencia más, fácil de olvidar: la respuesta rápida no se equivoca de precio si el texto está bien, porque no redacta. El agente sí puede equivocarse si la base está vieja o si completa un hueco. Por eso el agente pide una revisión que la respuesta rápida no pide. Si no hay quien mire una muestra de chats al mes, quédate con WhatsApp Business. Si hay quien lo haga y el volumen ya no entra en textos fijos, el agente de USD 250 al mes es el siguiente escalón, no un salto a un proyecto grande. La página de precios muestra los tres niveles: Básico, Crecimiento y Pro.',
-            en: 'One more difference, easy to forget: the quick reply does not get the price wrong if the text is right, because it does not draft. The agent can get it wrong if the base is stale or if it fills a gap. That is why the agent asks for a review the quick reply does not ask for. If nobody can look at a sample of chats each month, stay with WhatsApp Business. If someone can, and volume no longer fits fixed texts, the USD 250 per month agent is the next step, not a jump to a large project.',
+            es: 'Una diferencia más, fácil de olvidar: la respuesta rápida no se equivoca de precio si el texto está bien, porque no redacta. El agente sí puede equivocarse si la base está vieja o si completa un hueco. Por eso el agente pide una revisión que la respuesta rápida no pide. Si no hay quien mire una muestra de chats al mes, quédate con WhatsApp Business. Si hay quien lo haga y el volumen ya no entra en textos fijos, el agente de USD 300 al mes es el siguiente escalón, no un salto a un proyecto grande. La página de precios muestra los tres niveles: Básico, FDE y Completo.',
+            en: 'One more difference, easy to forget: the quick reply does not get the price wrong if the text is right, because it does not draft. The agent can get it wrong if the base is stale or if it fills a gap. That is why the agent asks for a review the quick reply does not ask for. If nobody can look at a sample of chats each month, stay with WhatsApp Business. If someone can, and volume no longer fits fixed texts, the USD 300 per month agent is the next step, not a jump to a large project.',
           },
         ],
       },
@@ -104,8 +104,8 @@ export const blogPostsC: BlogPost[] = [
             en: '“This week” does not mean connecting the whole company before Friday. It means choosing one task that already hurts, that happens often and that has a result easy to verify. n8n is a good tool for that when you want to see the flow and maintain it. Make or Zapier serve the same kind of task if you are already paying for them. The brand is secondary to the process.',
           },
           {
-            es: 'Las siete tareas de abajo son de oficina, no de ciencia de datos. Cada una puede ser el trabajo del agente del plan Básico, USD 250 al mes, si el alcance se queda en atención por WhatsApp. No afirmamos cuántas horas se recuperan: eso depende de cuántas veces por semana ocurra en tu empresa y de si el equipo deja de hacerla a mano.',
-            en: 'The seven tasks below are office work, not data science. Each one can be the work of the Basic plan agent, USD 250 per month, if the scope stays on WhatsApp service. We do not claim how many hours come back: that depends on how many times a week it happens in your company and on whether the team stops doing it by hand.',
+            es: 'Las siete tareas de abajo son de oficina, no de ciencia de datos. Cada una puede ser el trabajo del agente del plan Básico, USD 300 al mes, si el alcance se queda en atención por WhatsApp. No afirmamos cuántas horas se recuperan: eso depende de cuántas veces por semana ocurra en tu empresa y de si el equipo deja de hacerla a mano.',
+            en: 'The seven tasks below are office work, not data science. Each one can be the work of the Basic plan agent, USD 300 per month, if the scope stays on WhatsApp service. We do not claim how many hours come back: that depends on how many times a week it happens in your company and on whether the team stops doing it by hand.',
           },
         ],
       },
@@ -143,8 +143,8 @@ export const blogPostsC: BlogPost[] = [
             en: 'n8n fits if you want the flow in an environment you control and if someone, even if it is us at the beginning, can look at an error. Make and Zapier fit if the priority is connecting familiar apps with little friction and the team is already there. In all three cases the language model is optional. Filing an attachment does not need it. Reading an order written in prose might, and it has to be tested with real emails.',
           },
           {
-            es: 'El plan de USD 250 al mes alcanza para dejar una de estas siete tareas funcionando y para enseñarle al dueño cómo pausarla y cómo leer un fallo. USD 500 y USD 900 entran cuando la lista crece o cuando varias áreas piden lo mismo a la vez. Los tres planes están en la página de precios. Hacer las siete en paralelo el primer mes es la forma de no terminar ninguna.',
-            en: 'The USD 250 per month plan is enough to get one of these seven tasks working and to teach the owner how to pause it and how to read a failure. USD 500 and USD 900 come in when the list grows or when several departments ask for the same thing at once. The three plans are on the pricing page. Doing all seven in parallel in the first month is how you finish none of them.',
+            es: 'El plan de USD 300 al mes alcanza para dejar una de estas siete tareas funcionando y para enseñarle al dueño cómo pausarla y cómo leer un fallo. USD 600 y USD 1000 entran cuando la lista crece o cuando varias áreas piden lo mismo a la vez. Los tres planes están en la página de precios. Hacer las siete en paralelo el primer mes es la forma de no terminar ninguna.',
+            en: 'The USD 300 per month plan is enough to get one of these seven tasks working and to teach the owner how to pause it and how to read a failure. USD 600 and USD 1000 come in when the list grows or when several departments ask for the same thing at once. The three plans are on the pricing page. Doing all seven in parallel in the first month is how you finish none of them.',
           },
         ],
       },
@@ -156,8 +156,8 @@ export const blogPostsC: BlogPost[] = [
             en: 'Write down the task, the trigger, the destination system and who reviews the exception. With those four lines it can be implemented or you can see that the process still needs to be organized. If you want to do it with us, message us on WhatsApp and bring a real example, even an email with the data covered. You can also write to eduardourzua2088@gmail.com or on WhatsApp. The goal of the week is a flow you can show, not a list of seven wishes.',
           },
           {
-            es: 'Si ninguna de las siete te duele esta semana, no fuerces una. Automatizar por completar la lista deja flujos que nadie abre y que después dan miedo apagar. Mejor una tarea con dueño que siete a medias. Cuando esa primera esté estable, la segunda sale más rápido porque el equipo ya sabe leer un error y pausar el flujo. Ese aprendizaje vale más que el conector nuevo, y es parte de lo que se practica en el plan de USD 250 antes de pensar en USD 500 o USD 900. Si querés elegir el agente con alguien del equipo, escribinos por WhatsApp. Los tres precios están publicados en la página de precios.',
-            en: 'If none of the seven hurts this week, do not force one. Automating to complete the list leaves flows nobody opens and that later feel scary to turn off. One task with an owner is better than seven half-finished. When that first one is stable, the second comes out faster because the team already knows how to read an error and pause the flow. That learning is worth more than the new connector, and it is part of what gets practiced on the USD 250 plan before thinking about USD 500 or USD 900.',
+            es: 'Si ninguna de las siete te duele esta semana, no fuerces una. Automatizar por completar la lista deja flujos que nadie abre y que después dan miedo apagar. Mejor una tarea con dueño que siete a medias. Cuando esa primera esté estable, la segunda sale más rápido porque el equipo ya sabe leer un error y pausar el flujo. Ese aprendizaje vale más que el conector nuevo, y es parte de lo que se practica en el plan de USD 300 antes de pensar en USD 600 o USD 1000. Si querés elegir el agente con alguien del equipo, escribinos por WhatsApp. Los tres precios están publicados en la página de precios.',
+            en: 'If none of the seven hurts this week, do not force one. Automating to complete the list leaves flows nobody opens and that later feel scary to turn off. One task with an owner is better than seven half-finished. When that first one is stable, the second comes out faster because the team already knows how to read an error and pause the flow. That learning is worth more than the new connector, and it is part of what gets practiced on the USD 300 plan before thinking about USD 600 or USD 1000.',
           },
         ],
       },
@@ -183,8 +183,8 @@ export const blogPostsC: BlogPost[] = [
             en: 'A chatbot fails in an uncomfortable way: with good spelling and a confident tone. That is why “trying it for a while” in the demo is not enough. You have to ask questions whose correct answer you already know, and note when it invents, when it omits and when it answers something it should have escalated. This note is a QA method for agents, chatbots and systems that answer by reading documents. It is not a certificate that a bot becomes perfect.',
           },
           {
-            es: 'El método cabe en una tarde si el alcance es chico. Si el bot habla de muchos productos o de muchas políticas, la batería crece y entra mejor en un plan de USD 500 o USD 900 que en una revisión casual. Un alcance de pocas preguntas puede verse dentro de los USD 250 al mes. Probar el agente antes de que hable con clientes forma parte de la implementación, que ya está incluida en la suscripción.',
-            en: 'The method fits in an afternoon if the scope is small. If the bot talks about many products or many policies, the question set grows and fits a USD 500 or USD 900 plan better than a casual review. A scope of a few questions can sit inside USD 250 per month. Testing the agent before it talks to customers is part of implementation, which is already included in the subscription.',
+            es: 'El método cabe en una tarde si el alcance es chico. Si el bot habla de muchos productos o de muchas políticas, la batería crece y entra mejor en un plan de USD 600 o USD 1000 que en una revisión casual. Un alcance de pocas preguntas puede verse dentro de los USD 300 al mes. Probar el agente antes de que hable con clientes forma parte de la implementación, que ya está incluida en la suscripción.',
+            en: 'The method fits in an afternoon if the scope is small. If the bot talks about many products or many policies, the question set grows and fits a USD 600 or USD 1000 plan better than a casual review. A scope of a few questions can sit inside USD 300 per month. Testing the agent before it talks to customers is part of implementation, which is already included in the subscription.',
           },
         ],
       },

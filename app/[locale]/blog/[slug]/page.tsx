@@ -71,7 +71,7 @@ export default async function BlogArticlePage({
         {lang === 'es' ? (
           <>
             Los planes publicados están en <Link className="text-cyan-200 underline" href="/precios">precios</Link>: Básico
-            USD 250, Crecimiento USD 500 y Pro USD 900 al mes, con implementación incluida. Si querés verlo en tu negocio,
+            USD 300, FDE USD 600 y Completo USD 1000 al mes, con implementación incluida. Si querés verlo en tu negocio,
             escribinos por{' '}
             <a
               className="text-cyan-200 underline"
@@ -89,8 +89,8 @@ export default async function BlogArticlePage({
           </>
         ) : (
           <>
-            Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 250,
-            Growth USD 500 and Pro USD 900 per month, with implementation included. To see it in your business, message us
+            Published plans are on <Link className="text-cyan-200 underline" href="/precios">pricing</Link>: Basic USD 300,
+            FDE USD 600 and Full USD 1000 per month, with implementation included. To see it in your business, message us
             on{' '}
             <a
               className="text-cyan-200 underline"

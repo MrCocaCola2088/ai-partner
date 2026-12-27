@@ -21,7 +21,7 @@ export const siteConfig = {
   assessmentUrl:
     process.env.NEXT_PUBLIC_ASSESSMENT_URL ?? 'https://forms.office.com/r/WjYk0T7Kt5',
   exchangeRate: Number(process.env.NEXT_PUBLIC_BOB_EXCHANGE_RATE ?? DEFAULT_BOB_EXCHANGE_RATE),
-  pricesUsd: [250, 500, 900] as const,
+  pricesUsd: [300, 600, 1000] as const,
   ogImagePath: '/og-image.png',
 };
 

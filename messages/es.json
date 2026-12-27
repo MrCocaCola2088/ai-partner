@@ -90,7 +90,7 @@
   "Pricing": {
     "eyebrow": "Planes y precios",
     "title": "Una suscripción mensual. Implementación incluida.",
-    "description": "Tres planes con precio fijo. La implementación y la configuración están incluidas en los tres.",
+    "description": "Básico USD 300, FDE USD 600 y Completo USD 1000. Precios de referencia en dólares, facturados en bolivianos. La implementación está incluida.",
     "perMonth": "/mes",
     "note": "Precios en dólares de referencia. Se facturan en bolivianos al tipo de cambio del día. Podés subir o bajar de plan cuando quieras.",
     "included": "Incluida",

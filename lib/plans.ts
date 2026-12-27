@@ -3,8 +3,8 @@ import {whatsappHref} from '@/lib/site';
 export type PlanLang = 'es' | 'en';
 
 export type SubscriptionPlan = {
-  id: 'basico' | 'crecimiento' | 'pro';
-  priceUsd: 250 | 500 | 900;
+  id: 'basico' | 'fde' | 'completo';
+  priceUsd: 300 | 600 | 1000;
   name: Record<PlanLang, string>;
   cta: Record<PlanLang, string>;
   message: Record<PlanLang, string>;
@@ -20,12 +20,12 @@ export type SubscriptionPlan = {
 export const subscriptionPlans: SubscriptionPlan[] = [
   {
     id: 'basico',
-    priceUsd: 250,
+    priceUsd: 300,
     name: {es: 'Básico', en: 'Basic'},
     cta: {es: 'Empezar con Básico por WhatsApp', en: 'Start with Basic on WhatsApp'},
     message: {
-      es: 'Hola, quiero empezar con el plan Básico (USD 250/mes). Mi negocio es: ___',
-      en: 'Hi, I want to start with the Basic plan (USD 250/month). My business is: ___',
+      es: 'Hola, quiero empezar con el plan Básico (USD 300/mes). Mi negocio es: ___',
+      en: 'Hi, I want to start with the Basic plan (USD 300/month). My business is: ___',
     },
     agents: {es: '1 agente', en: '1 agent'},
     whatsapp: true,
@@ -36,13 +36,13 @@ export const subscriptionPlans: SubscriptionPlan[] = [
     support: {es: 'Por WhatsApp', en: 'On WhatsApp'},
   },
   {
-    id: 'crecimiento',
-    priceUsd: 500,
-    name: {es: 'Crecimiento', en: 'Growth'},
-    cta: {es: 'Empezar con Crecimiento por WhatsApp', en: 'Start with Growth on WhatsApp'},
+    id: 'fde',
+    priceUsd: 600,
+    name: {es: 'FDE', en: 'FDE'},
+    cta: {es: 'Empezar con FDE por WhatsApp', en: 'Start with FDE on WhatsApp'},
     message: {
-      es: 'Hola, quiero empezar con el plan Crecimiento (USD 500/mes). Mi negocio es: ___',
-      en: 'Hi, I want to start with the Growth plan (USD 500/month). My business is: ___',
+      es: 'Hola, quiero empezar con el plan FDE (USD 600/mes). Mi negocio es: ___',
+      en: 'Hi, I want to start with the FDE plan (USD 600/month). My business is: ___',
     },
     agents: {es: '2 agentes', en: '2 agents'},
     whatsapp: true,
@@ -53,13 +53,13 @@ export const subscriptionPlans: SubscriptionPlan[] = [
     support: {es: 'Por WhatsApp', en: 'On WhatsApp'},
   },
   {
-    id: 'pro',
-    priceUsd: 900,
-    name: {es: 'Pro', en: 'Pro'},
-    cta: {es: 'Hablar sobre Pro por WhatsApp', en: 'Talk about Pro on WhatsApp'},
+    id: 'completo',
+    priceUsd: 1000,
+    name: {es: 'Completo', en: 'Full'},
+    cta: {es: 'Hablar sobre Completo por WhatsApp', en: 'Talk about Full on WhatsApp'},
     message: {
-      es: 'Hola, quiero hablar sobre el plan Pro (USD 900/mes). Mi negocio es: ___',
-      en: 'Hi, I want to talk about the Pro plan (USD 900/month). My business is: ___',
+      es: 'Hola, quiero hablar sobre el plan Completo (USD 1000/mes). Mi negocio es: ___',
+      en: 'Hi, I want to talk about the Full plan (USD 1000/month). My business is: ___',
     },
     agents: {es: 'Hasta 4 agentes', en: 'Up to 4 agents'},
     whatsapp: true,

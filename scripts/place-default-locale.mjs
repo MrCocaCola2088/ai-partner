@@ -86,10 +86,10 @@ if (!home.includes('tu socio de IA en Bolivia') || !home.includes('AI Partner Bo
 const precios = readFileSync(join(outDir, 'precios', 'index.html'), 'utf8');
 if (
   !precios.includes('Básico') ||
-  !precios.includes('Crecimiento') ||
-  !precios.includes('Pro') ||
-  !precios.includes('250') ||
-  !precios.includes('900')
+  !precios.includes('FDE') ||
+  !precios.includes('Completo') ||
+  !precios.includes('300') ||
+  !precios.includes('1000')
 ) {
   console.error('out/precios/index.html is missing the published subscription prices.');
   process.exit(1);
