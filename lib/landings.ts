@@ -49,8 +49,8 @@ export const landingPages: LandingPage[] = [
             en: 'It answers the questions that repeat: price, stock, hours and how to get there. It shows the catalog you approved. It does not invent a price that was not loaded. If the customer asks for something the agent does not have, it says so and hands off.',
           },
           {
-            es: 'En el plan FDE se suman las cotizaciones y el seguimiento de quien preguntó y no compró. En el plan Completo se agregan facturación, inventario e integración con el sistema que ya usás. El plan Básico es un agente de atención: respuestas, catálogo y agenda.',
-            en: 'The FDE plan adds quotes and follow-up for people who asked and did not buy. The Full plan adds invoicing, inventory and integration with the system you already use. Basic is one service agent: replies, catalog and scheduling.',
+            es: 'Los tres planes incluyen agentes ilimitados. En el plan FDE se suman las cotizaciones y el seguimiento de quien preguntó y no compró. En el plan Completo se agregan facturación, inventario e integración con el sistema que ya usás. El plan Básico cubre atención: respuestas, catálogo y agenda.',
+            en: 'All three plans include unlimited agents. The FDE plan adds quotes and follow-up for people who asked and did not buy. The Full plan adds invoicing, inventory and integration with the system you already use. Basic covers service: replies, catalog and scheduling.',
           },
         ],
       },
@@ -139,8 +139,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
         paragraphs: [
           {
-            es: 'Un solo agente de atención, con respuestas, catálogo de servicios y agenda, es el plan Básico a USD 300 al mes. Si además querés cotizaciones o seguimiento, es FDE a USD 600. Varias sedes, facturación, inventario o la conexión con el sistema que ya usás entran en Completo, USD 1000. Podés subir o bajar de plan cuando quieras.',
-            en: 'One service agent, with replies, a service catalog and scheduling, is the Basic plan at USD 300 per month. If you also want quotes or follow-up, that is FDE at USD 600. Several sites, invoicing, inventory or a connection to the system you already use fit Full, USD 1000. You can move up or down a plan whenever you want.',
+            es: 'Atención con respuestas, catálogo de servicios y agenda, con agentes ilimitados, es el plan Básico a USD 300 al mes. Si además querés cotizaciones o seguimiento, es FDE a USD 600. Varias sedes, facturación, inventario o la conexión con el sistema que ya usás entran en Completo, USD 1000. Los tres planes incluyen agentes ilimitados. Podés subir o bajar de plan cuando quieras.',
+            en: 'Service with replies, a service catalog and scheduling, with unlimited agents, is the Basic plan at USD 300 per month. If you also want quotes or follow-up, that is FDE at USD 600. Several sites, invoicing, inventory or a connection to the system you already use fit Full, USD 1000. All three plans include unlimited agents. You can move up or down a plan whenever you want.',
           },
         ],
       },
@@ -217,8 +217,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Planes', en: 'Plans'},
         paragraphs: [
           {
-            es: 'Una oficina chica, con un agente de atención que responde fichas y agenda visitas, empieza en Básico, USD 300 al mes. Cotizaciones y seguimiento de quien preguntó y no avanzó están en FDE, USD 600. Varias carteras, facturación o la integración con el sistema de la inmobiliaria están en Completo, USD 1000.',
-            en: 'A small office, with one service agent that answers listing cards and books visits, starts on Basic, USD 300 per month. Quotes and follow-up for people who asked and did not move forward are on FDE, USD 600. Several portfolios, invoicing or integration with the agency system are on Full, USD 1000.',
+            es: 'Una oficina chica, con atención que responde fichas y agenda visitas, empieza en Básico, USD 300 al mes. Cotizaciones y seguimiento de quien preguntó y no avanzó están en FDE, USD 600. Varias carteras, facturación o la integración con el sistema de la inmobiliaria están en Completo, USD 1000. Los tres planes incluyen agentes ilimitados.',
+            en: 'A small office, with service that answers listing cards and books visits, starts on Basic, USD 300 per month. Quotes and follow-up for people who asked and did not move forward are on FDE, USD 600. Several portfolios, invoicing or integration with the agency system are on Full, USD 1000. All three plans include unlimited agents.',
           },
         ],
       },
@@ -286,8 +286,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Atención, cotización y stock', en: 'Service, quotes and stock'},
         paragraphs: [
           {
-            es: 'El plan Básico, USD 300 al mes, es un agente de atención: respuestas, catálogo y agenda. El plan FDE, USD 600, suma un segundo agente para cotizaciones y seguimiento, más un reporte semanal. El plan Completo, USD 1000, llega hasta cuatro agentes e incluye facturación, inventario y la integración con tu sistema.',
-            en: 'The Basic plan, USD 300 per month, is one service agent: replies, catalog and scheduling. FDE, USD 600, adds a second agent for quotes and follow-up, plus a weekly report. Full, USD 1000, goes up to four agents and includes invoicing, inventory and integration with your system.',
+            es: 'El plan Básico, USD 300 al mes, cubre atención con agentes ilimitados: respuestas, catálogo y agenda. El plan FDE, USD 600, también incluye agentes ilimitados y suma cotizaciones, seguimiento y un reporte semanal. El plan Completo, USD 1000, incluye agentes ilimitados, facturación, inventario y la integración con tu sistema.',
+            en: 'The Basic plan, USD 300 per month, covers service with unlimited agents: replies, catalog and scheduling. FDE, USD 600, also includes unlimited agents and adds quotes, follow-up and a weekly report. Full, USD 1000, includes unlimited agents, invoicing, inventory and integration with your system.',
           },
           {
             es: 'Si el precio o el stock no está cargado, el agente no lo inventa: pasa la pregunta a una persona. Eso se prueba antes de conectar el número de clientes.',
@@ -368,8 +368,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
         paragraphs: [
           {
-            es: 'Un agente de atención, con carta, precios y agenda, es el plan Básico a USD 300 al mes. Cotizaciones para eventos y el seguimiento de quien preguntó y no reservó están en FDE, USD 600. Varios locales, facturación, inventario o la conexión con el sistema que ya usás entran en Completo, USD 1000.',
-            en: 'One service agent, with the menu, prices and scheduling, is the Basic plan at USD 300 per month. Quotes for events and follow-up for people who asked and did not book are on FDE, USD 600. Several locations, invoicing, inventory or a connection to the system you already use fit Full, USD 1000.',
+            es: 'Atención con carta, precios y agenda, con agentes ilimitados, es el plan Básico a USD 300 al mes. Cotizaciones para eventos y el seguimiento de quien preguntó y no reservó están en FDE, USD 600. Varios locales, facturación, inventario o la conexión con el sistema que ya usás entran en Completo, USD 1000. Los tres planes incluyen agentes ilimitados.',
+            en: 'Service with the menu, prices and scheduling, with unlimited agents, is the Basic plan at USD 300 per month. Quotes for events and follow-up for people who asked and did not book are on FDE, USD 600. Several locations, invoicing, inventory or a connection to the system you already use fit Full, USD 1000. All three plans include unlimited agents.',
           },
         ],
       },
@@ -446,8 +446,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Planes', en: 'Plans'},
         paragraphs: [
           {
-            es: 'Un agente de atención, con servicios, precios y agenda, es Básico, USD 300 al mes. Cotizaciones de servicios publicados y el seguimiento de quien preguntó y no trajo el auto están en FDE, USD 600. Facturación, inventario de repuestos o la integración con el sistema del taller están en Completo, USD 1000.',
-            en: 'One service agent, with services, prices and scheduling, is Basic, USD 300 per month. Quotes for published services and follow-up for people who asked and did not bring the car are on FDE, USD 600. Invoicing, parts inventory or integration with the shop system are on Full, USD 1000.',
+            es: 'Atención con servicios, precios y agenda, con agentes ilimitados, es Básico, USD 300 al mes. Cotizaciones de servicios publicados y el seguimiento de quien preguntó y no trajo el auto están en FDE, USD 600. Facturación, inventario de repuestos o la integración con el sistema del taller están en Completo, USD 1000. Los tres planes incluyen agentes ilimitados.',
+            en: 'Service with services, prices and scheduling, with unlimited agents, is Basic, USD 300 per month. Quotes for published services and follow-up for people who asked and did not bring the car are on FDE, USD 600. Invoicing, parts inventory or integration with the shop system are on Full, USD 1000. All three plans include unlimited agents.',
           },
         ],
       },
@@ -524,8 +524,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Qué plan encaja', en: 'Which plan fits'},
         paragraphs: [
           {
-            es: 'Un solo agente de atención, con servicios y agenda, es el plan Básico a USD 300 al mes. Si además querés seguimiento de quien preguntó y no reservó, es FDE a USD 600. Varias sedes, facturación o la conexión con el sistema que ya usás entran en Completo, USD 1000. Podés subir o bajar de plan cuando quieras.',
-            en: 'One service agent, with services and scheduling, is the Basic plan at USD 300 per month. If you also want follow-up for people who asked and did not book, that is FDE at USD 600. Several sites, invoicing or a connection to the system you already use fit Full, USD 1000. You can move up or down a plan whenever you want.',
+            es: 'Atención con servicios y agenda, con agentes ilimitados, es el plan Básico a USD 300 al mes. Si además querés seguimiento de quien preguntó y no reservó, es FDE a USD 600. Varias sedes, facturación o la conexión con el sistema que ya usás entran en Completo, USD 1000. Los tres planes incluyen agentes ilimitados. Podés subir o bajar de plan cuando quieras.',
+            en: 'Service with services and scheduling, with unlimited agents, is the Basic plan at USD 300 per month. If you also want follow-up for people who asked and did not book, that is FDE at USD 600. Several sites, invoicing or a connection to the system you already use fit Full, USD 1000. All three plans include unlimited agents. You can move up or down a plan whenever you want.',
           },
         ],
       },
@@ -602,8 +602,8 @@ export const landingPages: LandingPage[] = [
         heading: {es: 'Planes', en: 'Plans'},
         paragraphs: [
           {
-            es: 'Una academia chica, con un agente que responde fichas y agenda una visita o una clase de prueba, empieza en Básico, USD 300 al mes. Cotizaciones para grupos y el seguimiento de quien preguntó y no se anotó están en FDE, USD 600. Varias sedes, facturación o la integración con el sistema de alumnos están en Completo, USD 1000.',
-            en: 'A small academy, with one agent that answers course cards and books a visit or a trial class, starts on Basic, USD 300 per month. Quotes for groups and follow-up for people who asked and did not enroll are on FDE, USD 600. Several sites, invoicing or integration with the student system are on Full, USD 1000.',
+            es: 'Una academia chica, con atención que responde fichas y agenda una visita o una clase de prueba, empieza en Básico, USD 300 al mes. Cotizaciones para grupos y el seguimiento de quien preguntó y no se anotó están en FDE, USD 600. Varias sedes, facturación o la integración con el sistema de alumnos están en Completo, USD 1000. Los tres planes incluyen agentes ilimitados.',
+            en: 'A small academy, with service that answers course cards and books a visit or a trial class, starts on Basic, USD 300 per month. Quotes for groups and follow-up for people who asked and did not enroll are on FDE, USD 600. Several sites, invoicing or integration with the student system are on Full, USD 1000. All three plans include unlimited agents.',
           },
         ],
       },

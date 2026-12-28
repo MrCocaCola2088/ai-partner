@@ -69,7 +69,7 @@
     "eyebrow": "How it works",
     "title": "You start in 3 steps.",
     "items": [
-      {"title": "Choose your plan.", "description": "You pick how many agents your business needs. No long contracts."},
+      {"title": "Choose your plan.", "description": "You pick the scope your business needs. Every plan includes unlimited agents. No long contracts."},
       {"title": "We set it up for you.", "description": "We load your catalog, prices, hours and frequent questions, and connect the agent to your WhatsApp. Implementation is included in the subscription."},
       {"title": "Your agent starts working.", "description": "It serves your customers 24 hours a day. You see the conversations and, when needed, someone on your team takes over."}
     ]
@@ -90,7 +90,7 @@
   "Pricing": {
     "eyebrow": "Plans and prices",
     "title": "One monthly subscription. Implementation included.",
-    "description": "Basic USD 300, FDE USD 600 and Full USD 1000. Reference prices in US dollars, billed in bolivianos. Implementation is included.",
+    "description": "Basic USD 300, FDE USD 600 and Full USD 1000. All three plans include unlimited agents. Reference prices in US dollars, billed in bolivianos. Implementation is included.",
     "perMonth": "/month",
     "note": "Prices are US dollars for reference. They are billed in bolivianos at the day’s exchange rate. You can move up or down a plan whenever you want.",
     "included": "Included",

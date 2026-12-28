@@ -100,8 +100,8 @@ export const seoLandings: SeoLanding[] = [
         },
         paragraphs: [
           {
-            es: 'Los precios están publicados. Básico cuesta USD 300 al mes, FDE USD 600 y Completo USD 1000. La implementación está incluida.',
-            en: 'Prices are published so there is not a different figure in every conversation. Basic costs USD 300 per month, FDE USD 600 and Full USD 1000. Implementation is included.',
+            es: 'Los precios están publicados. Básico cuesta USD 300 al mes, FDE USD 600 y Completo USD 1000. Los tres planes incluyen agentes ilimitados. La implementación está incluida.',
+            en: 'Prices are published so there is not a different figure in every conversation. Basic costs USD 300 per month, FDE USD 600 and Full USD 1000. All three plans include unlimited agents. Implementation is included.',
           },
           {
             es: 'Los montos están en dólares de referencia y se facturan en bolivianos al tipo de cambio del día. El detalle está en la página de precios. No hay un caso de éxito inventado en esta página.',
@@ -153,8 +153,8 @@ export const seoLandings: SeoLanding[] = [
           en: 'How much do the plans cost?',
         },
         answer: {
-          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. Se facturan en bolivianos al tipo de cambio del día. El detalle está en la página de precios.',
-          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. They are billed in bolivianos at the day’s exchange rate. The detail is on the pricing page.',
+          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. Los tres planes incluyen agentes ilimitados. Se facturan en bolivianos al tipo de cambio del día. El detalle está en la página de precios.',
+          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. All three plans include unlimited agents. They are billed in bolivianos at the day’s exchange rate. The detail is on the pricing page.',
         },
       },
       {
@@ -231,8 +231,8 @@ export const seoLandings: SeoLanding[] = [
         },
         paragraphs: [
           {
-            es: 'El trabajo concreto depende del plan. Básico, USD 300 al mes, es un agente de atención. FDE, USD 600, suma cotizaciones y seguimiento. Completo, USD 1000, agrega facturación, inventario e integración con tu sistema.',
-            en: 'The concrete work depends on the plan. Basic, USD 300 per month, is one service agent. FDE, USD 600, adds quotes and follow-up. Full, USD 1000, adds invoicing, inventory and integration with your system.',
+            es: 'El trabajo concreto depende del plan. Los tres planes incluyen agentes ilimitados. Básico, USD 300 al mes, cubre atención por WhatsApp. FDE, USD 600, suma cotizaciones y seguimiento. Completo, USD 1000, agrega facturación, inventario e integración con tu sistema.',
+            en: 'The concrete work depends on the plan. All three plans include unlimited agents. Basic, USD 300 per month, covers WhatsApp service. FDE, USD 600, adds quotes and follow-up. Full, USD 1000, adds invoicing, inventory and integration with your system.',
           },
           {
             es: 'En todos los casos la información sale del negocio. Se cargan precios públicos, horarios, servicios y las respuestas que el equipo ya da. El agente no inventa un dato que no está. Si la consulta se sale del alcance, la pasa a una persona. Esa prueba se hace antes de conectar el canal con clientes reales.',
@@ -308,8 +308,8 @@ export const seoLandings: SeoLanding[] = [
           en: 'What are AI Partner’s plans?',
         },
         answer: {
-          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. El detalle de cada plan está en la página de precios.',
-          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. The detail of each plan is on the pricing page.',
+          es: 'Básico USD 300 al mes, FDE USD 600 y Completo USD 1000. Los tres planes incluyen agentes ilimitados. El detalle de cada plan está en la página de precios.',
+          en: 'Basic is USD 300 per month, FDE USD 600 and Full USD 1000. All three plans include unlimited agents. The detail of each plan is on the pricing page.',
         },
       },
       {
