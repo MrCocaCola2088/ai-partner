@@ -37,7 +37,7 @@ test('English plan tables show unlimited agents on every plan', async ({page}) =
 
   for (const path of ['/en/', '/en/precios/']) {
     await page.goto(path);
-    const agentsRow = page.getByRole('row', {name: /Included agents/});
+    const agentsRow = page.getByRole('row', {name: /Agents included/});
     await expect(agentsRow.getByText('Unlimited agents')).toHaveCount(3);
     for (const cap of leftoverCaps) {
       await expect(page.getByText(cap, {exact: true})).toHaveCount(0);
