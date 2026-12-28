@@ -113,12 +113,12 @@ export const blogPostsB: BlogPost[] = [
         heading: {es: 'Qué incluye cada plan', en: 'What each plan includes'},
         paragraphs: [
           {
-            es: 'Básico, USD 300 al mes, es un agente de atención por WhatsApp: respuestas, catálogo y agenda. Alcanza, por ejemplo, para que un negocio responda horarios, precios públicos y tome datos de una consulta, con una persona al tanto de las excepciones. No es el plan para facturación, inventario o la integración con otro sistema: eso está en Completo.',
-            en: 'Basic, USD 300 per month, is one WhatsApp service agent: replies, catalog and scheduling. It is enough, for example, for a business to answer hours, public prices and collect details from an inquiry, with a person watching the exceptions. It is not the plan for invoicing, inventory or integration with another system: that is Full.',
+            es: 'Básico, USD 300 al mes, cubre atención por WhatsApp con agentes ilimitados: respuestas, catálogo y agenda. Alcanza, por ejemplo, para que un negocio responda horarios, precios públicos y tome datos de una consulta, con una persona al tanto de las excepciones. No es el plan para facturación, inventario o la integración con otro sistema: eso está en Completo.',
+            en: 'Basic, USD 300 per month, covers WhatsApp service with unlimited agents: replies, catalog and scheduling. It is enough, for example, for a business to answer hours, public prices and collect details from an inquiry, with a person watching the exceptions. It is not the plan for invoicing, inventory or integration with another system: that is Full.',
           },
           {
-            es: 'FDE, USD 600 al mes, suma un segundo agente: cotizaciones, seguimiento de ventas y un reporte semanal. Completo, USD 1000 al mes, llega hasta cuatro agentes e incluye facturación, inventario, integración con tu sistema y soporte prioritario. Escribinos por WhatsApp si no está claro cuál te sirve. No hay contrato de permanencia.',
-            en: 'FDE, USD 600 per month, adds a second agent: quotes, sales follow-up and a weekly report. Full, USD 1000 per month, goes up to four agents and includes invoicing, inventory, integration with your system and priority support. Message us on WhatsApp if it is not clear which one you need. There is no lock-in contract.',
+            es: 'FDE, USD 600 al mes, también incluye agentes ilimitados y suma cotizaciones, seguimiento de ventas y un reporte semanal. Completo, USD 1000 al mes, incluye agentes ilimitados, facturación, inventario, integración con tu sistema y soporte prioritario. Escribinos por WhatsApp si no está claro cuál te sirve. No hay contrato de permanencia.',
+            en: 'FDE, USD 600 per month, also includes unlimited agents and adds quotes, sales follow-up and a weekly report. Full, USD 1000 per month, includes unlimited agents, invoicing, inventory, integration with your system and priority support. Message us on WhatsApp if it is not clear which one you need. There is no lock-in contract.',
           },
         ],
       },

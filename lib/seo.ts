@@ -32,12 +32,12 @@ export const routeSeo = {
     es: {
       title: 'Planes y precios: USD 300, 600 y 1000 al mes | AI Partner',
       description:
-        'Básico, FDE y Completo. Suscripción mensual de AI Partner, tu socio de IA en Bolivia. Se factura en bolivianos al tipo de cambio del día.',
+        'Básico, FDE y Completo. Los tres planes incluyen agentes ilimitados. Suscripción mensual de AI Partner, tu socio de IA en Bolivia. Se factura en bolivianos al tipo de cambio del día.',
     },
     en: {
       title: 'Plans and prices: USD 300, 600 and 1000 per month | AI Partner',
       description:
-        'Basic, FDE and Full. Monthly AI Partner subscription. Billed in bolivianos at the day’s exchange rate.',
+        'Basic, FDE and Full. All three plans include unlimited agents. Monthly AI Partner subscription. Billed in bolivianos at the day’s exchange rate.',
     },
   },
   tecnologias: {
@@ -183,6 +183,7 @@ const sameAs = [siteConfig.linkedinUrl, siteConfig.instagramUrl];
 const offers = subscriptionPlans.map((plan) => ({
   '@type': 'Offer',
   name: plan.name.es,
+  description: plan.agents.es,
   price: String(plan.priceUsd),
   priceCurrency: 'USD',
   url: `${siteConfig.siteUrl}/precios/`,
